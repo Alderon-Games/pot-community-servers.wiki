@@ -10,9 +10,10 @@ Path:
 `/Rules.txt`
 
 MOTD.txt
-`1 - Please only attack camptos`
-`Thanks and have fun!`
-
+```
+1 - Please only attack camptos
+Thanks and have fun!
+```
 
 
 
