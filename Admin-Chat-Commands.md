@@ -1,5 +1,7 @@
 # List of Admin Chat Commands:
 
+To use these commands, simply log into your server and open the text chat in-game. Type your command and hit "Enter" to execute the command. Text commands can also be used when in Spectator Mode.
+
 ## Teleports:
 
 ```/teleport (coordinates)```  Example: ```/teleport (X=-91112.6875,Y=-176182.75,Z=13156.462891)```  Teleports yourself to the specified coordinates.
