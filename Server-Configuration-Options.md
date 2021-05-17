@@ -31,9 +31,11 @@ Click on `Game.ini` to begin editing the file. All of the lines entered into thi
 
 `bServerWaystoneCooldownRemoval=true` - Enables or disables the ability for players to spend marks to insta-cooldown Waystones.
 
+`OverrideWaystoneCooldown=-1` - Overrides the cooldown timer for Waystones in seconds. -1 will use the default cooldown timer.
+
 `bServerFallDamage=true` - Enables or disables fall damage for all users on the server.
 
-`ServerDiscord=` - Specifies the connected community Discord server.
+`ServerDiscord=aY5CzgZk` - Specifies the connected community Discord server. This must be only the letters/numbers after the discord.gg part of the server invite link. Example: `https://discord.gg/aY5CzgZk` should only use `aY5CzgZk`
 
 `bServerAutoRestart=false` - Enables automatic server restarts.
 
