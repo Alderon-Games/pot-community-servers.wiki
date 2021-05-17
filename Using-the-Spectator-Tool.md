@@ -7,7 +7,7 @@
 
 ## Spectator Tools:
 
-Press TAB and select "Admin Panel" to access the Spectator Tools
+Press TAB and select "Admin Panel" to access the Spectator Tools. Note that you are still able to use chat commands while in spectator mode.
 
 ```Invisible``` - Makes your bird avatar invisible to players.
 
