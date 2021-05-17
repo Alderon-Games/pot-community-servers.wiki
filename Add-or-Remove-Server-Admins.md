@@ -16,7 +16,7 @@ How to setup admins on your community server!
 Path:
 `/Config/WindowsServer/Game.ini`
 
-TIP: You can use in-line comments (using a semicolon) to add notes about players for better organization.
+TIP: You can use in-line comments (using a semicolon) to add notes about admins for better organization.
 
 ## Example Game.ini
 ```
