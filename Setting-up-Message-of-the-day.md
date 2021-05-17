@@ -10,7 +10,10 @@ Path:
 `/MOTD.txt`
 
 MOTD.txt
-`Hello everyone welcome to my community sever!`
+```
+Hello everyone welcome to my community sever!
+Thanks and have fun!
+```
 
 
 
