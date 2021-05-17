@@ -16,14 +16,16 @@ How to ban users on your community server!
 Path:
 `/Config/WindowsServer/Game.ini`
 
-TIP: You can use in-line comments (using a semicolon) to list the usernames of the players for better organization.
+TIP: You can use in-line comments (using a semicolon) to add notes about players for better organization.
+
+Note: the Username here does not have to be correct. Bans are only compared to the Alderon Games ID (UniqueID). This means the player can change their name and the ban still applies, or you can type the username wrong and it will still work as long as the UniqueID is correct.
 
 ## Example Game.ini
 ```
 [/Script/PathOfTitans.IGameSession]
-BannedUsers=123-456-789 
-BannedUsers=543-226-532
-BannedUsers=766-980-003 ;DinosaurLover543
+BannedUsers=(Username="DinoBoy445",UniqueID="123-456-789") 
+BannedUsers=(Username="CupcakePanda",UniqueID="543-226-532")
+BannedUsers=(Username="KangarooBoing88",UniqueID="766-980-003") ;Broke rule 12 and was very rude.
 ```
 # Banning Players In-Game
 
