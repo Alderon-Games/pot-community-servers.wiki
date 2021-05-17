@@ -57,6 +57,8 @@ Click on `Game.ini` to begin editing the file. All of the lines entered into thi
 
 Note: Each line must be listed under the corresponding header.
 
+TIP: You can use in-line comments (using a semicolon) to add notes about commands for better organization.
+
 ```
 [/Script/PathOfTitans.IGameSession]
 ServerName=Server
