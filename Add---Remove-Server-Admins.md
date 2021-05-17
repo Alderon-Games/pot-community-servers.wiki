@@ -16,14 +16,17 @@ Path:
 `/Config/WindowsServer/Game.ini`
 
 GameUserSettings.ini
-`[PathOfTitans.Mods]
-ServerAdmins=048-236-424`
+```
+[PathOfTitans.Mods]
+ServerAdmins=048-236-424
+```
 
 You can add additional lines to enable more then one admin at once. For example:
 
-`[PathOfTitans.Mods]
+```
+[/Script/PathOfTitans.IGameSession]
 ServerAdmins=048-236-424
 ServerAdmins=603-047-747
-`
+```
 
 
