@@ -7,27 +7,21 @@ How to ban users on your community server!
 ![](https://cdn.discordapp.com/attachments/405326713602572293/843780410236600320/unknown.png)
 
 2. Enter the Config folder. If this folder does not exist, create a folder called `Config` by clicking "Options > Create folder" at the top right.
-3. Inside the Config folder, create a folder called `WindowsServer` by clicking "Options > Create folder" at the top right.
-4. Inside the WindowsServer folder, create a file called `Game.ini` by clicking "Options > Create file"
-5. Place the following contents in the file and change the player IDs to your desired users.
-
-![](https://cdn.discordapp.com/attachments/405326713602572293/843781018229145600/unknown.png)
+3. Enter the WindowsServer folder. If this folder does not exist, create a folder called `WindowsServer` by clicking "Options > Create folder" at the top right.
+4. Inside the WindowsServer folder, edit the Game.ini file. If this file does not exist, create a file called `Game.ini` by clicking "Options > Create file"
+5. Underneath the `[/Script/PathOfTitans.IGameSession]` header, enter the Alderon Games ID of your banned players, one player per line.
 
 Path:
 `/Config/WindowsServer/Game.ini`
 
-GameUserSettings.ini
+TIP: You can use in-line comments to list the usernames of the players for better organization.
+
+## Example Game.ini
 ```
 [/Script/PathOfTitans.IGameSession]
-BannedUsers=048-236-424
-```
-
-You can add additional lines to enable more then one banned user at once. For example:
-
-```
-[/Script/PathOfTitans.IGameSession]
-BannedUsers=048-236-424
-BannedUsers=603-047-747
+BannedUsers=123-456-789 
+BannedUsers=543-226-532
+BannedUsers=766-980-003 ;DinosaurLover543
 ```
 
 
