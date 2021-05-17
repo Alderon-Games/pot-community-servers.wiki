@@ -12,7 +12,7 @@ How to setup a Message of the Day (MOTD) on your community server!
 Path:
 `/MOTD.txt`
 
-Note: Formatting and markdown is currently not supported on the server rules text display.
+Note: Formatting and markdown is currently not supported on the server MOTD text display.
 
 ## Example MOTD.txt
 ```
