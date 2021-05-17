@@ -1,3 +1,5 @@
+# Important Note: The server must be stopped / restarted for these changes to take effect.
+
 The following are all the available server configuration options.
 
 To change the configuration options, click on Files and navigate to the following path:
@@ -11,7 +13,7 @@ Click on `Game.ini` to begin editing the file. All of the lines entered into thi
 
 ## IGameSession Options
 
-`ServerName=MyServer` - Specifies the public name of the server.
+`ServerName=My_Server` - Specifies the public name of the server. Note: To have a space in your server name, you must use underscores `_` as spaces.
 
 `ServerPassword=Password123` - Sets a password to enter the server.
 
