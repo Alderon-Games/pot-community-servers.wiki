@@ -1,4 +1,4 @@
-How to setup MOTD (message of the day) on your community server!
+How to setup Message of the Day (MOTD) on your community server!
 
 ## Important Note: The server must be stopped / restarted for these changes to take effect.
 
