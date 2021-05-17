@@ -1,4 +1,40 @@
+The following are all the available server configuration options.
+
+To change the configuration options, click on Files and navigate to
+Path:
 `Config/WindowsServer/Game.ini`
+
+![](https://camo.githubusercontent.com/cbda0789ee41375e648eb08e4c4ecbcc1cf1ffd225878cbd5fee321bf7ac5b3d/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3430353332363731333630323537323239332f3834333738303431303233363630303332302f756e6b6e6f776e2e706e67)
+
+## IGameSession Options
+
+`ServerName=MyServer` - Specifies the public name of the server.
+
+`ServerPassword=Password123` - Sets a password to enter the server.
+
+`bServerPaidUsersOnly=false` - Specifies if the server allows free-to-play users to join.
+
+`bServerAllowChat=true` - Enables or disables text chat for the entire server.
+
+`bServerGlobalChat=true` - Enables or disables the global chat channel on the server.
+
+`bServerBattleye=true` - Enables or disables BattlEye anti-cheat.
+
+`bServerFish=true` - Enables or disables fish spawning.
+
+`bServerWaterQualitySystem=true` - Enables or disables the water quality system.
+
+`bServerWaystoneCooldownRemoval=true` - Enables or disables the ability for players to spend marks to insta-cooldown Waystones.
+
+`bServerFallDamage=true` - Enables or disables fall damage for all users on the server.
+
+`ServerDiscord=` - Specifies the connected community Discord server.
+
+`bServerAutoRestart=false` - Enables automatic server restarts.
+
+`RestartLengthInSeconds=10800` - Specifies the time between automatic server restarts in seconds. Players will be warned every 2,1 hours - 30,10,5,1 minutes - 10,5,4,3,2,1 seconds before restart.
+
+## Example:
 
 ```
 [/Script/PathOfTitans.IGameSession]
@@ -18,6 +54,19 @@ ServerDiscord=
 bServerAutoRestart=false
 RestartLengthInSeconds=10800
 ```
+## IGameMode Options
+
+`ServerStartingTime=1350` - Specifies the time of day the server begins at after a restart.
+
+`bServerDynamicTimeOfDay=1` - Specifies if the server uses a fixed or dynamic time of day.
+
+`ServerDayLength=240` - Specified the length (in minutes) of a full day cycle.
+
+`MaxGroupSize=10` - Sets the maximum number of slots allowed for player groups.
+
+`MaxGroupLeaderCommunicationDistance=50000` - Sets the distance in meters for players to be able to see their other group members.
+
+## Example:
 
 ```
 [/Script/PathOfTitans.IGameMode]
