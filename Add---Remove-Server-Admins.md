@@ -17,7 +17,7 @@ Path:
 
 GameUserSettings.ini
 ```
-[PathOfTitans.Mods]
+[/Script/PathOfTitans.IGameSession]
 ServerAdmins=048-236-424
 ```
 
