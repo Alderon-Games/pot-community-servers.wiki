@@ -1,4 +1,6 @@
-## List of Admin Chat Commands:
+# List of Admin Chat Commands:
+
+## Teleports:
 
 ```/teleport (coordinates)```  Example: ```/teleport (X=-91112.6875,Y=-176182.75,Z=13156.462891)```  Teleports yourself to the specified coordinates.
 
@@ -12,13 +14,15 @@
 
 ```/teleportall (coordinates)```  Example: ```/teleportall (X=-91112.6875,Y=-176182.75,Z=13156.462891)```  Teleports all users on the server to the specified coordinates.
 
-```/setmarks <number>```   Example: ```/setmarks 900```   Gives yourself a number of marks.
+## Change Stats:
 
-```/setmarks <number>```   Example: ```/setmarks 900```   Gives yourself a number of marks.
+```/setmarks <number>```   Example: ```/setmarks 900```   Sets your marks to the specified number.
+
+```/setmarks <user> <number>```   Example: ```/setmarks Jiggy 900```   Sets a players marks to the specified number.
 
 ```/heal```   Heals yourself.
 
-```/heal <name>```   Example: ```/heal Jiggy```  Heals the specified player
+```/heal <user>```   Example: ```/heal Jiggy```  Heals the specified player
 
 ```/godmode```   Apply godmode to yourself. Use this command to toggle it on/off.
 
@@ -27,18 +31,24 @@
 ```/hunger 100``` Sets your hunger to 100. Use ```/hunger <user> 100``` to set a user's stats.
 Other examples: ```/thirst 300```  ```/stamina Jiggy 50``` ```/oxygen 20```
 
+```/givequest <user> <questname>``` Example: ```/givequest Jiggy Collect Mushrooms``` Assigns the specified quest to that player.
+
+```/listpoi``` Lists all the POIs on the current map.
+
+```/listquests``` Lists all quests currently available.
+
+## Admin Tools
+
 ```/rules``` Lists the server's rules.
 
 ```/help``` Lists all the commands that player has access to with a short description of each.
 
 ```/save``` Forces a server save.
 
-```/promote <name> <adminrole>``` Example: ```/promote Jiggy dinomaster``` Promotes the player to the specified admin role.
+```/promote <user> <adminrole>``` Example: ```/promote Jiggy dinomaster``` Promotes the player to the specified admin role.
 
-```/demote <name>``` Example: ```/demote Jiggy``` Removes all admin roles of that player.
+```/demote <user>``` Example: ```/demote Jiggy``` Removes all admin roles of that player.
 
-```/givequest <name> <questname>``` Example: ```/givequest Jiggy Collect Mushrooms``` Assigns the specified quest to that player.
+```/kick <user> <kickreason>``` Example: ```/kick Jiggy Spamming the chat.``` Kicks the user with a message. You can optionally leave the message blank.
 
-```/listpoi``` Lists all the POIs on the current map.
-
-```/listquests``` Lists all quests currently available.
+```/ban <user> <banreason>``` Example: ```/kick Jiggy Breaking rule number 12``` Bans the user with a message. You can optionally leave the message blank.
