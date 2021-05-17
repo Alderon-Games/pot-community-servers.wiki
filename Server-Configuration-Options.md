@@ -35,7 +35,7 @@ Click on `Game.ini` to begin editing the file. All of the lines entered into thi
 
 `bServerFallDamage=true` - Enables or disables fall damage for all users on the server.
 
-`ServerDiscord=aY5CzgZk` - Specifies the connected community Discord server. This must be only the letters/numbers after the discord.gg part of the server invite link. Example: `https://discord.gg/aY5CzgZk` should only use `aY5CzgZk`
+`ServerDiscord=aY5CzgZk` - Specifies the connected community Discord server. This must be only the letters/numbers after the discord.gg part of the server invite link. Example: `https://discord.gg/aY5CzgZk` should only use `aY5CzgZk` Be sure to use a permanent invite link, or else it will expire.
 
 `bServerAutoRestart=false` - Enables automatic server restarts.
 
