@@ -9,7 +9,7 @@ How to setup Rules on your community server!
 Path:
 `/Rules.txt`
 
-MOTD.txt
+## Rules.txt
 ```
 1 - Please only attack camptos
 Thanks and have fun!
