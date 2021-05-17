@@ -12,6 +12,7 @@ Click on `Game.ini` to begin editing the file. All of the lines entered into thi
 ![](https://camo.githubusercontent.com/cbda0789ee41375e648eb08e4c4ecbcc1cf1ffd225878cbd5fee321bf7ac5b3d/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3430353332363731333630323537323239332f3834333738303431303233363630303332302f756e6b6e6f776e2e706e67)
 
 ## IGameSession Options
+Note: Each line must be listed under the corresponding header.
 
 `ServerName=My_Server` - Specifies the public name of the server. Note: To have a space in your server name, you must use underscores `_` as spaces.
 
@@ -42,6 +43,7 @@ Click on `Game.ini` to begin editing the file. All of the lines entered into thi
 `RestartLengthInSeconds=10800` - Specifies the time between automatic server restarts in seconds. Players will be warned every 2,1 hours - 30,10,5,1 minutes - 10,5,4,3,2,1 seconds before restart.
 
 ## IGameMode Options
+Note: Each line must be listed under the corresponding header.
 
 `ServerStartingTime=1350` - Specifies the time of day the server begins at after a restart. Time is scaled between 0-2400. Example: `100` = 1:00 AM, `1200` = 12:00 PM, and `1800` = 6:00 PM
 
