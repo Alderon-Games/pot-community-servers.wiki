@@ -27,6 +27,9 @@ EnabledMods=1
 EnabledMods=2
 `
 
+Your mod should now show up when restarting your server and auto download for people joining:
+![](https://cdn.discordapp.com/attachments/405326713602572293/843782909109469194/unknown.png)
+
 
 
 
