@@ -1,4 +1,6 @@
-How to setup mods on your community server!
+# How to setup mods on your community server!
+
+## Important Note: The server must be stopped / restarted for these changes to take effect.
 
 1. Select Files:
 ![](https://cdn.discordapp.com/attachments/405326713602572293/843780410236600320/unknown.png)
