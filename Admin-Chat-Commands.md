@@ -52,3 +52,5 @@ Other examples: ```/thirst 300```  ```/stamina Jiggy 50``` ```/oxygen 20```
 ```/kick <user> <kickreason>``` Example: ```/kick Jiggy Spamming the chat.``` Kicks the user with a message. You can optionally leave the message blank.
 
 ```/ban <user> <banreason>``` Example: ```/kick Jiggy Breaking rule number 12``` Bans the user with a message. You can optionally leave the message blank.
+
+```/restart <seconds>``` Example: ```/restart 120``` Restarts the server after the specified number of seconds.
