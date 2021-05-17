@@ -1,8 +1,9 @@
 The following are all the available server configuration options.
 
-To change the configuration options, click on Files and navigate to
-Path:
+To change the configuration options, click on Files and navigate to the following path:
 `Config/WindowsServer/Game.ini`
+
+Click on `Game.ini` to begin editing the file. All of the lines entered into this file will affect your server.
 
 ![](https://camo.githubusercontent.com/cbda0789ee41375e648eb08e4c4ecbcc1cf1ffd225878cbd5fee321bf7ac5b3d/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3430353332363731333630323537323239332f3834333738303431303233363630303332302f756e6b6e6f776e2e706e67)
 
@@ -34,7 +35,19 @@ Path:
 
 `RestartLengthInSeconds=10800` - Specifies the time between automatic server restarts in seconds. Players will be warned every 2,1 hours - 30,10,5,1 minutes - 10,5,4,3,2,1 seconds before restart.
 
-## Example:
+## IGameMode Options
+
+`ServerStartingTime=1350` - Specifies the time of day the server begins at after a restart.
+
+`bServerDynamicTimeOfDay=1` - Specifies if the server uses a fixed or dynamic time of day.
+
+`ServerDayLength=240` - Specified the length (in minutes) of a full day cycle.
+
+`MaxGroupSize=10` - Sets the maximum number of slots allowed for player groups.
+
+`MaxGroupLeaderCommunicationDistance=50000` - Sets the distance in meters for players to be able to see their other group members.
+
+## Example Contents of **Game.ini**
 
 ```
 [/Script/PathOfTitans.IGameSession]
@@ -53,22 +66,7 @@ ServerDiscord=
 ; Notification at: 2,1 hours - 30,10,5,1 minutes - 10,5,4,3,2,1 seconds before restart
 bServerAutoRestart=false
 RestartLengthInSeconds=10800
-```
-## IGameMode Options
 
-`ServerStartingTime=1350` - Specifies the time of day the server begins at after a restart.
-
-`bServerDynamicTimeOfDay=1` - Specifies if the server uses a fixed or dynamic time of day.
-
-`ServerDayLength=240` - Specified the length (in minutes) of a full day cycle.
-
-`MaxGroupSize=10` - Sets the maximum number of slots allowed for player groups.
-
-`MaxGroupLeaderCommunicationDistance=50000` - Sets the distance in meters for players to be able to see their other group members.
-
-## Example:
-
-```
 [/Script/PathOfTitans.IGameMode]
 ; Time of Day that the game starts with 0-2400
 ServerStartingTime=1350
