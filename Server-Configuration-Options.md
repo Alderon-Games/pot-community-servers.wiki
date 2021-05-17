@@ -39,7 +39,7 @@ Click on `Game.ini` to begin editing the file. All of the lines entered into thi
 
 ## IGameMode Options
 
-`ServerStartingTime=1350` - Specifies the time of day the server begins at after a restart.
+`ServerStartingTime=1350` - Specifies the time of day the server begins at after a restart. Time is scaled between 0-2400. Example: `100` = 1:00 AM, `1200` = 12:00 PM, and `1800` = 6:00 PM
 
 `bServerDynamicTimeOfDay=1` - Specifies if the server uses a fixed or dynamic time of day.
 
@@ -47,14 +47,16 @@ Click on `Game.ini` to begin editing the file. All of the lines entered into thi
 
 `MaxGroupSize=10` - Sets the maximum number of slots allowed for player groups.
 
-`MaxGroupLeaderCommunicationDistance=50000` - Sets the distance in meters for players to be able to see their other group members.
+`MaxGroupLeaderCommunicationDistance=50000` - Sets the distance (in meters) for players to be able to see their other group members.
 
 ## Example Contents of **Game.ini**
+
+Note: Each line must be listed under the corresponding header.
 
 ```
 [/Script/PathOfTitans.IGameSession]
 ServerName=Server
-ServerPassword=
+ServerPassword=Password123
 bServerPaidUsersOnly=false
 bServerAllowChat=true
 bServerGlobalChat=true
@@ -64,8 +66,6 @@ bServerWaterQualitySystem=true
 bServerWaystoneCooldownRemoval=true
 bServerFallDamage=true
 ServerDiscord=
-; 3 hour auto restarts
-; Notification at: 2,1 hours - 30,10,5,1 minutes - 10,5,4,3,2,1 seconds before restart
 bServerAutoRestart=false
 RestartLengthInSeconds=10800
 
@@ -76,7 +76,6 @@ ServerStartingTime=1350
 bServerDynamicTimeOfDay=1
 ; Length in Minutes of a Full Day Cycle
 ServerDayLength=240
-
 MaxGroupSize=10
 MaxGroupLeaderCommunicationDistance=50000
 ```
