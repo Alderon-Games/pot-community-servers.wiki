@@ -14,7 +14,7 @@ How to ban users on your community server!
 Path:
 `/Config/WindowsServer/Game.ini`
 
-TIP: You can use in-line comments to list the usernames of the players for better organization.
+TIP: You can use in-line comments (using a semicolon) to list the usernames of the players for better organization.
 
 ## Example Game.ini
 ```
