@@ -3,7 +3,7 @@ The following are all the available server configuration options.
 To change the configuration options, click on Files and navigate to the following path:
 `Config/WindowsServer/Game.ini`
 
-Click on `Game.ini` to begin editing the file. All of the lines entered into this file will affect your server.
+Click on `Game.ini` to begin editing the file. All of the lines entered into this file will affect your server. When you are happy with your server configuration options, click save.
 
 ![](https://camo.githubusercontent.com/cbda0789ee41375e648eb08e4c4ecbcc1cf1ffd225878cbd5fee321bf7ac5b3d/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3430353332363731333630323537323239332f3834333738303431303233363630303332302f756e6b6e6f776e2e706e67)
 
