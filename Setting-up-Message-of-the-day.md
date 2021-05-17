@@ -9,7 +9,7 @@ How to setup MOTD (message of the day) on your community server!
 Path:
 `/MOTD.txt`
 
-MOTD.txt
+## MOTD.txt
 ```
 Hello everyone welcome to my community sever!
 Thanks and have fun!
