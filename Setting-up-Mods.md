@@ -8,6 +8,8 @@ How to setup mods on your community server!
 4. Create a file called GameUserSettings.ini
 5. Place the following contents in the file and change the mod id to the one you want.
 
+![](https://cdn.discordapp.com/attachments/405326713602572293/843781018229145600/unknown.png)
+
 Path:
 `/Config/WindowsServer/GameUserSettings.ini`
 
