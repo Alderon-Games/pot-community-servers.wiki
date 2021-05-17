@@ -29,7 +29,14 @@ BannedUsers=(Username="KangarooBoing88",UniqueID="766-980-003") ;Broke rule 12 a
 ```
 # Banning Players In-Game
 
+## Via Chat Commands
+
 Log into your server and issue the following command: `/ban <playername> <kick reason>` Example: `/ban Jiggy Breaking rule 12`
 
 You can leave the ban reason blank if desired.
 
+## Via Spectator Tool
+
+While in Spectator Mode, you are able to click "Ban" next to the player's name to ban them from the server. Upon banning a player, it will prompt you for a ban reason. This is optional, and can be left blank if desired.
+
+![](https://camo.githubusercontent.com/4a10e6549aed7ba01a89940633931e3ab10ad6746f727430cb5cece0c8ed6db1/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3633393432343530373830363734343630392f3834333830393331333035393633353230302f756e6b6e6f776e2e706e67)
