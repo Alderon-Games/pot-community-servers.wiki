@@ -1,4 +1,4 @@
-# How to setup mods on your community server!
+How to setup mods on your community server!
 
 ## Important Note: The server must be stopped / restarted for these changes to take effect.
 
