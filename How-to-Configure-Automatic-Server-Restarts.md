@@ -22,7 +22,7 @@ RestartLengthInSeconds=10800
 
 # Configure Restarts through the Automatic Restart Tool Panel
 
-**NOTE:** The Automatic Restart Tool panel will NOT warn players in-game of restarts and can make it look like the server has crashed. We highly reccomend using the above methods instead of this panel. 
+**NOTE:** The Automatic Restart Tool panel will NOT warn players in-game of restarts and can make it look like the server has crashed. We highly reccomend using Game.ini method instead of this panel. 
 
 First, expand the Automatic Restart Tool panel.
 
