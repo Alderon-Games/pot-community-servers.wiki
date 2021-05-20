@@ -42,6 +42,8 @@ Note: Each line must be listed under the corresponding header.
 
 `RestartLengthInSeconds=10800` - Specifies the time between automatic server restarts in seconds. Players will be warned every 2,1 hours - 30,10,5,1 minutes - 10,5,4,3,2,1 seconds before restart.
 
+`bServerAllowMap=true` - Enables or disables the map and minimap for the entire server.
+
 ## IGameMode Options
 Note: Each line must be listed under the corresponding header.
 
