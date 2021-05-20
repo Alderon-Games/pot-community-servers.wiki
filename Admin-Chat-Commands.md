@@ -56,3 +56,5 @@ Other examples: ```/thirst 300```  ```/stamina Jiggy 50``` ```/oxygen 20```
 ```/ban <user> <banreason>``` Example: ```/ban Jiggy Breaking rule number 12``` Bans the user with a message. You can optionally leave the message blank.
 
 ```/restart <seconds>``` Example: ```/restart 120``` Restarts the server after the specified number of seconds.
+
+`/announce <message>` Example: `/announce Everyone kill Jiggy for bonus points!` Makes an announcement to everyone on the server.
