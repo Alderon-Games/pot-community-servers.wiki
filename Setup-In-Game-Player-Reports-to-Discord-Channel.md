@@ -7,15 +7,17 @@
 2. Enter the Config folder. If this folder does not exist, create a folder called `Config` by clicking "Options > Create folder" at the top right.
 3. Enter the WindowsServer folder. If this folder does not exist, create a folder called `WindowsServer` by clicking "Options > Create folder" at the top right.
 4. Inside the WindowsServer folder, edit the Game.ini file. If this file does not exist, create a file called `Game.ini` by clicking "Options > Create file"
-5. Underneath the `[/Script/PathOfTitans.IGameSession]` header, create an entry `ReportPlayerWebhook="https://discord-webhook-url-here/"`
+5. Underneath the `[ServerWebhooks]` header, create an entry `PlayerReport="https://discord-webhook-url-here/"`
 
 Path:
 `/Config/WindowsServer/Game.ini`
 
 ## Example Game.ini
 ```
-[/Script/PathOfTitans.IGameSession]
-ReportPlayerWebhook="https://discord-webhook-url-here/"
+[ServerWebhooks]
+bEnabled=true
+Format="Discord"
+PlayerReport="https://discord-webhook-url-here/"
 ```
 
 ## Creating Discord Webhooks
