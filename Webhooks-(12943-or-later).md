@@ -15,8 +15,12 @@ Path:
 ## Example Game.ini
 ```
 [ServerWebhooks]
+[ServerWebhooks]
+; Set this to true if you want the server to call webhooks
 bEnabled=false
 ; Discord or General
+; Discord will format the messsage for posting directly to the channel
+; General will format the message to be consumed by your own website / server / backend
 Format="Discord"
 PlayerReport="https://discord-webhook-url-here/"
 PlayerLogin=""
