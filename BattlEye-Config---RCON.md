@@ -44,3 +44,5 @@ MaxPing=0
 
 4. You can run commands on players and kick / ban them:
 ![](https://cdn.discordapp.com/attachments/844259654058246174/845443557296701471/unknown.png)
+
+![](https://cdn.discordapp.com/attachments/844259654058246174/845441687371513897/unknown.png)
