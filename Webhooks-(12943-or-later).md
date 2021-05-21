@@ -15,7 +15,6 @@ Path:
 ## Example Game.ini
 ```
 [ServerWebhooks]
-[ServerWebhooks]
 ; Set this to true if you want the server to call webhooks
 bEnabled=false
 ; Discord or General
