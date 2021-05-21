@@ -18,7 +18,7 @@ Path:
 ; Enabled / true / false
 bEnabled=true
 ; Logs eg PathOfTitans/Plugins/BattlEye/ThirdParty/Win64/BEServer_x64.log
-bLogging=true
+bLogging=false
 ; Port Number for Rcon (0 = Auto Detect / Game Port + 2) eg 7779
 ; 7777 = Default Game Port
 ; 7778 = Default Query Port + 1
