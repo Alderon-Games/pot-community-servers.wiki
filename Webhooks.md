@@ -16,7 +16,7 @@ Path:
 ```
 [ServerWebhooks]
 ; Set this to true if you want the server to call webhooks
-bEnabled=false
+bEnabled=true
 ; Discord or General
 ; Discord will format the messsage for posting directly to the channel
 ; General will format the message to be consumed by your own website / server / backend
