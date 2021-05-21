@@ -43,13 +43,13 @@ You can create a Discord webhook for your Discord channel by following these ste
 
 ![](https://cdn.discordapp.com/attachments/193204194117681154/845301124818272286/unknown.png)
 
-## Webhook List
+# Webhook List
 
-#### PlayerReport
-Called when a player reports someone else in-game.
+## PlayerReport
+#### Called when a player reports someone else in-game.
 
-- PlayerLogin
-# Called when a player logs in.
+## PlayerLogin
+#### Called when a player logs in.
 
 - PlayerLogout
 Called when a player logs out.
