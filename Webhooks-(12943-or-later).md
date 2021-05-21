@@ -46,24 +46,34 @@ You can create a Discord webhook for your Discord channel by following these ste
 ## Webhook List
 
 #### PlayerReport
-
+Called when a player reports someone else in-game.
 
 - PlayerLogin
+Called when a player logs in.
 
 - PlayerLogout
+Called when a player logs out.
 
 - PlayerKilled
+Called when a player is killed
 
 - PlayerQuestComplete
+Called when a player completes a quest
 
 - PlayerQuestFailed
+Called when a player fails a quest
 
 - PlayerRespawn
+Called when a player respawns.
 
 - PlayerWaystone
+Called when a player uses a waystone to teleport someone
 
-- ServerRestart=
+- ServerRestart
+Called with server restart warning notices to relay these in discord.
 
 - AdminSpectate
+Called when an admin activates the spectator mode.
 
 - AdminCommand
+Called when an admin runs a server command using chat.
