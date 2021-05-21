@@ -34,10 +34,12 @@ MaxPing=0
 ![](https://cdn.discordapp.com/attachments/844259654058246174/845443274244358184/unknown.png)
 
 2. Press connect and join your server, you will see yourself join in rcon eg:
+```
 (2021-05-22 | 09:27:35) : Player #0 AlderonMatt (XXX.XXX.XXX.XXX:2058) connected
 (2021-05-22 | 09:27:46) : Player #0 AlderonMatt - BE GUID: 29688ed81c1e2c84a2d4503168163bc2
 (2021-05-22 | 09:27:47) : Verified GUID (29688ed81c1e2c84a2d4503168163bc2) of player #0 AlderonMatt
 (2021-05-22 | 09:27:47) : Connected to BE Master
+```
 
 3. You can use the UI to run commands, kick people. As this RCON is made for Arma 3. Not all commands will work for Path of Titans.
 ![](https://cdn.discordapp.com/attachments/844259654058246174/845443431207403580/unknown.png)
