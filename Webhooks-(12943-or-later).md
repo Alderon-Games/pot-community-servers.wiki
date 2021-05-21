@@ -42,3 +42,28 @@ You can create a Discord webhook for your Discord channel by following these ste
 3. Copy the webhook URL and paste it into your Game.ini file.
 
 ![](https://cdn.discordapp.com/attachments/193204194117681154/845301124818272286/unknown.png)
+
+## Webhook List
+
+#### PlayerReport
+
+
+- PlayerLogin
+
+- PlayerLogout
+
+- PlayerKilled
+
+- PlayerQuestComplete
+
+- PlayerQuestFailed
+
+- PlayerRespawn
+
+- PlayerWaystone
+
+- ServerRestart=
+
+- AdminSpectate
+
+- AdminCommand
