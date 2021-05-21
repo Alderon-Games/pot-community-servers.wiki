@@ -21,7 +21,7 @@ ReportPlayerWebhook="https://discord-webhook-url-here/"
 ## Creating Discord Webhooks
 
 You can create a Discord webhook for your Discord channel by following these steps:
-1. Go into your desired channel settings and selecting "Integrations"
+1. Go into your desired channel settings and select "Integrations"
 2. Create a new webhook.
 3. Copy the webhook URL and paste it into your Game.ini file.
 
