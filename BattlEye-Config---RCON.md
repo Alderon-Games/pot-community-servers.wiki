@@ -18,9 +18,13 @@ Path:
 ; Enabled / true / false
 bEnabled=true
 ; Logs eg PathOfTitans/Plugins/BattlEye/ThirdParty/Win64/BEServer_x64.log
-bLogging=false
-; Port Number for Rcon (Leave this commented out unless you are using your own server hardware)
-;RconPort=7778
+bLogging=true
+; Port Number for Rcon (0 = Auto Detect / Game Port + 2) eg 7779
+; 7777 = Default Game Port
+; 7778 = Default Query Port + 1
+; 7779 = Default BattlEye Port + 2
+; 7780 = Default Stats Port + 3
+RconPort=0
 ; Rcon Password (Empty = Disabled)
 RconPassword=""
 ; Max Ping (0 = Disabled)
