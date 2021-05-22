@@ -32,14 +32,14 @@ EnabledMods=1
 EnabledMods=2
 ```
 
-# Example Engine.ini
+# Example Game.ini
 
 Path:
-`/Config/WindowsServer/Engine.ini`
+`/Config/WindowsServer/Game.ini`
 
 ```
-[/Script/EngineSettings.GameMapsSettings]
-ServerDefaultMap=TheGrimExpanse
+[/Script/PathOfTitans.IGameSession]
+ServerMap=TheGrimExpanse
 ```
 
 Your mod should now show up when restarting your server and auto download for people joining:
