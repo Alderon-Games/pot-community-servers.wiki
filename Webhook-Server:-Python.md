@@ -1,3 +1,5 @@
+## This tutorial is for advanced users who are writing discord bots and services in Python and would like a way to access the Webhook data to re-format and display in discord and do various other actions with the server.
+
 1. Install Python 3
 
 2. Run Following commands in command prompt
