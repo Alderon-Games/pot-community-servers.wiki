@@ -26,7 +26,9 @@ Path:
 
 ```
 [PathOfTitans.Mods]
+; Mod Id 1 = TheGrimExpanse
 EnabledMods=1
+; Mod Id 2 = Stoneclaw Highlands (this is a example of mod stacking)
 EnabledMods=2
 ```
 
