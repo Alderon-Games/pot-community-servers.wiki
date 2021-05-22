@@ -50,6 +50,22 @@ You can create a Discord webhook for your Discord channel by following these ste
 ## PlayerReport
 #### Called when a player reports someone else in-game.
 
+```
+{
+  "ReporterPlayerName": "Test1",
+  "ReporterAlderonId": "048-236-424",
+  "ServerName": "Server",
+  "Secure": true,
+  "LastDamageCauser": "000-000-000",
+  "ReportType": "Killed By User",
+  "ReportReason": "KOS (Killed on Sight)",
+  "Message": "please help!",
+  "Location": "(X=328866.125,Y=-130023.359375,Z=853.25)",
+  "Version": "0.0.0.12968",
+  "Platform": "Desktop"
+}
+```
+
 ## PlayerLogin
 #### Called when a player logs in.
 
