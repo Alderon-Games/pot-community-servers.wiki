@@ -66,6 +66,7 @@ You can create a Discord webhook for your Discord channel by following these ste
 ## PlayerLogout
 #### Called when a player logs out.
 
+```
 {
   "ServerName": "Server",
   "PlayerName": "Test1",
