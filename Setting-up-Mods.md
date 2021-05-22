@@ -30,6 +30,16 @@ EnabledMods=1
 EnabledMods=2
 ```
 
+# Example Engine.ini
+
+Path:
+`/Config/WindowsServer/Engine.ini`
+
+```
+[/Script/EngineSettings.GameMapsSettings]
+ServerDefaultMap=TheGrimExpanse
+```
+
 Your mod should now show up when restarting your server and auto download for people joining:
 
 ![](https://cdn.discordapp.com/attachments/405326713602572293/843782909109469194/unknown.png)
