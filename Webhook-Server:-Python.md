@@ -43,5 +43,5 @@ python app.py
 bEnabled=true
 Format="General"
 ; Replace the below IP with the final IP of your web service.
-PlayerLogin="http://127.0.0.1:80/"
+PlayerLogin="http://127.0.0.1:80/pot/login"
 ```
