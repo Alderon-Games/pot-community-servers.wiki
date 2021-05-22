@@ -1,0 +1,47 @@
+1. Install Python 3
+
+2. Run Following commands in command prompt
+```
+mkdir WebhookServerDemo
+cd WebhookServerDemo
+```
+
+```
+pip install pipenv
+pipenv install Flask
+pipenv shell
+```
+
+3. Create app.py in the WebhookServerDemo folder
+```
+from flask import Flask, request
+app = Flask(__name__)
+
+@app.route('/pot/login', methods=['POST'])
+def login():
+    request_data = request.get_json()
+
+    ServerName = request_data['ServerName']
+    PlayerName = request_data['PlayerName']
+    AlderonId = request_data['AlderonId']
+    BattlEyeGUID = request_data['BattlEyeGUID']
+    bServerAdmin = request_data['bServerAdmin']
+    
+if __name__ == '__main__':
+    # run app in debug mode on port 80
+    app.run(debug=True, port=80)
+```
+
+4. Run
+```
+python app.py
+```
+
+5. Setup In-game Webhook Event (Game.ini)
+```
+[ServerWebhooks]
+bEnabled=true
+Format="General"
+; Replace the below IP with the final IP of your web service.
+PlayerLogin="http://127.0.0.1:80/"
+```
