@@ -53,6 +53,16 @@ You can create a Discord webhook for your Discord channel by following these ste
 ## PlayerLogin
 #### Called when a player logs in.
 
+```
+{
+  "ServerName": "Server",
+  "PlayerName": "Test1",
+  "AlderonId": "048-236-424",
+  "BattlEyeGUID": "05db16f3014acfdd6cc48dc7ce99168e",
+  "bServerAdmin": false
+}
+```
+
 ## PlayerLogout
 #### Called when a player logs out.
 
