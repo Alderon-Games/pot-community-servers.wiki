@@ -1,3 +1,5 @@
+Webhooks allow external services to be notified when certain events happen. When the specified events happen, we’ll send a POST request to each of the URLs you provide. 
+
 ## Important Note: The server must be stopped / restarted for these changes to take effect.
 
 1. Select "Files" from the Tools panel:
