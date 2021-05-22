@@ -6,6 +6,8 @@ How to setup mods on your community server!
 
 ![](https://cdn.discordapp.com/attachments/405326713602572293/843780410236600320/unknown.png)
 
+## Setting up the mod to auto download and load on the server
+
 2. Navigate to the following path: `Config/WindowsServer/GameUserSettings.ini`
 3. Click on `GameUserSettings.ini` to begin editing the file. All of the lines entered into this file will affect your server. When you are happy with your server configuration options, click save.
 4. Under the header `[PathOfTitans.Mods]` add the line `EnabledMods=1` where `1` is the number of the mod you want to use for your server. 1 is the unique identifier of the mod to enable which will automatically be downloaded and enabled on restart. You can add additional lines to enable more then one mod at once.
