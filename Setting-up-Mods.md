@@ -10,6 +10,11 @@ How to setup mods on your community server!
 3. Click on `GameUserSettings.ini` to begin editing the file. All of the lines entered into this file will affect your server. When you are happy with your server configuration options, click save.
 4. Under the header `[PathOfTitans.Mods]` add the line `EnabledMods=1` where `1` is the number of the mod you want to use for your server. 1 is the unique identifier of the mod to enable which will automatically be downloaded and enabled on restart. You can add additional lines to enable more then one mod at once.
 
+## If the mod uses a map you will need to change the default server map.
+5. Navigate to the following path: `Config/WindowsServer/Engine.ini`
+6. Click on `Engine.ini` to begin editing the file. All of the lines entered into this file will affect your server. When you are happy with your server configuration options, click save.
+7. Under the header `[/Script/EngineSettings.GameMapsSettings]` add the line `ServerDefaultMap=TheGrimExpanse` where `TheGrimExpanse` is the map name of the mod you want to use for your server. 
+
 ![](https://cdn.discordapp.com/attachments/405326713602572293/843781018229145600/unknown.png)
 
 # Example GameUserSettings.ini
