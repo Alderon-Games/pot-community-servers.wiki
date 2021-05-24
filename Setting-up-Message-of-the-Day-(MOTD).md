@@ -40,7 +40,8 @@ You must close formatting with `</>`
 ## Example MOTD.txt
 ```
 <title>Hello everyone welcome to my community sever!</>
-<blue>Join us every Friday and Saturday for the Sarco dance-off competition. Winners get 100 marks and a Dance Master role on our Discord server!</>
+<blue>Join us every Friday and Saturday for the Sarco dance-off competition.</>
+<small>Winners get 100 marks and a Dance Master role on our Discord server!</>
 
 Thanks and have fun!
 ```
