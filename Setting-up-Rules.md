@@ -12,13 +12,41 @@ How to setup Rules on your community server!
 Path:
 `/Rules.txt`
 
-Note: Formatting and markdown is currently not supported on the server rules text display.
+## Formatting:
+Formatting cannot be combined (example, `<title><red>This is my title!</></>` will only use the title format).
+
+You must close formatting with `</>`
+
+`<title>` - Largest title font size.
+
+`<large>` - Large font size.
+
+`<small>` - Small font size.
+
+`<red>` - Use red text colour.
+
+`<orange>` - Use orange text colour.
+
+`<yellow>` - Use yellow text colour.
+
+`<green>` - Use green text colour.
+
+`<blue>` - Use blue text colour.
+
+`<purple>` - Use purple text colour.
+
+`<white>` - Use white text colour.
 
 ## Example Rules.txt
 ```
-1 - Please only attack Camptos.
-2 - Corpse Cove is closed due to dirty water.
-Thanks, and have fun!
+<title>Jiggy Server Rules</>
+<red>1 - Please only attack Camptos.</>
+Camptosauruses are very evil!
+
+<orange>2 - Corpse Cove is closed due to dirty water.</>
+
+These are the only rules on this server!
+<large>Thanks, and have fun!</>
 ```
 
 
