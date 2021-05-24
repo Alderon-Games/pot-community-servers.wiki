@@ -12,11 +12,36 @@ How to setup a Message of the Day (MOTD) on your community server!
 Path:
 `/MOTD.txt`
 
-Note: Formatting and markdown is currently not supported on the server MOTD text display.
+## Formatting:
+Formatting cannot be combined (example, `<title><red>This is my title!</></>` will only use the title format).
+
+You must close formatting with `</>`
+
+`<title>` - Largest title font size.
+
+`<large>` - Large font size.
+
+`<small>` - Small font size.
+
+`<red>` - Use red text colour.
+
+`<orange>` - Use orange text colour.
+
+`<yellow>` - Use yellow text colour.
+
+`<green>` - Use green text colour.
+
+`<blue>` - Use blue text colour.
+
+`<purple>` - Use purple text colour.
+
+`<white>` - Use white text colour.
 
 ## Example MOTD.txt
 ```
-Hello everyone welcome to my community sever!
+<title>Hello everyone welcome to my community sever!</>
+<blue>Join us every Friday and Saturday for the Sarco dance-off competition. Winners get 100 marks and a Dance Master role on our Discord server!</>
+
 Thanks and have fun!
 ```
 
