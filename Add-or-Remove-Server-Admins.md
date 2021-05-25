@@ -22,6 +22,7 @@ TIP: You can use in-line comments (using a semicolon) to add notes about admins 
 ```
 [/Script/PathOfTitans.IGameSession]
 ServerAdmins=048-236-424
-ServerAdmins=123-456-789 ;Best friends with KangarooBoing88
+;Best friends with KangarooBoing88
+ServerAdmins=123-456-789
 ServerAdmins=543-226-532
 ```
