@@ -10,7 +10,7 @@ How to setup mods on your community server!
 
 2. Navigate to the following path: `Config/WindowsServer/GameUserSettings.ini`
 3. Click on `GameUserSettings.ini` to begin editing the file. All of the lines entered into this file will affect your server. When you are happy with your server configuration options, click save.
-4. Under the header `[PathOfTitans.Mods]` add the line `EnabledMods=1` where `1` is the number of the mod you want to use for your server. 1 is the unique identifier of the mod to enable which will automatically be downloaded and enabled on restart. You can add additional lines to enable more then one mod at once.
+4. Under the header `[PathOfTitans.Mods]` add the line `EnabledMods=UGC_M_DYV7XYEGX2_SK` where `UGC_M_DYV7XYEGX2_SK` is the Mod ID of the mod you want to use for your server. UGC_M_DYV7XYEGX2_SK is the unique MOD ID identifier of the mod to enable which will automatically be downloaded and enabled on restart. You can add additional lines to enable more then one mod at once.
 
 ## If the mod uses a map you will need to change the default server map.
 5. Navigate to the following path: `Config/WindowsServer/Game.ini`
@@ -19,6 +19,12 @@ How to setup mods on your community server!
 
 ![](https://cdn.discordapp.com/attachments/405326713602572293/843781018229145600/unknown.png)
 
+# Finding Mod IDs
+
+You can find the ID of mods by looking at their Mod ID in-game. Select the mod you are interested in, and note down the number on the page.
+
+![](https://cdn.discordapp.com/attachments/193204194117681154/850136552441249833/unknown.png)
+
 # Example GameUserSettings.ini
 
 Path:
@@ -26,10 +32,10 @@ Path:
 
 ```
 [PathOfTitans.Mods]
-; Mod Id 1 = TheGrimExpanse
-EnabledMods=1
-; Mod Id 2 = Stoneclaw Highlands (this is a example of mod stacking)
-EnabledMods=2
+;TheGrimExpanse
+EnabledMods="UGC_M_DYV7XYEGX2_SK"
+;German Shepard Mod (this is a example of mod stacking)
+EnabledMods="UGC_M_DYV7XYEGX2_SK"
 ```
 
 # Example Game.ini
