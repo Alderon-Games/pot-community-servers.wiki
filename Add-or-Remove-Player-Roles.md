@@ -24,6 +24,9 @@ Path:
 OverrideAdminChatColor=True/False
 Set to True to allow the specific player role chat color to override the default whitelisted admin chat color. Default value = False.
 
+AllowSpectatorAccess=True/False
+Set to True to allow the specific player role to access the "Spectator" mode and the admin panel. Default value = False.
+
 ```
 
 ## Example Commands.ini:
