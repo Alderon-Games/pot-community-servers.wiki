@@ -58,12 +58,12 @@ Commands in this section do not require permission to use.
 
 `/bring <user>` 
 > Example: `/bring Jiggy` Brings the user to your location. <br>
-> `Permission="teleport"`
+> `+Permission=teleport`
 
 `/goto <location>` 
 > Example `/goto talonspoint` <br>
 > Teleports you to the target location. The location can be either a username, a POI, or coordinates. <br>
-> `Permission="teleport"`
+> `+Permission=teleport`
 
 `/teleportall <POIname>`  
 > Example: `/teleportall talonspoint` <br>
@@ -100,17 +100,17 @@ Commands in this section do not require permission to use.
 `/hunger 100` 
 > Sets your hunger to 100. Use `/hunger <user> 100` to set a user's stats.
 Other examples: `/thirst 300`  `/stamina Jiggy 50` `/oxygen 20`<br>
-> `Permission="modify attribute"`
+> `+Permission=modify attribute`
 
 `/modattr <user> <attribute> <value>` 
 > Example: `/modattr Jiggy Stamina -100` <br>
 > Modifies the user's attribute by the value specified. This is additive, rather than `/setattr`, which overrides the value. Some common attributes are `Health` `MaxHealth` `Stamina` `Hunger` `MaxHunger` <br>
-> `Permission="modify attribute"`
+> `+Permission=modify attribute`
 
 `/setattr <user> <attribute> <value>` 
 > Example: `/setattr Jiggy Stamina 20` <br>
 > Sets the user's attribute to the value specified. <br>
-> `Permission="modify attribute"`
+> `+Permission=modify attribute`
 
 `/givequest <user> <questname>` 
 > Example: `/givequest Jiggy Collect Mushrooms` <br>
@@ -143,7 +143,7 @@ Other examples: `/thirst 300`  `/stamina Jiggy 50` `/oxygen 20`<br>
 
 `/cancelrestart` 
 > Cancels the server restart. <br>
-> `permission="restart"`
+> `+Permission=restart`
 
 `/announce <message>` 
 > Example: `/announce Everyone kill Jiggy for bonus points!` <br>
@@ -165,8 +165,8 @@ Other examples: `/thirst 300`  `/stamina Jiggy 50` `/oxygen 20`<br>
 `/timeofday <time>` 
 > Example: `/timeofday night` <br>
 > Sets the time of day. Available times are `morning` `night` `day` and optionally you can specify a number for more precise time, example: `/timeofday 2000`. Midday is 1200 and midnight is 2400 or 0.<br>
-> Permission="time of day"
+> `+Permission=time of day`
 
 `/night` 
 > Shorthand for `/timeofday night`. Other shorthand time commands are `/day` and `/morning`<br>
-> `permission="time of day"` 
+> `+Permission=time of day` 
