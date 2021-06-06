@@ -2,6 +2,8 @@
 
 To use these commands, simply log into your server and open the text chat in-game. Type your command and hit "Enter" to execute the command. Text commands can also be used when in Spectator Mode.
 
+Optional parameters can be added anywhere inside the command and will change the way the command works. Example is /teleport - By default, it teleports safely, making sure the player is on ground and not inside anything. But the keyword `unsafe` will stop the teleport from checking for a safe location. (Revision 13190)
+
 When creating player roles, the permission to allow any command is the name of the command unless otherwise stated, for example, "/bring" relies on the "teleport" permission, so you would allow that permission. (In revision 13169)
 
 ## Everyone's Commands:
@@ -38,31 +40,38 @@ Commands in this section do not require permission to use.
 
 `/teleport (coordinates)`  
 > Example: `/teleport (X=-91112.6875,Y=-176182.75,Z=13156.462891)` <br>
->  Teleports yourself to the specified coordinates.
+>  Teleports yourself to the specified coordinates. <br>
+> `unsafe` Optional parameter, use to change from a safe teleport to an unsafe teleport
 
 `/teleport <user> (coordinates)`  
 > Example: `/teleport Jiggy (X=-91112.6875,Y=-176182.75,Z=13156.462891)`  <br>
-> Teleports the user to the specified coordinates.
+> Teleports the user to the specified coordinates. <br>
+> `unsafe` Optional parameter, use to change from a safe teleport to an unsafe teleport
 
 `/teleport <user> <user>`  
 > Example: `/teleport Bob Steve`  <br>
-> Teleports the first user to the second user.
+> Teleports the first user to the second user. <br>
+> `unsafe` Optional parameter, use to change from a safe teleport to an unsafe teleport
 
 `/teleport <POIname>`  
 > Example: `/teleport talonspoint`  <br>
-> Teleports yourself to a point within the specified POI.
+> Teleports yourself to a point within the specified POI. <br>
+> `unsafe` Optional parameter, use to change from a safe teleport to an unsafe teleport
 
 `/teleport <user> <POIname>`  
 > Example: `/teleport Jiggy talonspoint` <br>
-> Teleports the user to a point within the specified POI.
+> Teleports the user to a point within the specified POI. <br>
+> `unsafe` Optional parameter, use to change from a safe teleport to an unsafe teleport
 
 `/bring <user>` 
 > Example: `/bring Jiggy` Brings the user to your location. <br>
-> `+Permission=teleport`
+> `unsafe` Optional parameter, use to change from a safe teleport to an unsafe teleport <br>
+> `+Permission=teleport` 
 
 `/goto <location>` 
 > Example `/goto talonspoint` <br>
 > Teleports you to the target location. The location can be either a username, a POI, or coordinates. <br>
+> `unsafe` Optional parameter, use to change from a safe teleport to an unsafe teleport <br>
 > `+Permission=teleport`
 
 `/teleportall <POIname>`  
