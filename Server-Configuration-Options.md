@@ -44,6 +44,8 @@ Note: Each line must be listed under the corresponding header.
 
 `bServerAllowMap=true` - Enables or disables the map and minimap for the entire server.
 
+`+AllowedCharacters=DinosaurName` - Disables all dinosaurs except the listed dinosaurs. [More information here.](https://github.com/Alderon-Games/pot-community-servers/wiki/Enabling-and-Disabling-Dinosaurs)
+
 ## IGameMode Options
 Note: Each line must be listed under the corresponding header.
 
