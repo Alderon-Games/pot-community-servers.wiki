@@ -1,6 +1,6 @@
 ## Important Note: The server must be stopped / restarted for these changes to take effect.
 
-To disable certain base game dinosaurs, 
+How to enable and disable certain base game dinosaurs.
 
 1. Select "Files" from the Tools panel:
 
