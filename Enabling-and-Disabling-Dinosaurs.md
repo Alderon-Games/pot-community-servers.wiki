@@ -42,7 +42,7 @@ For modded dinosaurs, you will need to find the name of the dinosaurs you want t
 
 ```
 [/Script/PathOfTitans.IGameSession]
-+AllowedCharacters=Struthiomimus
-+AllowedCharacters=Suchomimus
+AllowedCharacters=Struthiomimus
+AllowedCharacters=Suchomimus
 ```
 Note: Each option must be on its own line or else it will not work.
