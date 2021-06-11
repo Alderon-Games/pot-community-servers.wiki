@@ -36,6 +36,7 @@ Set to True to allow the specific player role to access the "Spectator" mode and
 +Permission=teleportall
 ChatColor=(R=0,G=255,B=0,A=255)
 OverrideAdminChatColor=True
+ReservedSlot=True
 
 [PlayerRoles]
 123-456-789=Teleporter
