@@ -42,6 +42,8 @@ Note: Each line must be listed under the corresponding header.
 
 `RestartLengthInSeconds=10800` - Specifies the time between automatic server restarts in seconds. Players will be warned every 2,1 hours - 30,10,5,1 minutes - 10,5,4,3,2,1 seconds before restart.
 
+`ServerDeadBodyTime=0` - Specifies how long a dead body will persist for in seconds. A value of 0 means it will persist forever. 
+
 `bServerAllowMap=true` - Enables or disables the map and minimap for the entire server.
 
 `+AllowedCharacters=DinosaurName` - Disables all dinosaurs except the listed dinosaurs. [More information here.](https://github.com/Alderon-Games/pot-community-servers/wiki/Enabling-and-Disabling-Dinosaurs)
@@ -80,6 +82,7 @@ bServerFallDamage=true
 ServerDiscord=
 bServerAutoRestart=false
 RestartLengthInSeconds=10800
+ServerDeadBodyTime=0
 
 [/Script/PathOfTitans.IGameMode]
 ; Time of Day that the game starts with 0-2400
