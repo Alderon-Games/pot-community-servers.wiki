@@ -179,3 +179,6 @@ Other examples: `/thirst 300`  `/stamina Jiggy 50` `/oxygen 20`<br>
 `/night` 
 > Shorthand for `/timeofday night`. Other shorthand time commands are `/day` and `/morning`<br>
 > `+Permission=time of day` 
+
+`/clearbodies` 
+> Clears all dead bodies from the map.
