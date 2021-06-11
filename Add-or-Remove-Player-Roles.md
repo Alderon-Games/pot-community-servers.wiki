@@ -27,6 +27,8 @@ Set to True to allow the specific player role chat color to override the default
 AllowSpectatorAccess=True/False
 Set to True to allow the specific player role to access the "Spectator" mode and the admin panel. Default value = False.
 
+ReservedSlot=True/False
+Set to True to allow the specific player role to have a reserved slot in the server. Default value = False.
 ```
 
 ## Example Commands.ini:
