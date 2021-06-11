@@ -95,6 +95,9 @@ Commands in this section do not require permission to use.
 `/heal`
 > Heals yourself.
 
+`/healall`
+> Heals everyone.
+
 `/heal <user>`
 > Example: `/heal Jiggy` <br>
 > Heals the specified player
