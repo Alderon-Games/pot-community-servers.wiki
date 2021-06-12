@@ -4,7 +4,7 @@ To use these commands, simply log into your server and open the text chat in-gam
 
 Optional parameters can be added anywhere inside the command and will change the way the command works. Example is /teleport - By default, it teleports safely, making sure the player is on ground and not inside anything. But the keyword `unsafe` will stop the teleport from checking for a safe location. (Revision 13190)
 
-When creating player roles, the permission to allow any command is the name of the command unless otherwise stated, for example, "/bring" relies on the "teleport" permission, so you would allow that permission. (In revision 13169)
+When creating player roles, the permission to allow any command is the name of the command unless otherwise stated, for example, "/bring" relies on the "teleport" permission, so you would allow that permission.
 
 ## Everyone's Commands:
 Commands in this section do not require permission to use.
@@ -41,27 +41,32 @@ Commands in this section do not require permission to use.
 `/teleport (coordinates)`  
 > Example: `/teleport (X=-91112.6875,Y=-176182.75,Z=13156.462891)` <br>
 >  Teleports yourself to the specified coordinates. <br>
-> `unsafe` Optional parameter, use to change from a safe teleport to an unsafe teleport
+> `unsafe` Optional parameter, use to change from a safe teleport to an unsafe teleport<br>
+> `+Permission=teleport` 
 
 `/teleport <user> (coordinates)`  
 > Example: `/teleport Jiggy (X=-91112.6875,Y=-176182.75,Z=13156.462891)`  <br>
 > Teleports the user to the specified coordinates. <br>
-> `unsafe` Optional parameter, use to change from a safe teleport to an unsafe teleport
+> `unsafe` Optional parameter, use to change from a safe teleport to an unsafe teleport<br>
+> `+Permission=teleport` 
 
 `/teleport <user> <user>`  
 > Example: `/teleport Bob Steve`  <br>
 > Teleports the first user to the second user. <br>
-> `unsafe` Optional parameter, use to change from a safe teleport to an unsafe teleport
+> `unsafe` Optional parameter, use to change from a safe teleport to an unsafe teleport<br>
+> `+Permission=teleport` 
 
 `/teleport <POIname>`  
 > Example: `/teleport talonspoint`  <br>
 > Teleports yourself to a point within the specified POI. <br>
-> `unsafe` Optional parameter, use to change from a safe teleport to an unsafe teleport
+> `unsafe` Optional parameter, use to change from a safe teleport to an unsafe teleport<br>
+> `+Permission=teleport` 
 
 `/teleport <user> <POIname>`  
 > Example: `/teleport Jiggy talonspoint` <br>
 > Teleports the user to a point within the specified POI. <br>
-> `unsafe` Optional parameter, use to change from a safe teleport to an unsafe teleport
+> `unsafe` Optional parameter, use to change from a safe teleport to an unsafe teleport<br>
+> `+Permission=teleport` 
 
 `/bring <user>` 
 > Example: `/bring Jiggy` Brings the user to your location. <br>
@@ -76,38 +81,47 @@ Commands in this section do not require permission to use.
 
 `/teleportall <POIname>`  
 > Example: `/teleportall talonspoint` <br>
-> Teleports all users on the server to a point within the specified POI.
+> Teleports all users on the server to a point within the specified POI.<br>
+> `+Permission=teleportall` 
 
 `/teleportall (coordinates)`  
 > Example: `/teleportall (X=-91112.6875,Y=-176182.75,Z=13156.462891)`  <br>
-> Teleports all users on the server to the specified coordinates.
+> Teleports all users on the server to the specified coordinates.<br>
+> `+Permission=teleportall` 
 
 ## Change Stats:
 
 `/setmarks <number>` 
 > Example: `/setmarks 900` <br>
-> Sets your marks to the specified number.
+> Sets your marks to the specified number.<br>
+> `+Permission=setmarks` 
 
 `/setmarks <user> <number>`
 > Example: `/setmarks Jiggy 900` <br>
-> Sets a players marks to the specified number.
+> Sets a players marks to the specified number.<br>
+> `+Permission=setmarks` 
 
 `/heal`
-> Heals yourself.
+> Heals yourself.<br>
+> `+Permission=heal` 
 
 `/healall`
-> Heals everyone.
+> Heals everyone.<br>
+> `+Permission=healall` 
 
 `/heal <user>`
 > Example: `/heal Jiggy` <br>
-> Heals the specified player
+> Heals the specified player<br>
+> `+Permission=heal` 
 
 `/godmode` 
-> Apply godmode to yourself. Use this command to toggle it on/off.
+> Apply godmode to yourself. Use this command to toggle it on/off.<br>
+> `+Permission=godmode` 
 
 `/godmode <user>` 
 > Example:`/godmode Jiggy` <br>
-> Apply godmode to a user. Use this command to toggle it on/off.
+> Apply godmode to a user. Use this command to toggle it on/off.<br>
+> `+Permission=godmode` 
 
 `/hunger 100` 
 > Sets your hunger to 100. Use `/hunger <user> 100` to set a user's stats.
@@ -126,32 +140,39 @@ Other examples: `/thirst 300`  `/stamina Jiggy 50` `/oxygen 20`<br>
 
 `/givequest <user> <questname>` 
 > Example: `/givequest Jiggy Collect Mushrooms` <br>
-> Assigns the specified quest to that player.
+> Assigns the specified quest to that player.<br>
+> `+Permission=givequest` 
 
 ## Admin Tools:
 
 `/save` 
-> Forces a server save.
+> Forces a server save.<br>
+> `+Permission=save` 
 
 `/promote <user> <adminrole>` 
 > Example: `/promote Jiggy dinomaster` <br>
-> Promotes the player to the specified admin role.
+> Promotes the player to the specified admin role.<br>
+> `+Permission=promote` 
 
 `/demote <user>` 
 > Example: `/demote Jiggy` <br>
-> Removes all admin roles of that player.
+> Removes all admin roles of that player.<br>
+> `+Permission=promote` 
 
 `/kick <user> <kickreason>` 
 > Example: `/kick Jiggy Spamming the chat.` <br>
-> Kicks the user with a message. You can optionally leave the message blank.
+> Kicks the user with a message. You can optionally leave the message blank.<br>
+> `+Permission=kick` 
 
 `/ban <user> <banreason>` 
 > Example: `/ban Jiggy Breaking rule number 12` <br>
-> Bans the user with a message. You can optionally leave the message blank.
+> Bans the user with a message. You can optionally leave the message blank.<br>
+> `+Permission=ban` 
 
 `/restart <seconds>` 
 > Example: `/restart 120` <br>
-> Restarts the server after the specified number of seconds.
+> Restarts the server after the specified number of seconds.<br>
+> `+Permission=restart` 
 
 `/cancelrestart` 
 > Cancels the server restart. <br>
@@ -159,20 +180,25 @@ Other examples: `/thirst 300`  `/stamina Jiggy 50` `/oxygen 20`<br>
 
 `/announce <message>` 
 > Example: `/announce Everyone kill Jiggy for bonus points!` <br>
-> Makes an announcement to everyone on the server.
+> Makes an announcement to everyone on the server.<br>
+> `+Permission=announce` 
 
 `/listpoi` 
-> Lists all the POIs on the current map.
+> Lists all the POIs on the current map.<br>
+> `+Permission=listpoi` 
 
 `/listquests` 
-> Lists all quests currently available.
+> Lists all quests currently available.<br>
+> `+Permission=listquests` 
 
 `/listroles` 
-> Lists all roles currently available.
+> Lists all roles currently available.<br>
+> `+Permission=listroles` 
 
 `/weather <type>` 
 > Example: `/weather clearsky`<br>
-> Sets the weather to the specified weather type. Types available are: `ClearSky` `Overcast` `Fog` `Cloudy` `Rain` and `Storm`
+> Sets the weather to the specified weather type. Types available are: `ClearSky` `Overcast` `Fog` `Cloudy` `Rain` and `Storm`<br>
+> `+Permission=weather` 
 
 `/timeofday <time>` 
 > Example: `/timeofday night` <br>
@@ -184,4 +210,5 @@ Other examples: `/thirst 300`  `/stamina Jiggy 50` `/oxygen 20`<br>
 > `+Permission=time of day` 
 
 `/clearbodies` 
-> Clears all dead bodies from the map.
+> Clears all dead bodies from the map.<br>
+> `+Permission=clearbodies` 
