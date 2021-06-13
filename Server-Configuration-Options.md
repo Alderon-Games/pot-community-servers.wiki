@@ -55,7 +55,7 @@ Note: Each line must be listed under the corresponding header.
 
 `bServerDynamicTimeOfDay=1` - Specifies if the server uses a fixed or dynamic time of day.
 
-`bServerRestrictPredatorGrouping=false` - Specifies if the server restricts carnivore grouping to the same species. (Revision 13324)
+`bServerRestrictCarnivoreGrouping=false` - Specifies if the server restricts carnivore grouping to the same species. (Revision 13324)
 
 `ServerDayLength=240` - Specified the length (in minutes) of a full day cycle.
 
