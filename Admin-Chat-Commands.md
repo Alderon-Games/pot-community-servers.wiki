@@ -195,6 +195,14 @@ Other examples: `/thirst 300`  `/stamina Jiggy 50` `/oxygen 20`<br>
 > Lists all roles currently available.<br>
 > `+Permission=listroles` 
 
+`/listwaters` 
+> Lists all bodies of water on the map.<br>
+> `+Permission=listwaters` 
+
+`/listwaystones` 
+> Lists all waystones on the map.<br>
+> `+Permission=listwaystones` 
+
 `/weather <type>` 
 > Example: `/weather clearsky`<br>
 > Sets the weather to the specified weather type. Types available are: `ClearSky` `Overcast` `Fog` `Cloudy` `Rain` and `Storm`<br>
@@ -212,3 +220,13 @@ Other examples: `/thirst 300`  `/stamina Jiggy 50` `/oxygen 20`<br>
 `/clearbodies` 
 > Clears all dead bodies from the map.<br>
 > `+Permission=clearbodies` 
+
+`/waterquality <tag> <0-100%>` 
+> Example: `/waterquality swampyreservoir 50`<br>
+> Sets the water body of the tag specified to a percentage quality.<br>
+> `+Permission=waterquality` 
+
+`/waystonecooldown <tag> <0-100%>` 
+> Example: `/waystonecooldown centralwaystone 50`<br>
+> Sets the waystone of the tag specified to a percentage cooldown remaining.<br>
+> `+Permission=waystonecooldown` 
