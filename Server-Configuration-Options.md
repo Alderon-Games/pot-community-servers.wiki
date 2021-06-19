@@ -24,8 +24,6 @@ Note: Each line must be listed under the corresponding header.
 
 `bServerGlobalChat=true` - Enables or disables the global chat channel on the server.
 
-`bServerBattleye=true` - Enables or disables BattlEye anti-cheat.
-
 `bServerFish=true` - Enables or disables fish spawning.
 
 `bServerWaterQualitySystem=true` - Enables or disables the water quality system.
@@ -63,6 +61,9 @@ Note: Each line must be listed under the corresponding header.
 
 `MaxGroupLeaderCommunicationDistance=50000` - Sets the distance (in meters) for players to be able to see their other group members.
 
+## BattlEye Options
+`bEnabled=true` - Enables or disables BattlEye anti-cheat.
+
 ## Example Contents of **Game.ini**
 
 Note: Each line must be listed under the corresponding header.
@@ -76,7 +77,6 @@ ServerPassword=Password123
 bServerPaidUsersOnly=false
 bServerAllowChat=true
 bServerGlobalChat=true
-bServerBattleye=true
 bServerFish=true
 bServerWaterQualitySystem=true
 bServerWaystoneCooldownRemoval=true
@@ -95,4 +95,7 @@ bServerDynamicTimeOfDay=1
 ServerDayLength=240
 MaxGroupSize=10
 MaxGroupLeaderCommunicationDistance=50000
+
+[BattlEye]
+bEnabled=true
 ```
