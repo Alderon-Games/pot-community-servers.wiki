@@ -72,7 +72,7 @@ Example:
 * `#$Dinoman setattr hunger 100` will set the hunger of the player with the username `Dinoman` to 100
 * `#$0 goto TalonsPoint` will make the player with BattlEye ID 0 goto TalonsPoint.
 
-### List of all Standalone Commands.
+### List of all Standalone Commands
 The following commands are `Standalone Commands`, and all commands not listed here are normal commands. For detailed explanations of the commands, go to [Admin Commands](https://github.com/Alderon-Games/pot-community-servers/wiki/Admin-Chat-Commands).
 * `#HealAll`
 * `#ProfileServer [Start/Stop]`
