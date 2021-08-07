@@ -57,20 +57,23 @@ MaxPing=0
 
 You can execute chat commands through the BattlEye RCON client. The syntax for commands can differ depending on the type. The result of commands is displayed in the server console (not the BattlEye RCON client console).
 
-1. `Standalone Commands:` Commands that don't require a player to be executed. These commands can be executed normally in the BattlEye RCON command line,
+## Standalone Commands 
+Commands that don't require a player to be executed. These commands can be executed normally in the BattlEye RCON command line,
 however the prefix is `#` rather than `/`.
 
 Example: 
 * `#teleportall talonspoint` will teleport all players to talons point.
 
-2. `Normal Commands:` Any command that is not a standalone command. These are executed similarly to a standalone command but they must specify a player to execute from with the `$` character followed by their username, AGID or BattlEye ID.
+## Normal Commands 
+Any command that is not a standalone command. These are executed similarly to a standalone command but they must specify a player to execute from with the `$` character followed by their username, AGID or BattlEye ID.
 
 Example:
 * `#$123-456-789 heal` will heal the player with AGID `123-456-789`.
 * `#$Dinoman setattr hunger 100` will set the hunger of the player with the username `Dinoman` to 100
 * `#$0 goto TalonsPoint` will make the player with BattlEye ID 0 goto TalonsPoint.
 
-3. Here is a list of all `Standalone Commands`. All commands not listed here are normal commands. For detailed explanations of the commands, go to [Admin Commands](https://github.com/Alderon-Games/pot-community-servers/wiki/Admin-Chat-Commands).
+## List of all Standalone Commands.
+The following commands are `Standalone Commands`, and all commands not listed here are normal commands. For detailed explanations of the commands, go to [Admin Commands](https://github.com/Alderon-Games/pot-community-servers/wiki/Admin-Chat-Commands).
 * `#HealAll`
 * `#ProfileServer [Start/Stop]`
 * `#WaterQuality [Tag] [Quality]`
