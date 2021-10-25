@@ -46,6 +46,10 @@ Note: Each line must be listed under the corresponding header.
 
 `+AllowedCharacters=DinosaurName` - Disables all dinosaurs except the listed dinosaurs. [More information here.](https://github.com/Alderon-Games/pot-community-servers/wiki/Enabling-and-Disabling-Dinosaurs)
 
+`bServerHomeCaves=true` - Enables or disables home caves on your server.
+
+`bServerEditAbilitiesInHomeCaves=true` - If true, players can only edit abilities in their home caves. If false, players can edit their abilities anywhere so long as they are sleeping. Recommended to be set to `true` if you also enable home caves on your server.
+
 ## IGameMode Options
 Note: Each line must be listed under the corresponding header.
 
