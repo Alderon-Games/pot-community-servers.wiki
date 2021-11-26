@@ -29,6 +29,9 @@ Set to True to allow the specific player role to access the "Spectator" mode and
 
 ReservedSlot=True/False
 Set to True to allow the specific player role to have a reserved slot in the server. Default value = False.
+
+CreatorModeAccess=True/False
+Set to True to allow creator mode access for a player. Default value = False.
 ```
 
 ## Example Commands.ini:
