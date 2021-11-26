@@ -136,7 +136,7 @@ Other examples: `/thirst 300`  `/stamina Jiggy 50` `/oxygen 20`<br>
 `/setattr <user> <attribute> <value>` 
 > Example: `/setattr Jiggy Stamina 20` <br>
 > Sets the user's attribute to the value specified. <br>
-> `+Permission=modify attribute`
+> `+Permission=set attribute`
 
 `/givequest <user> <questname>` 
 > Example: `/givequest Jiggy Collect Mushrooms` <br>
