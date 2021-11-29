@@ -52,7 +52,7 @@ Note: Each line must be listed under the corresponding header.
 
 `bServerHatchlingCaves=true` - Enables/Disables the tutorial Hatchling Caves. If this is enabled, players will spawn in a tutorial area at `0` growth, and completing quests will bring them to `0.3` growth by the time they exit. If this is disabled, players will spawn in the world at `0.3` growth and completely skip the tutorial.
 
-`bServerGrowth=true` - Enables/Disabled Growth on your server. If disabled, all dinosaurs will spawn as Adults, and all existing characters will be bumped up to Adult.
+`bServerGrowth=true` - Enables/Disables Growth on your server. If disabled, all dinosaurs will spawn as Adults, and all existing characters will be bumped up to Adult.
 
 `bGrowthFromQuests=true` - Enables/Disables Growth being earned by quests.
 
