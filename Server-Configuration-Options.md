@@ -50,6 +50,16 @@ Note: Each line must be listed under the corresponding header.
 
 `bServerEditAbilitiesInHomeCaves=true` - If true, players can only edit abilities in their home caves. If false, players can edit their abilities anywhere so long as they are sleeping. Recommended to be set to `true` if you also enable home caves on your server.
 
+`bServerHatchlingCaves=true` - Enables/Disables the tutorial Hatchling Caves. If this is enabled, players will spawn in a tutorial area at `0` growth, and completing quests will bring them to `0.3` growth by the time they exit. If this is disabled, players will spawn in the world at `0.3` growth and completely skip the tutorial.
+
+`bServerGrowth=true` - Enables/Disabled Growth on your server. If disabled, all dinosaurs will spawn as Adults, and all existing characters will be bumped up to Adult.
+
+`bGrowthFromQuests=true` - Enables/Disables Growth being earned by quests.
+
+`GlobalPassiveGrowthPerMinute=0` - Adds additional passive growth per second to all dinosaurs. Remember, full growth = `1` so a good value for this might be `0.005`, which means a player would take 200 minutes (3.3 hours) to reach adulthood. Growth amount currently applies equally across all dinosaurs. Setting this to `0` disables passive growth.
+
+`QuestGrowthMultiplier=1` - Allows you to adjust the rate of growth earned by players when they complete quests.
+
 ## IGameMode Options
 Note: Each line must be listed under the corresponding header.
 
