@@ -31,9 +31,13 @@ BannedUsers=(Username="KangarooBoing88",UniqueID="766-980-003") ;Broke rule 12 a
 
 ## Via Chat Commands
 
+### Ban A User
 Log into your server and issue the following command: `/ban <playername> <kick reason>` Example: `/ban Jiggy Breaking rule 12`
 
 You can leave the ban reason blank if desired.
+
+### Unban A User
+`/unban PlayerID` - Unbans the user.
 
 ## Via Spectator Tool
 
