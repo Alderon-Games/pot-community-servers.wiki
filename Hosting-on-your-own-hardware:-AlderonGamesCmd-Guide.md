@@ -11,6 +11,9 @@ Alderon Games Cmd does not currently update itself, it's recommended you might h
 # Server Authentication
 Both AlderonGamesCmd and PathOfTitansServer will need user authentication to the Alderon Games Platform, this can be any account that has access to the game. If you want to hive the database of two servers together using -Database=Remote, they will need to the same account. These are specified in the examples as a email and password, however you can also optionally specify `-AuthToken=` (more info coming soon about this)
 
+# Beta Branch
+Right now we recommend using `demo` as the Beta Branch, in some rare cases, you might want to use the other branch `demo-public-test`
+
 # Server GUIDs (Globally Unique Identifier)
 Each Path of Titans Server will need a unique identifier. If you have trouble generating one, please go here:
 https://duckduckgo.com/?q=random+guid&atb=v296-1&ia=answer
