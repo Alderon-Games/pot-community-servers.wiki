@@ -20,6 +20,9 @@ https://duckduckgo.com/?q=random+guid&atb=v296-1&ia=answer
 This GUID is linked to your Path of Titans server and Alderon Games Account it starts with. Please replace the GUID blank of 
 `00000000-0000-0000-0000-000000000000` in the below command line with the one you generated.
 
+# Database
+Server can use a Local or Remote Database. Specified using `-Database=Local` or `-Database=Remote`. We reccomend using a Local Database unless you plan on connecting shared character data between servers.
+
 # Windows Server Setup
 
 **Example Command Line: Windows eg Update.bat**
