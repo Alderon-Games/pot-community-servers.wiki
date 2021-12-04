@@ -17,6 +17,17 @@ SET INSTALL_DIR="C:\Server1\"
 AlderonGamesCmd-Win64.exe --game path-of-titans --server true --beta-branch %BETA_BRANCH% --install-dir %INSTALL_DIR% --username %AG_SERVER_EMAIL% --password %AG_SERVER_PASS%
 ```
 
+**Server GUIDs:**
+Each Path of Titans Server will need a unique identifier. If you have trouble generating one, please go here:
+https://duckduckgo.com/?q=random+guid&atb=v296-1&ia=answer
+This GUID is linked to your Path of Titans server and Alderon Games Account it starts with. Please replace the GUID blank of 
+`00000000-0000-0000-0000-000000000000` in the below command line with the one you generated.
+
+**Starting your server after updating: (Windows)**
+```
+./PathOfTitans/Binaries/Win64/PathOfTitans-Server-Shipping.exe -Port=7777 -BranchKey=demo -log -Username=username@alderongames.com -Password=AlderonPassword -ServerGUID=00000000-0000-0000-0000-000000000000 -Database=Local
+```
+
 **Example Command Line: Linux eg Update.sh**
 ```
 export BETA_BRANCH="demo"
