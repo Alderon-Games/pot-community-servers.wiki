@@ -39,6 +39,29 @@ AlderonGamesCmd-Win64.exe --game path-of-titans --server true --beta-branch %BET
 ./PathOfTitans/Binaries/Win64/PathOfTitans-Server-Shipping.exe -Port=7777 -BranchKey=demo -log -Username=username@alderongames.com -Password=AlderonPassword -ServerGUID=00000000-0000-0000-0000-000000000000 -Database=Local
 ```
 
+**Full Example Script with Auto Restart on Crash eg UpdateAndRun.bat**
+```
+SET BETA_BRANCH="demo"
+SET AG_SERVER_EMAIL="username@alderongames.com"
+SET AG_SERVER_PASS="password"
+SET INSTALL_DIR=E:\Server1
+SET SERVER_GUID="00000000-0000-0000-0000-000000000000"
+SET DATABASE="Local"
+SET PORT=7777
+
+:Run
+echo (%time%) Updating Server Files
+%INSTALL_DIR%\AlderonGamesCmd-Win64.exe --game path-of-titans --server true --beta-branch %BETA_BRANCH% --install-dir %INSTALL_DIR% --username %AG_SERVER_EMAIL% --password %AG_SERVER_PASS%
+
+echo (%time%) Starting Server
+"%INSTALL_DIR%\PathOfTitans\Binaries\Win64\PathOfTitansServer-Win64-Shipping.exe" -log -Port=%PORT% -BranchKey=%BETA_BRANCH% -Username=%AG_SERVER_EMAIL% -Password=%AG_SERVER_PASS% -ServerGUID=%SERVER_GUID% -Database=%DATABASE%
+
+echo (%time%) WARNING: Server Closed or Crashed, Restarting in 60 seconds.
+
+timeout /t 60
+goto Run
+```
+
 # Linux Server Setup
 
 **Example Command Line: Linux eg Update.sh**
