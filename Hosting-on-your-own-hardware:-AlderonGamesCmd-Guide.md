@@ -44,7 +44,7 @@ AlderonGamesCmd-Win64.exe --game path-of-titans --server true --beta-branch %BET
 SET BETA_BRANCH="demo"
 SET AG_SERVER_EMAIL="username@alderongames.com"
 SET AG_SERVER_PASS="password"
-SET INSTALL_DIR=E:\Server1
+SET INSTALL_DIR=C:\Server1
 SET SERVER_GUID="00000000-0000-0000-0000-000000000000"
 SET DATABASE="Local"
 SET PORT=7777
