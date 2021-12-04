@@ -8,6 +8,8 @@ Path of Titans Server Files can be downloaded and updated using a automated comm
 **Important Note:**
 Alderon Games Cmd does not currently update itself, it's recommended you might have to download it when building a container so to ensure it's up to date. We plan on adding this in the future, however it won’t get changed often and old versions should still work. 
 
+# Windows Server Setup
+
 **Example Command Line: Windows eg Update.bat**
 ```
 SET BETA_BRANCH="demo"
@@ -17,7 +19,7 @@ SET INSTALL_DIR="C:\Server1\"
 AlderonGamesCmd-Win64.exe --game path-of-titans --server true --beta-branch %BETA_BRANCH% --install-dir %INSTALL_DIR% --username %AG_SERVER_EMAIL% --password %AG_SERVER_PASS%
 ```
 
-**Server GUIDs:**
+# Server GUIDs:
 Each Path of Titans Server will need a unique identifier. If you have trouble generating one, please go here:
 https://duckduckgo.com/?q=random+guid&atb=v296-1&ia=answer
 This GUID is linked to your Path of Titans server and Alderon Games Account it starts with. Please replace the GUID blank of 
@@ -27,6 +29,8 @@ This GUID is linked to your Path of Titans server and Alderon Games Account it s
 ```
 ./PathOfTitans/Binaries/Win64/PathOfTitans-Server-Shipping.exe -Port=7777 -BranchKey=demo -log -Username=username@alderongames.com -Password=AlderonPassword -ServerGUID=00000000-0000-0000-0000-000000000000 -Database=Local
 ```
+
+# Linux Server Setup
 
 **Example Command Line: Linux eg Update.sh**
 ```
