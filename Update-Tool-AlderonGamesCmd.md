@@ -9,11 +9,13 @@ Path of Titans Server Files can be downloaded and updated using a automated comm
 Alderon Games Cmd does not currently update itself, it's recommended you might have to download it when building a container so to ensure it's up to date. We plan on adding this in the future, however it won’t get changed often and old versions should still work. 
 
 Example Command Line: Windows
-`SET BETA_BRANCH="demo"`
-`SET AG_SERVER_EMAIL="username@alderongames.com"`
-`SET AG_SERVER_PASS="alderon games password"`
-`SET INSTALL_DIR="C:\Server1\"`
-`AlderonGamesCmd.exe --game path-of-titans --server true --beta-branch %BETA_BRANCH% --install-dir %INSTALL_DIR% --username %AG_SERVER_EMAIL% --password %AG_SERVER_PASS%`
+```
+SET BETA_BRANCH="demo"
+SET AG_SERVER_EMAIL="username@alderongames.com"
+SET AG_SERVER_PASS="alderon games password"
+SET INSTALL_DIR="C:\Server1\"
+AlderonGamesCmd.exe --game path-of-titans --server true --beta-branch %BETA_BRANCH% --install-dir %INSTALL_DIR% --username %AG_SERVER_EMAIL% --password %AG_SERVER_PASS%
+```
 
 Example Command Line: Linux
 export BETA_BRANCH="demo"
