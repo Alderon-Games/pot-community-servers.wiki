@@ -18,8 +18,10 @@ AlderonGamesCmd.exe --game path-of-titans --server true --beta-branch %BETA_BRAN
 ```
 
 Example Command Line: Linux
+```
 export BETA_BRANCH="demo"
 export INSTALL_DIR="./"
 export AG_SERVER_EMAIL="username@alderongames.com"
 export AG_SERVER_PASS="alderon games password"
 ./AlderonGamesCmd --game path-of-titans --server true --beta-branch $BETA_BRANCH --install-dir ./ --username $AG_SERVER_EMAIL --password $AG_SERVER_PASS
+```
