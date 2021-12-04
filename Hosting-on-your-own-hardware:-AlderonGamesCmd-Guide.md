@@ -14,7 +14,7 @@ SET BETA_BRANCH="demo"
 SET AG_SERVER_EMAIL="username@alderongames.com"
 SET AG_SERVER_PASS="alderon games password"
 SET INSTALL_DIR="C:\Server1\"
-AlderonGamesCmd.exe --game path-of-titans --server true --beta-branch %BETA_BRANCH% --install-dir %INSTALL_DIR% --username %AG_SERVER_EMAIL% --password %AG_SERVER_PASS%
+AlderonGamesCmd-Win64.exe --game path-of-titans --server true --beta-branch %BETA_BRANCH% --install-dir %INSTALL_DIR% --username %AG_SERVER_EMAIL% --password %AG_SERVER_PASS%
 ```
 
 **Example Command Line: Linux**
