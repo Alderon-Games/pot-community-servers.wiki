@@ -24,6 +24,10 @@ This GUID is linked to your Path of Titans server and Alderon Games Account it s
 # Database
 Server can use a Local or Remote Database. Specified using `-Database=Local` or `-Database=Remote`. We recommend using a Local Database unless you plan on connecting shared character data between servers.
 
+# Extra Command Line Arguments
+**-MULTIHOME=000.000.000** This command will be the address the server will bind to for the network adapter
+**-ServerListIP=000.000.000** This command will be the address the server will publicly broadcast to. Useful if you want players to connect via a different IP, Firewall, Relay or DDoS protection.
+
 # Windows Server Setup
 
 **Example Command Line: Windows eg Update.bat**
