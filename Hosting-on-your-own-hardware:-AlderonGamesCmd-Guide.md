@@ -21,7 +21,7 @@ This GUID is linked to your Path of Titans server and Alderon Games Account it s
 `00000000-0000-0000-0000-000000000000` in the below command line with the one you generated.
 
 # Database
-Server can use a Local or Remote Database. Specified using `-Database=Local` or `-Database=Remote`. We reccomend using a Local Database unless you plan on connecting shared character data between servers.
+Server can use a Local or Remote Database. Specified using `-Database=Local` or `-Database=Remote`. We recommend using a Local Database unless you plan on connecting shared character data between servers.
 
 # Windows Server Setup
 
