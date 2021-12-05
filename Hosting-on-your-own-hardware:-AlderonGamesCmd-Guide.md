@@ -63,7 +63,7 @@ timeout /t 60
 goto Run
 ```
 
-# Linux Server Setup (DOCUMENTATION IS WORK IN PROGRESS STILL)
+# Linux Server Setup (DOCUMENTATION IS WORK IN PROGRESS)
 
 **Example Command Line: Linux eg Update.sh**
 ```
