@@ -13,6 +13,7 @@ Both AlderonGamesCmd and PathOfTitansServer will need user authentication to the
 
 # Beta Branch
 Right now we recommend using `demo` as the Beta Branch, in some rare cases, you might want to use the other branch `demo-public-test`
+Please note that if you want to setup a server on the public test branch you will need to get access to that branch via the public test instructions here: https://alderongames.com/public-test-branch-desktop
 
 # Server GUIDs (Globally Unique Identifier)
 Each Path of Titans Server will need a unique identifier. If you have trouble generating one, please go here:
