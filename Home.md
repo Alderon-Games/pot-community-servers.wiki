@@ -1,9 +1,5 @@
 # Welcome to the Path of Titans Community Server Wiki!
 
-To get started, please contact Matt or Jiggy through Discord to get access to your Community Server Panel.
-
-Once you have access to your panel, we recommend the following steps:
-
 1. Configure your server: [Server Configuration Options](https://github.com/Alderon-Games/pot-community-servers/wiki/Server-Configuration-Options)
 2. Set up mods for your server: [Setting up Mods](https://github.com/Alderon-Games/pot-community-servers/wiki/Setting-up-Mods)
 3. [Set up a Message Of The Day (MOTD)](https://github.com/Alderon-Games/pot-community-servers/wiki/Setting-up-Message-of-the-Day-(MOTD))
