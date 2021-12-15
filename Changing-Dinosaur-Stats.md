@@ -15,10 +15,11 @@ Click on `Game.ini` to begin editing the file. All of the lines entered into thi
 
 **Note: Each stat edit must be on it's own line and must be listed under the IGameSession header.**
 
-`CurveOverrides=(CurveName="Styracosaurus.Core.MaxThirst",Values=(1000,2000,3000,4000,5000))`
 To edit a dinosaurs stats without requiring mods, you must manually set each stat value for each dinosaur, including growth stages.
 The format for stats are as follows:
+
 `CurveOverrides=(CurveName="Styracosaurus.Core.MaxThirst",Values=(1000,2000,3000,4000,5000))`
+
 Where the name of the dinosaur must correspond to the full name of the dino species, and the 5 numbers correspond to each growth stage of the dinosaur starting from Hatchling (Hatchling, Juvenile, Adolescent, Sub-Adult, Adult).
 
 ### All editable stats:
@@ -99,7 +100,7 @@ Where the name of the dinosaur must correspond to the full name of the dino spec
 
 ## Example Contents of **Game.ini**
 
-Note: Each line must be listed under the corresponding header.
+**Note: Each stat edit must be on it's own line and must be listed under the IGameSession header.**
 
 TIP: You can use in-line comments (using a semicolon) to add notes about commands for better organization.
 
