@@ -15,11 +15,11 @@ Please Note that running this executable will not download the server software, 
 Alderon Games Cmd does not currently update itself, it's recommended you might have to download it when building a container so to ensure it's up to date. We plan on adding this in the future, however it won’t get changed often and old versions should still work. 
 
 # Server Authentication
-Both AlderonGamesCmd and PathOfTitansServer will need user authentication to the Alderon Games Platform, this can be any account that has access to the game. If you want to hive the database of two servers together using `-Database=Remote`, they will need to the same account. These are specified in the examples as a email and password, however you can also optionally specify `-AuthToken=` (more info coming soon about this)
+Both AlderonGamesCmd and PathOfTitansServer will need user authentication to the Alderon Games Platform, this can be any account that has access to the game. If you want to hive the database of two servers together using `-Database=Remote`, they will need to the same account. These are specified in the examples as a email and password, however you can also optionally specify `-AuthToken=` by using the token generated via this page here after signing in [Generate Hosting Token](https://alderongames.com/oauth/hosting-token)
 
 # Beta Branch
 Right now we recommend using `demo` as the Beta Branch, in some rare cases, you might want to use the other branch `demo-public-test`
-Please note that if you want to setup a server on the public test branch you will need to get access to that branch via the public test instructions here: https://alderongames.com/public-test-branch-desktop
+Please note that if you want to setup a server on the public test branch you will need to get access to that branch via the public test instructions here: []https://alderongames.com/public-test-branch-desktop
 
 # Server GUIDs (Globally Unique Identifier)
 Each Path of Titans Server will need a unique identifier. If you have trouble generating one, please go here:
@@ -35,7 +35,7 @@ Server can use a Local or Remote Database. Specified using `-Database=Local` or 
 This command will be the address the server will bind to for the network adapter
 
 `-ServerListIP=000.000.000`
- This command will be the address the server will publicly broadcast to. Useful if you want players to connect via a different IP, Firewall, Relay or DDoS protection.
+ This command will be the address the server will publicly broadcast to. Useful if you want players to connect via a different IP, Firewall, Relay or DDoS protection. If you get timeouts after trying to connect to your server via the server list, but the direct IP connect works, you will need to specify it.
 
 # Windows Server Setup
 
