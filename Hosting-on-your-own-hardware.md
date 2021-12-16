@@ -26,7 +26,7 @@ Please note that if you want to setup a server on the public test branch you wil
 Each Path of Titans Server will need a unique identifier. If you have trouble generating one, please go here:
 https://duckduckgo.com/?q=random+guid&atb=v296-1&ia=answer
 This GUID is linked to your Path of Titans server and Alderon Games Account it starts with. Please replace the GUID blank of 
-`00000000-0000-0000-0000-000000000000` in the below command line with the one you generated.
+`00000000-0000-0000-0000-000000000000` in the below command line with the one you generated. It is in the format of UUIDv4
 
 # Database
 Server can use a Local or Remote Database. Specified using `-Database=Local` or `-Database=Remote`. We recommend using a Local Database unless you plan on connecting shared character data between servers.
