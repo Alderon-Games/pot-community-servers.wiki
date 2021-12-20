@@ -16,6 +16,8 @@ Note: Each line must be listed under the corresponding header.
 
 `ServerName=My_Server` - Specifies the public name of the server. Note: To have a space in your server name, you must use underscores `_` as spaces.
 
+`MaxPlayers=100` - Sets the max number of players on a server.
+
 `ServerPassword=Password123` - Sets a password to enter the server.
 
 `bServerPaidUsersOnly=false` - Specifies if the server allows free-to-play users to join.
@@ -85,6 +87,7 @@ TIP: You can use in-line comments (using a semicolon) to add notes about command
 ```
 [/Script/PathOfTitans.IGameSession]
 ServerName=Server
+MaxPlayers=100
 ServerPassword=Password123
 bServerPaidUsersOnly=false
 bServerAllowChat=true
