@@ -8,7 +8,7 @@ Setting up Rules is useful for letting your players know the rules for your serv
 Path: `Saved/Rules.txt`
 
 ## Formatting:
-You can use text formatting to make your MOTD look nicer or better organize your messages. Formatting cannot be combined (example, `<title><red>This is my title!</></>` will only use the title format). We currently do not support Markdown or HTML in the MOTD, we only support the formatting as described below.
+You can use text formatting to make your MOTD look nicer or better organize your messages. Formatting cannot be combined (example, `<title><red>This is my title!</></>` will only use the title format). We currently do not support Markdown or HTML in the Rules, we only support the formatting as described below.
 
 You must close formatting with `</>`
 
