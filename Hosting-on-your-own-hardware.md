@@ -19,6 +19,8 @@ Due to Windows having a 1024 character limit on command line argument and it bei
 
 [Generate Hosting Token](https://alderongames.com/oauth/hosting-token)
 
+Please note that after you click "Generate New Token", the page will not display your same token twice if you leave or refresh the page. This is done for security reasons. If you have lost or forgotten your token, you can generate another one via the page, just make sure you update your server with the new token. When you generate a new token any old tokens will be revoked, which can cause issues if they are still in use.
+
 # Beta Branch
 Right now we recommend using `demo` as the Beta Branch, in some rare cases, you might want to use the other branch `demo-public-test`
 Please note that if you want to setup a server on the public test branch you will need to get access to that branch via the public test instructions here: [Public Test Branch Signup Instructions](https://alderongames.com/public-test-branch-desktop)
