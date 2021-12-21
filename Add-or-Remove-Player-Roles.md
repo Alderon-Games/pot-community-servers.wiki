@@ -1,16 +1,7 @@
 How to setup player roles on your community server. These roles can be used to give players access to specific commands, and give them unique colors in chat!
 
 # Edit Commands.ini to modify player roles
-
-## Important Note: The server must be stopped / restarted for these changes to take effect.
-
-1. Select "Files" from the Tools panel:
-
-![](https://cdn.discordapp.com/attachments/405326713602572293/843780410236600320/unknown.png)
-
-2. Enter the Config folder. If this folder does not exist, create a folder called `Config` by clicking "Options > Create folder" at the top right.
-3. Enter the WindowsServer folder. If this folder does not exist, create a folder called `WindowsServer` by clicking "Options > Create folder" at the top right.
-4. Inside the WindowsServer folder, edit the Commands.ini file. If this file does not exist, create a file called `Commands.ini` by clicking "Options > Create file"
+Important Note: The server must be stopped / restarted for these changes to take effect.
 
 Path:
 `/Config/WindowsServer/Commands.ini`
