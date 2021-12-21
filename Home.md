@@ -8,6 +8,8 @@ By hosting your own Server or joining a hosted Server, you agree to our [Server 
 
 If you are **hosting your server** [on your own hardware, start here!](https://github.com/Alderon-Games/pot-community-servers/wiki/Hosting-on-your-own-hardware) If you want to **rent a server**, please see [our list of supported server providers here.](https://alderongames.com/pot-server-hosting)
 
+Once you have installed the Path of Titans Server Software onto your server...
+
 1. Configure your server: [Server Configuration Options](https://github.com/Alderon-Games/pot-community-servers/wiki/Server-Configuration-Options)
 2. [Set up Server Rules](https://github.com/Alderon-Games/pot-community-servers/wiki/Setting-up-Rules)
 3. [Set up a Message Of The Day (MOTD)](https://github.com/Alderon-Games/pot-community-servers/wiki/Setting-up-Message-of-the-Day-(MOTD))
@@ -16,6 +18,6 @@ If you are **hosting your server** [on your own hardware, start here!](https://g
 6. If you have a community Discord server: [Setup Discord Webhooks](https://github.com/Alderon-Games/pot-community-servers/wiki/Webhooks) and [Setup In-Game Player Reports](https://github.com/Alderon-Games/pot-community-servers/wiki/Sending-In-Game-Player-Reports-to-a-Discord-Channel)
 7. Set up mods for your server: [Setting up Mods](https://github.com/Alderon-Games/pot-community-servers/wiki/Setting-up-Mods)
 8. Learn how to use admin tools: [The Spectator Tool](https://github.com/Alderon-Games/pot-community-servers/wiki/Using-the-Spectator-Tool), [Kicking and Banning Players](https://github.com/Alderon-Games/pot-community-servers/wiki/Banning-and-Unbanning-Players), [Creator Mode](https://github.com/Alderon-Games/pot-community-servers/wiki/Using-Creator-Mode)
-10. Launch your server and have fun!
+9. **Launch your server and have fun!**
 
 ![](https://web-cdn.pathoftitans.com/Uploads/98/conversions/Path-of-Titans_Key-Art_1920x1080-banner.jpg)
