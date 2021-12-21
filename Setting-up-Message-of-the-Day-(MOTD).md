@@ -2,7 +2,7 @@ Setting up a Message of the Day is useful for letting your players know what's h
 
 **Important Note:** The server must be stopped while editing server files. You must save your edits and restart your server for any edits to take effect.
 
-1. In the root of your server you must create a file called `MOTD.txt`
+1. In the Saved folder you must create a file called `MOTD.txt`
 2. Enter the MOTD for your server in the text file and click "Save".
 
 Path: `Saved/MOTD.txt`
