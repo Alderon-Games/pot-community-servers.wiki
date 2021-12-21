@@ -1,19 +1,14 @@
-How to setup Rules on your community server!
+Setting up Rules is useful for letting your players know the rules for your server. The rules popup will appear the first time a player logs into your server. They must click the "I Accept" button in order to continue playing on your server, otherwise they will be disconnected. Players can also use the `/rules` chat command in-game to read your rules if they need to remind themselves.
 
-## Important Note: The server must be stopped / restarted for these changes to take effect.
+**Important Note:** The server must be stopped while editing server files. You must save your edits and restart your server for any edits to take effect.
 
-1. Select "Files" from the Tools panel:
+1. In the root of your server you must create a file called `Rules.txt`
+2. Enter the Rules for your server in the text file and click "Save".
 
-![](https://cdn.discordapp.com/attachments/405326713602572293/843780410236600320/unknown.png)
-
-2. Edit the Rules.txt file. If this file does not exist, create a file called `Rules.txt` by clicking "Options > Create file"
-3. Enter the rules for your server in the text file and click "Save".
-
-Path:
-`/Rules.txt`
+Path: `/Rules.txt`
 
 ## Formatting:
-Formatting cannot be combined (example, `<title><red>This is my title!</></>` will only use the title format).
+You can use text formatting to make your MOTD look nicer or better organize your messages. Formatting cannot be combined (example, `<title><red>This is my title!</></>` will only use the title format). We currently do not support Markdown or HTML in the MOTD, we only support the formatting as described below.
 
 You must close formatting with `</>`
 
@@ -48,6 +43,4 @@ Camptosauruses are very evil!
 These are the only rules on this server!
 <large>Thanks, and have fun!</>
 ```
-
-
-
+![](https://dinosaur-web-space.sfo2.cdn.digitaloceanspaces.com/BlogImages/RulesExample.JPG)
