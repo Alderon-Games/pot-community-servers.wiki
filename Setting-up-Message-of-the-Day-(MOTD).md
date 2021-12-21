@@ -5,7 +5,7 @@ Setting up a Message of the Day is useful for letting your players know what's h
 1. In the root of your server you must create a file called `MOTD.txt`
 2. Enter the MOTD for your server in the text file and click "Save".
 
-Path: `/MOTD.txt`
+Path: `Saved/MOTD.txt`
 
 ### If you specify a Discord server in your Server Config, a Discord button will appear on your MOTD as well, letting players join your community Discord server if clicked. More information here: [Server Configuration Options](https://github.com/Alderon-Games/pot-community-servers/wiki/Server-Configuration-Options#igamesession-options)
 
