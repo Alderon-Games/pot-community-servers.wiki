@@ -23,6 +23,7 @@ Format="Discord"
 PlayerReport="https://discord-webhook-url-here/"
 PlayerLogin=""
 PlayerLogout=""
+PlayerLogToCharSelect=""
 PlayerKilled=""
 PlayerQuestComplete=""
 PlayerQuestFailed=""
@@ -87,6 +88,9 @@ You can create a Discord webhook for your Discord channel by following these ste
   "BattlEyeGUID": "05db16f3014acfdd6cc48dc7ce99168e"
 }
 ```
+
+## PlayerLogToCharSelect
+#### Called when a player logs out to the character selection screen
 
 ## PlayerKilled
 #### Called when a player is killed
