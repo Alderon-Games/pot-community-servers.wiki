@@ -1,16 +1,13 @@
-## Important Note: The server must be stopped / restarted for these changes to take effect.
+You can use BattlEye Anticheat's RCON tool to help moderate your server. You can configure and setup RCON with the following steps.
 
-1. Select "Files" from the Tools panel:
+Important Note: The server must be stopped / restarted for these changes to take effect.
 
-![](https://cdn.discordapp.com/attachments/405326713602572293/843780410236600320/unknown.png)
-
-2. Enter the Config folder. If this folder does not exist, create a folder called `Config` by clicking "Options > Create folder" at the top right.
-3. Enter the WindowsServer folder. If this folder does not exist, create a folder called `WindowsServer` by clicking "Options > Create folder" at the top right.
-4. Inside the WindowsServer folder, edit the Game.ini file. If this file does not exist, create a file called `Game.ini` by clicking "Options > Create file"
-5. Underneath the `[BattlEye]` header, create the entries specified in the below example.
-
+1. Inside the WindowsServer folder, edit the Game.ini file.
 Path:
 `/Config/WindowsServer/Game.ini`
+2. Underneath the `[BattlEye]` header, create the entries specified in the below example.
+
+
 
 ## Example Game.ini
 ```
@@ -32,12 +29,12 @@ MaxPing=0
 ```
 
 ## Connecting to RCON
-- We reccomend installing a RCON Client, in this example we will use battleWarden RCON found here: https://battlewarden.net/downloads/
+- We recommend installing an RCON Client, in this example we will use the battleWarden RCON found here: https://battlewarden.net/downloads/
 
 1. Create a server with the server manager, enter your RCON login details
 ![](https://cdn.discordapp.com/attachments/844259654058246174/845443274244358184/unknown.png)
 
-2. Press connect and join your server, you will see yourself join in rcon eg:
+2. Press connect and join your server, you will see yourself join in RCON. Example:
 ```
 (2021-05-22 | 09:27:35) : Player #0 AlderonMatt (XXX.XXX.XXX.XXX:2058) connected
 (2021-05-22 | 09:27:46) : Player #0 AlderonMatt - BE GUID: 29688ed81c1e2c84a2d4503168163bc2
@@ -45,7 +42,7 @@ MaxPing=0
 (2021-05-22 | 09:27:47) : Connected to BE Master
 ```
 
-3. You can use the UI to run commands, kick people. As this RCON is made for Arma 3. Not all commands will work for Path of Titans.
+3. You can use the UI to run commands, kick people, and more. Please Note: because this RCON is made for Arma 3, not all commands will work for Path of Titans.
 ![](https://cdn.discordapp.com/attachments/844259654058246174/845443431207403580/unknown.png)
 
 4. You can run commands on players and kick / ban them:
@@ -55,14 +52,14 @@ MaxPing=0
 
 # Executable Commands
 
-You can execute chat commands through the BattlEye RCON client. The syntax for commands can differ depending on the type. The result of commands is displayed in the server console (not the BattlEye RCON client console).
+You can execute chat commands through the BattlEye RCON client. The syntax for commands can differ depending on the type of command. The result of issued commands is displayed in the server console (not the BattlEye RCON client console).
 
 ### Standalone Commands 
 Commands that don't require a player to be executed. These commands can be executed normally in the BattlEye RCON command line,
 however the prefix is `#` rather than `/`.
 
 Example: 
-* `#teleportall talonspoint` will teleport all players to talons point.
+* `#teleportall talonspoint` will teleport all players to Talons Point.
 
 ### Normal Commands 
 Any command that is not a standalone command. These are executed similarly to a standalone command but they must specify a player to execute from with the `$` character followed by their username, AGID or BattlEye ID.
