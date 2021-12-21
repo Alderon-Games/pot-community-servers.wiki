@@ -1,16 +1,13 @@
-## Important Note: The server must be stopped / restarted for these changes to take effect.
+If your community server has a big Discord community, it may be useful to have player reports sent directly to your Discord server. This way you can have moderators or admins easily access all reports at a glance.
 
-1. Select "Files" from the Tools panel:
+## Editing the Game.ini
+**Important Note:** The server must be stopped while editing server files. You must save your edits and restart your server for any edits to take effect.
 
-![](https://cdn.discordapp.com/attachments/405326713602572293/843780410236600320/unknown.png)
+To setup In-Game Player reports, you must edit the `Game.ini` file.
 
-2. Enter the Config folder. If this folder does not exist, create a folder called `Config` by clicking "Options > Create folder" at the top right.
-3. Enter the WindowsServer folder. If this folder does not exist, create a folder called `WindowsServer` by clicking "Options > Create folder" at the top right.
-4. Inside the WindowsServer folder, edit the Game.ini file. If this file does not exist, create a file called `Game.ini` by clicking "Options > Create file"
-5. Underneath the `[ServerWebhooks]` header, create an entry `PlayerReport="https://discord-webhook-url-here/"`
+Path: `Config/WindowsServer/Game.ini`
 
-Path:
-`/Config/WindowsServer/Game.ini`
+Underneath the `[ServerWebhooks]` header, create an entry `PlayerReport="https://discord-webhook-url-here/"`
 
 ## Example Game.ini
 ```
@@ -28,3 +25,9 @@ You can create a Discord webhook for your Discord channel by following these ste
 3. Copy the webhook URL and paste it into your Game.ini file.
 
 ![](https://cdn.discordapp.com/attachments/193204194117681154/845301124818272286/unknown.png)
+
+## In-Game Player Reports
+
+When on a community server, player reports will not be sent to Alderon Games, and will instead be sent to the community server admins. When in-game, players can press the "P" button to bring up the Player Report feature. They can choose the report type and enter more information about their report. We suggest you encourage your players to use the in-game report feature, as it will automatically grab important information like Alderon Game IDs and map locations.
+
+![](https://dinosaur-web-space.sfo2.cdn.digitaloceanspaces.com/BlogImages/CheaterExampleUI.jpg)
