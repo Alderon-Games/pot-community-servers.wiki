@@ -19,6 +19,8 @@ Press TAB and select "Admin Panel" to access the Spectator Tools. Note that you 
 
 ```Force Show Nametags``` - Displays all player nametags to you for easy identification. Other players still cannot see any nametags unless in a party.
 
+```Creator Mode``` - Enables Creator Mode if you have access to this tool via your Player Role.
+
 ![](https://cdn.discordapp.com/attachments/639424507806744609/843806778365313034/unknown.png)
 
 ![](https://cdn.discordapp.com/attachments/639424507806744609/843807811728310282/unknown.png)
