@@ -5,6 +5,8 @@ Due to Windows having a 1024 character limit on command line argument and it bei
 
 ### [▶ Generate AUTH Token Here ◀](https://alderongames.com/oauth/hosting-token)
 
+When accessing the AUTH Token page, you must be **logged in with an account that owns the game.** This account should be secure, as it will be the AUTH host account for your server.
+
 Please note that after you click "Generate New Token", the page will not display your same token twice if you leave or refresh the page. This is done for security reasons. If you have lost or forgotten your token, you can generate another one via the page, just make sure you update your server with the new token. When you generate a new token any old tokens will be revoked, which can cause issues if they are still in use.
 
 ![](https://cdn.discordapp.com/attachments/193204194117681154/922895541623488522/unknown.png)
