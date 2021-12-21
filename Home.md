@@ -20,4 +20,6 @@ Once you have installed the Path of Titans Server Software onto your server...
 8. Learn how to use admin tools: [The Spectator Tool](https://github.com/Alderon-Games/pot-community-servers/wiki/Using-the-Spectator-Tool), [Kicking and Banning Players](https://github.com/Alderon-Games/pot-community-servers/wiki/Banning-and-Unbanning-Players), [Creator Mode](https://github.com/Alderon-Games/pot-community-servers/wiki/Using-Creator-Mode)
 9. **Launch your server and have fun!**
 
+### Do you have questions? Have you run into issues? Please see our [Common Issues and Frequently Asked Questions.](https://github.com/Alderon-Games/pot-community-servers/wiki/Common-Issues-and-Frequently-Asked-Questions)
+
 ![](https://web-cdn.pathoftitans.com/Uploads/98/conversions/Path-of-Titans_Key-Art_1920x1080-banner.jpg)
