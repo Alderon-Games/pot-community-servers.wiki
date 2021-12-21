@@ -1,7 +1,7 @@
 How to setup player roles on your community server. These roles can be used to give players access to specific commands, and give them unique colors in chat!
 
 # Modifying Player Roles
-Important Note: The server must be stopped / restarted for these changes to take effect.
+Important Note: The server must be stopped while editing server files. You must save your edits and restart your server for any edits to take effect.
 
 You must edit the `Commands.ini` to modify player roles.
 Path:
