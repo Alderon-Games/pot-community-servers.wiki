@@ -1,20 +1,15 @@
-How to setup admins on your community server!
+### How to setup admins on your community server!
+You can add admins to your server two ways, either by turning off your server and editing the Game.ini file, or by logging into your server and using some chat commands. If you plan on bulk adding many users, we suggest editing your Game.ini file.
 
-# Edit Game.ini to add Server Admins
+# Add Admins to Game.ini
+Important Note: The server must be stopped / restarted for these changes to take effect.
 
-## Important Note: The server must be stopped / restarted for these changes to take effect.
-
-1. Select "Files" from the Tools panel:
-
-![](https://cdn.discordapp.com/attachments/405326713602572293/843780410236600320/unknown.png)
-
-2. Enter the Config folder. If this folder does not exist, create a folder called `Config` by clicking "Options > Create folder" at the top right.
-3. Enter the WindowsServer folder. If this folder does not exist, create a folder called `WindowsServer` by clicking "Options > Create folder" at the top right.
-4. Inside the WindowsServer folder, edit the Game.ini file. If this file does not exist, create a file called `Game.ini` by clicking "Options > Create file"
-5. Underneath the `[/Script/PathOfTitans.IGameSession]` header, enter the Alderon Games ID (AGID) of your admins, one player per line. You can add additional lines to enable more then one admin at once. To remove an admin, simply remove the line with their AGID.
+You must edit `Game.ini` to add Server Admins
 
 Path:
 `/Config/WindowsServer/Game.ini`
+
+Underneath the `[/Script/PathOfTitans.IGameSession]` header, enter the Alderon Games ID (AGID) of your admins, one player per line. You can add additional lines to enable more then one admin at once. To remove an admin, simply remove the line with their AGID.
 
 TIP: You can use in-line comments (using a semicolon) to add notes about admins for better organization.
 
@@ -26,3 +21,18 @@ ServerAdmins=048-236-424
 ServerAdmins=123-456-789
 ServerAdmins=543-226-532
 ```
+
+# Add with Chat Command
+You can also add and remove server admins via the in-game chat commands "Promote" or "Demote". This can be used while your server is running. [More information here.](https://github.com/Alderon-Games/pot-community-servers/wiki/Admin-Chat-Commands#admin-tools)
+
+`/promote <user> <adminrole>` 
+> Example: `/promote Jiggy dinomaster` <br>
+> Promotes the player to the specified admin role.<br>
+> `+Permission=promote` 
+
+`/demote <user>` 
+> Example: `/demote Jiggy` <br>
+> Removes all admin roles of that player.<br>
+> `+Permission=promote` 
+
+If you want to create different admin roles, see this article: [Add or Remove Player Roles](https://github.com/Alderon-Games/pot-community-servers/wiki/Add-or-Remove-Player-Roles)
