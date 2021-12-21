@@ -27,6 +27,18 @@ Inside the Game.ini file, add a header called `[/Script/PathOfTitans.IGameSessio
 
 `bServerWaterQualitySystem=true` - Enables or disables the water quality system.
 
+`bOverrideWaterRegeneration=false` - Enabled or disables overriding water regeneration. If set to false, it will use the default values.
+
+`bEnableWaterRegeneration=true` - Sets whether water will naturally regenerate over time. If this is disabled, please ensure you have water restoration quests on the map you are hosting, otherwise you will eventually run out of water.
+
+`WaterRegenerationRateMultiplierUpdate=180` - The water regeneration rate multiplier update.
+
+`WaterRegenerationRate=60` - Amount of time in seconds before water applies a regeneration amount. Setting this value too low makes the server update water more frequently and can cause lag.
+
+`WaterRegenerationValue=10` - Amount of water regenerated every cycle. This scales depending on how large the body of water is.
+
+`WaterRainRegenerationIncrement=20.0` - Multiplier that increases the amount of water restored when it rains.
+
 `bServerWaystoneCooldownRemoval=true` - Enables or disables the ability for players to spend marks to insta-cooldown Waystones.
 
 `OverrideWaystoneCooldown=-1` - Overrides the cooldown timer for Waystones in seconds. -1 will use the default cooldown timer.
