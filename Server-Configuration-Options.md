@@ -1,18 +1,15 @@
-# Important Note: The server must be stopped / restarted for these changes to take effect.
+Path of Titans offers powerful server configuration options. The following are all the available server configuration options.
 
-The following are all the available server configuration options.
+**Important Note:** The server must be stopped while editing server files. You must save your edits and restart your server for any edits to take effect.
 
-To change the configuration options, click on Files and navigate to the following path:
-`Config/WindowsServer/Game.ini`
+To change the configuration options, you must edit your `Game.ini` file.
 
-Click on `Game.ini` to begin editing the file. All of the lines entered into this file will affect your server. When you are happy with your server configuration options, click save.
+Path: `Config/WindowsServer/Game.ini`
 
-**Note:** Each option must be on its own line or else it will not work.
-
-![](https://camo.githubusercontent.com/cbda0789ee41375e648eb08e4c4ecbcc1cf1ffd225878cbd5fee321bf7ac5b3d/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3430353332363731333630323537323239332f3834333738303431303233363630303332302f756e6b6e6f776e2e706e67)
+**Note:** Each option must be on its own line or else they will not work.
 
 ## IGameSession Options
-Note: Each line must be listed under the corresponding header.
+Inside the Game.ini file, add a header called `[/Script/PathOfTitans.IGameSession]` and put any of the following settings underneath. Each line must be listed under this header or else they will not work.
 
 `ServerName=My_Server` - Specifies the public name of the server. Note: To have a space in your server name, you must use underscores `_` as spaces.
 
@@ -61,7 +58,7 @@ Note: Each line must be listed under the corresponding header.
 `QuestGrowthMultiplier=1` - Allows you to adjust the rate of growth earned by players when they complete quests. If you want to disable growth from quests, set this value to `0`.
 
 ## IGameMode Options
-Note: Each line must be listed under the corresponding header.
+Inside the Game.ini file, add a header called `[/Script/PathOfTitans.IGameMode]` and put any of the following settings underneath. Each line must be listed under this header or else they will not work.
 
 `ServerStartingTime=1350` - Specifies the time of day the server begins at after a restart. Time is scaled between 0-2400. Example: `100` = 1:00 AM, `1200` = 12:00 PM, and `1800` = 6:00 PM
 
@@ -79,9 +76,6 @@ Note: Each line must be listed under the corresponding header.
 `bEnabled=true` - Enables or disables BattlEye anti-cheat.
 
 ## Example Contents of **Game.ini**
-
-Note: Each line must be listed under the corresponding header.
-
 TIP: You can use in-line comments (using a semicolon) to add notes about commands for better organization.
 
 ```
