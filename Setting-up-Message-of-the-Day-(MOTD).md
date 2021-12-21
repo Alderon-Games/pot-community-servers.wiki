@@ -1,19 +1,16 @@
-How to setup a Message of the Day (MOTD) on your community server!
+Setting up a Message of the Day is useful for letting your players know what's happening and current events. Unlike the Rules, which will not display again once the player closes the window, the MOTD will appear every single time a player logs into the server.
 
-## Important Note: The server must be stopped / restarted for these changes to take effect.
+**Important Note:** The server must be stopped while editing server files. You must save your edits and restart your server for any edits to take effect.
 
-1. Select "Files" from the Tools panel:
+1. In the root of your server you must create a file called `MOTD.txt`
+2. Enter the MOTD for your server in the text file and click "Save".
 
-![](https://cdn.discordapp.com/attachments/405326713602572293/843780410236600320/unknown.png)
+Path: `/MOTD.txt`
 
-2. Edit the MOTD.txt file. If this file does not exist, create a file called `MOTD.txt` by clicking "Options > Create file"
-3. Enter the MOTD for your server in the text file and click "Save".
-
-Path:
-`/MOTD.txt`
+### If you specify a Discord server in your Server Config, a Discord button will appear on your MOTD as well, letting players join your community Discord server if clicked. More information here: [Server Configuration Options](https://github.com/Alderon-Games/pot-community-servers/wiki/Server-Configuration-Options#igamesession-options)
 
 ## Formatting:
-Formatting cannot be combined (example, `<title><red>This is my title!</></>` will only use the title format).
+You can use text formatting to make your MOTD look nicer or better organize your messages. Formatting cannot be combined (example, `<title><red>This is my title!</></>` will only use the title format). We currently do not support Markdown or HTML in the MOTD, we only support the formatting as described below.
 
 You must close formatting with `</>`
 
@@ -46,10 +43,4 @@ You must close formatting with `</>`
 Thanks and have fun!
 ```
 
-
-
-
-
-
-
-
+![](https://dinosaur-web-space.sfo2.cdn.digitaloceanspaces.com/BlogImages/RulesExample.JPG)
