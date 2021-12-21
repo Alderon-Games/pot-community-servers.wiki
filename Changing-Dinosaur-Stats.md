@@ -1,15 +1,12 @@
-# Important Note: The server must be stopped / restarted for these changes to take effect.
+You are able to edit base game dinosaur stats without the need to install mods. This allows you to balance dinosaurs or edit your gameplay without having to download the Dev Kit and create your own mod. However, if you plan on making a large number of edits we do suggest creating a mod as it can be easier to manage and more user-friendly. Follow this tutorial to learn how to edit base game dinosaur stats.
 
-The following are all the available server configuration options.
+**Note:** This will not work with modded dinosaurs.
 
-To change the configuration options, click on Files and navigate to the following path:
-`Config/WindowsServer/Game.ini`
+**Important Note: The server must be stopped / restarted for these changes to take effect.**
 
-Click on `Game.ini` to begin editing the file. All of the lines entered into this file will affect your server. When you are happy with your server configuration options, click save.
+To edit dinosaur stats, you must edit the `Game.ini` file.
 
-**Note:** Each option must be on its own line or else it will not work.
-
-![](https://camo.githubusercontent.com/cbda0789ee41375e648eb08e4c4ecbcc1cf1ffd225878cbd5fee321bf7ac5b3d/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3430353332363731333630323537323239332f3834333738303431303233363630303332302f756e6b6e6f776e2e706e67)
+Path: `Config/WindowsServer/Game.ini`
 
 ## Editing Dinosaur Stats
 
