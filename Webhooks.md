@@ -23,7 +23,7 @@ Format="Discord"
 PlayerReport="https://discord-webhook-url-here/"
 PlayerLogin=""
 PlayerLogout=""
-PlayerLogToCharSelect=""
+PlayerLeave=""
 PlayerKilled=""
 PlayerQuestComplete=""
 PlayerQuestFailed=""
@@ -89,7 +89,7 @@ You can create a Discord webhook for your Discord channel by following these ste
 }
 ```
 
-## PlayerLogToCharSelect
+## PlayerLeave
 #### Called when a player logs out to the character selection screen
 
 ## PlayerKilled
