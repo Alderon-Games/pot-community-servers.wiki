@@ -2,7 +2,7 @@ Setting up Rules is useful for letting your players know the rules for your serv
 
 **Important Note:** The server must be stopped while editing server files. You must save your edits and restart your server for any edits to take effect.
 
-1. In the root of your server you must create a file called `Rules.txt`
+1. In the Saved folder you must create a file called `Rules.txt`
 2. Enter the Rules for your server in the text file and click "Save".
 
 Path: `Saved/Rules.txt`
