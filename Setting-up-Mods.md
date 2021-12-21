@@ -1,31 +1,34 @@
-How to setup mods on your community server!
+## Modding Information
 
-## Important Note: The server must be stopped / restarted for these changes to take effect.
+Path of Titans supports powerful modding capabilities and we encourage you to check out some of the amazing community creations. You can browse the available mods in-game by clicking the "Mods" button on the main menu.
 
-1. Select "Files" from the Tools panel:
+If you are interested in modding Path of Titans, please check out our [Modding Page](https://alderongames.com/mods) and read our [Modding Agreement.](https://alderongames.com/legal/modding-agreement)
 
-![](https://cdn.discordapp.com/attachments/405326713602572293/843780410236600320/unknown.png)
+Please note that not all mods support all platforms. For example, **some map mods are too graphically intensive to be able to run on mobile phones**. This means that by hosting that map, mobile players will not be able to join your server. Generally, most creature and skin mods are mobile compatible, however many map mods do not run on mobile. Please ask mod authors for more information on what platforms their mods support.
 
-## Setting up the mod to auto download and load on the server
+Every time your server boots up, it will automatically check and make sure it is using the most up-to-date version of all the mods it uses. Many different mods are stackable and can be run at the same time.
+### Stackable Mods
+* Skin, Creator Mode Item, and Creature mods are stackable.
+* Stat change mods are stackable as long as they do not edit the same creatures.
+* Map mods are not stackable as you can only run one map at a time.
 
-2. Navigate to the following path: `Config/WindowsServer/GameUserSettings.ini`
-3. Click on `GameUserSettings.ini` to begin editing the file. All of the lines entered into this file will affect your server. When you are happy with your server configuration options, click save.
-4. Under the header `[PathOfTitans.Mods]` add the line `EnabledMods=UGC_M_DYV7XYEGX2_SK` where `UGC_M_DYV7XYEGX2_SK` is the Mod ID of the mod you want to use for your server. UGC_M_DYV7XYEGX2_SK is the unique MOD ID identifier of the mod to enable which will automatically be downloaded and enabled on restart. You can add additional lines to enable more then one mod at once.
+# Setting up Mods
+In order to use a mod you must specify it in your GameUserSettings.ini file. If you are hosting a modded map, you must also change your server config settings to use the modded map name. 
 
-## If the mod uses a map you will need to change the default server map.
-5. Navigate to the following path: `Config/WindowsServer/Game.ini`
-6. Click on `Game.ini` to begin editing the file. All of the lines entered into this file will affect your server. When you are happy with your server configuration options, click save.
-7. Under the header `[/Script/PathOfTitans.IGameSession]` add the line `ServerMap=TheGrimExpanse` where `TheGrimExpanse` is the map name of the mod you want to use for your server. 
+# Specify All Mods (by Editing GameUserSettings.ini)
+**Important Note:** The server must be stopped while editing server files. You must save your edits and restart your server for any edits to take effect.
 
-![](https://cdn.discordapp.com/attachments/405326713602572293/843781018229145600/unknown.png)
+You must specify every mod you intend to use in the `GameUserSettings.ini` file.
 
-# Finding Mod IDs
+Path: `Config/WindowsServer/GameUserSettings.ini`
 
-You can find the ID of mods by looking at their Mod ID in-game. Select the mod you are interested in, and note down the number on the page.
+Under the header `[PathOfTitans.Mods]` add the lines: 
 
-![](https://cdn.discordapp.com/attachments/193204194117681154/850136552441249833/unknown.png)
+`EnabledMods=UGC_M_DYV7XYEGX2_SK` - where `UGC_M_DYV7XYEGX2_SK` is the Mod ID of the mod you want to use for your server.
 
-# Example GameUserSettings.ini
+`UGC_M_DYV7XYEGX2_SK` is the unique MOD ID identifier of the mod to enable which will automatically be downloaded and enabled on restart. You can add additional lines to enable more then one mod at a time.
+
+## Example GameUserSettings.ini
 
 Path:
 `/Config/WindowsServer/GameUserSettings.ini`
@@ -38,7 +41,14 @@ EnabledMods="UGC_M_DYV7XYEGX2_SK"
 EnabledMods="UGC_M_DYV7XYEGX2_SK"
 ```
 
-# Example Game.ini
+# Changing Default Server Map (If Using a Mod Map)
+If you are using a modded map on your server, you must specify the modded map name in your `Game.ini` file.
+
+Path: `Config/WindowsServer/Game.ini`
+
+Under the header `[/Script/PathOfTitans.IGameSession]` add the line `ServerMap=TheGrimExpanse` where `TheGrimExpanse` is the map name of the mod you want to use for your server. This name must be written exactly as specified in the mod files. Generally, this will be the same name as the mod, however you may want to check with the mod author to make sure you have the correct mod map name.
+
+## Example Game.ini
 
 Path:
 `/Config/WindowsServer/Game.ini`
@@ -48,6 +58,12 @@ Path:
 ServerMap=TheGrimExpanse
 ```
 
-Your mod should now show up when restarting your server and auto download for people joining:
+# Finding Mod IDs
+
+You can find the ID of mods by looking at their Mod ID in-game. Select the mod you are interested in, and note down the number on the page.
+
+![](https://cdn.discordapp.com/attachments/193204194117681154/850136552441249833/unknown.png)
+
+If everything is set up correctly, your mods should now show up after restarting your server, and will auto download required mods when players join. On the community server browser tab, you can also click "Details" to see a list of all mods that your server is currently running.
 
 ![](https://cdn.discordapp.com/attachments/405326713602572293/843782909109469194/unknown.png)
