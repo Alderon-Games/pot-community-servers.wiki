@@ -1,15 +1,12 @@
 Webhooks allow external services to be notified when certain events happen. When the specified events happen, we’ll send a POST request to each of the URLs you provide. 
 
-## Important Note: The server must be stopped / restarted for these changes to take effect.
+**Important Note:** The server must be stopped while editing server files. You must save your edits and restart your server for any edits to take effect.
 
-1. Select "Files" from the Tools panel:
+To setup Webhooks, you must edit the `Game.ini` file.
 
-![](https://cdn.discordapp.com/attachments/405326713602572293/843780410236600320/unknown.png)
+Path: `Config/WindowsServer/Game.ini`
 
-2. Enter the Config folder. If this folder does not exist, create a folder called `Config` by clicking "Options > Create folder" at the top right.
-3. Enter the WindowsServer folder. If this folder does not exist, create a folder called `WindowsServer` by clicking "Options > Create folder" at the top right.
-4. Inside the WindowsServer folder, edit the Game.ini file. If this file does not exist, create a file called `Game.ini` by clicking "Options > Create file"
-5. Underneath the `[ServerWebhooks]` header, create an entries for each of the webhooks eg `PlayerReport="https://discord-webhook-url-here/"`
+Underneath the `[ServerWebhooks]` header, create an entry `PlayerReport="https://discord-webhook-url-here/"`
 
 Path:
 `/Config/WindowsServer/Game.ini`
