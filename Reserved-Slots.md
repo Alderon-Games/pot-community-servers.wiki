@@ -1,26 +1,34 @@
-## Important Note: The server must be stopped / restarted for these changes to take effect.
+You can adjust and change the number of reserved slots on your server, and change what server roles can use reserved slots. We highly suggest adding your server's admin roles to use reserved slots to ensure you can have admins login and moderate even if the server is full.
 
-How to enable and disable certain base game dinosaurs.
+Important Note: The server must be stopped while editing server files. You must save your edits and restart your server for any edits to take effect.
 
-1. Select "Files" from the Tools panel:
+You must edit two areas to set reserved slots.
+First you must set the number of reserved slots your server uses, then you must specify which roles can take advantage of reserve slots.
 
-![](https://cdn.discordapp.com/attachments/405326713602572293/843780410236600320/unknown.png)
+## Setting Reserved Slot Limit
 
-2. Navigate to the following path: `Config/WindowsServer`
+You must add this line under the `[/Script/PathOfTitans.IGameSession]` header in your `Game.ini` file.
 
-3. Click on Game.ini to begin editing the file. All of the lines entered into this file will affect your server. When you are happy with your server configuration options, click save.
+Path: `Config/WindowsServer/Game.ini`
 
-Game.ini - Setting Reserved Slot Limit
+### Example contents of Game.ini
 ```
 [/Script/PathOfTitans.IGameSession]
 ReservedSlots=20
 ```
 
-If the Player Limit is 100. This reserved slot line will let the server go up to 120 with 20 slots being reserved for admins. Currently 20 is the default so if you are fine with this you don't have to add this line.
+If the player limit is 100, the `ReservedSlots` line will allow the server go up to 120 players, with 20 slots being reserved for admins. By default your server will use 20 reserve slots. If you are fine with using 20 reserve slots you don't need to add this line, as it applies automatically.
 
-You can set what roles should have reserved slots enabled in "Add or remove player roles" wiki page.
+## Enabling Reserved Slots on your Admin Roles
+To take advantage of reserved slots, you must enable it on your admin roles.
 
-Commands.ini
+For more information about creating server roles, see the [Add or Remove Player Roles](https://github.com/Alderon-Games/pot-community-servers/wiki/Add-or-Remove-Player-Roles) page.
+
+You must edit your `Commands.ini` file and add the `ReservedSlot=True` line under each role you want to have access to reserved slots.
+
+Path: `/Config/WindowsServer/Commands.ini`
+
+### Example contents of Commands.ini
 ```
 [Role:Teleporter]
 +Permission=teleport
