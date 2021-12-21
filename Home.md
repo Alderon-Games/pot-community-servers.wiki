@@ -2,6 +2,8 @@
 
 Want to host your own Path of Titans community server? It's easy to set up your own custom server for your friends and community! Create a unique experience for players and manage every detail to create your unique dinosaur experience! [Read more about server hosting here.](https://alderongames.com/pot-server-hosting)
 
+Join the [Path of Titans Discord Server](https://discord.pathoftitans.com/) and assign yourself the "Server Owner" role to chat with other server owners!
+
 By hosting your own Server or joining a hosted Server, you agree to our [Server Hosting Agreement.](https://alderongames.com/legal/server-hosting-agreement)
 
 ## Begin by setting up your own server! Get started now with these quick steps:
