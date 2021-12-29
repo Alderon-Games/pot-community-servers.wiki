@@ -45,41 +45,29 @@ MaxFailedAttempts=5
 
 # Executable Commands
 
-You can execute chat commands through the BattlEye RCON client. The syntax for commands can differ depending on the type of command. The result of issued commands is displayed in the server console (not the BattlEye RCON client console).
-
-### Standalone Commands 
-Commands that don't require a player to be executed. These commands can be executed normally in the BattlEye RCON command line,
-however the prefix is `#` rather than `/`.
+**Commands do not need to be executed with a / or # unlike the previous rcon implementation.**
 
 Example: 
-* `#teleportall talonspoint` will teleport all players to Talons Point.
-
-### Normal Commands 
-Any command that is not a standalone command. These are executed similarly to a standalone command but they must specify a player to execute from with the `$` character followed by their username, AGID or BattlEye ID.
-
-Example:
-* `#$123-456-789 heal` will heal the player with AGID `123-456-789`.
-* `#$Dinoman setattr hunger 100` will set the hunger of the player with the username `Dinoman` to 100
-* `#$0 goto TalonsPoint` will make the player with BattlEye ID 0 goto TalonsPoint.
+* `teleportall talonspoint` will teleport all players to Talons Point.
 
 ### List of all Standalone Commands
 The following commands are `Standalone Commands`, and all commands not listed here are normal commands. For detailed explanations of the commands, go to [Admin Commands](https://github.com/Alderon-Games/pot-community-servers/wiki/Admin-Chat-Commands).
-* `#HealAll`
-* `#ProfileServer [Start/Stop]`
-* `#WaterQuality [Tag] [Quality]`
-* `#WaystoneCooldown [Tag] [Cooldown]`
-* `#Restart <Seconds>`
-* `#CancelRestart`
-* `#TimeOfDay [Time]`
-* `#Day`
-* `#Night`
-* `#Morning`
-* `#ClearBodies`
-* `#Weather [Type]`
-* `#Save`
-* `#Load`
-* `#Ban [Username] <Reason>`
-* `#Unban [Username]`
-* `#Kick [Username] <Reason>`
-* `#Announce [Announcement]`
-* `#TeleportAll [XYZ]`
+* `HealAll`
+* `ProfileServer [Start/Stop]`
+* `WaterQuality [Tag] [Quality]`
+* `WaystoneCooldown [Tag] [Cooldown]`
+* `Restart <Seconds>`
+* `CancelRestart`
+* `TimeOfDay [Time]`
+* `Day`
+* `Night`
+* `Morning`
+* `ClearBodies`
+* `Weather [Type]`
+* `Save`
+* `Load`
+* `Ban [Username] <Reason>`
+* `Unban [Username]`
+* `Kick [Username] <Reason>`
+* `Announce [Announcement]`
+* `TeleportAll [XYZ]`
