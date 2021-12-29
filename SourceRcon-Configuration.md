@@ -29,27 +29,17 @@ MaxFailedAttempts=5
 ```
 
 ## Connecting to RCON
-- We recommend installing an RCON Client, in this example we will use the mcrcon RCON found here: https://github.com/Tiiffi/mcrcon
+- We recommend installing an RCON Client, in this example we will use the `mcrcon` RCON found here: https://github.com/Tiiffi/mcrcon
 - However you should be able to use any Source / Valve RCON compatible client. Some however might crash if they have implemented the protocol incorrectly.
 
-1. Create a server with the server manager, enter your RCON login details
-![](https://cdn.discordapp.com/attachments/844259654058246174/845443274244358184/unknown.png)
+`mcrcon` is a command line tool, you will need to run it via command prompt. By default it will output text and automatically close so clicking the executable won't work.
 
-2. Press connect and join your server, you will see yourself join in RCON. Example:
-```
-(2021-05-22 | 09:27:35) : Player #0 AlderonMatt (XXX.XXX.XXX.XXX:2058) connected
-(2021-05-22 | 09:27:46) : Player #0 AlderonMatt - BE GUID: 29688ed81c1e2c84a2d4503168163bc2
-(2021-05-22 | 09:27:47) : Verified GUID (29688ed81c1e2c84a2d4503168163bc2) of player #0 AlderonMatt
-(2021-05-22 | 09:27:47) : Connected to BE Master
-```
+- Please replace 127.0.0.1 with your servers external IP address
+./mcrcon -H 127.0.0.1 -P 7778 -p password
 
-3. You can use the UI to run commands, kick people, and more. Please Note: because this RCON is made for Arma 3, not all commands will work for Path of Titans.
-![](https://cdn.discordapp.com/attachments/844259654058246174/845443431207403580/unknown.png)
+- After connecting you can run the help command to list what commands you can run.
 
-4. You can run commands on players and kick / ban them:
-![](https://cdn.discordapp.com/attachments/844259654058246174/845443557296701471/unknown.png)
-
-![](https://cdn.discordapp.com/attachments/844259654058246174/845441687371513897/unknown.png)
+![](https://cdn.discordapp.com/attachments/829916984849727488/925162388439830528/unknown.png)
 
 # Executable Commands
 
