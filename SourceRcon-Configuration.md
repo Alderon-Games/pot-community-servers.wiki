@@ -1,3 +1,5 @@
+**Important Note: SourceRCON is only implemented in Patch 16825 or higher. If you are using a lower patch please use BattlEye RCON instead.**
+
 You can use Source RCON protocol to help moderate your server. You can configure and setup RCON with the following steps.
 
 Important Note: The server must be stopped / restarted for these changes to take effect.
