@@ -1,3 +1,5 @@
+**BattlEye / BattlEye Rcon has been removed as of Patch 16825 please move over to the new SourceRCON setup.**
+
 You can use BattlEye Anticheat's RCON tool to help moderate your server. You can configure and setup RCON with the following steps.
 
 Important Note: The server must be stopped / restarted for these changes to take effect.
