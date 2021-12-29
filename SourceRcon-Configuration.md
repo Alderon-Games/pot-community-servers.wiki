@@ -35,7 +35,9 @@ MaxFailedAttempts=5
 `mcrcon` is a command line tool, you will need to run it via command prompt. By default it will output text and automatically close so clicking the executable won't work.
 
 - Please replace 127.0.0.1 with your servers external IP address
+```
 ./mcrcon -H 127.0.0.1 -P 7778 -p password
+```
 
 - After connecting you can run the help command to list what commands you can run.
 
