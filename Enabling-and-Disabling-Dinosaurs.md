@@ -30,6 +30,8 @@ Note: Each option must be on its own line or else it will not work.
 `Metriacanthosaurus`
 `Sarcosuchus`
 `Suchomimus`
+`Allosaurus`
+`Megalania`
 
 You must use the format `+AllowedCharacters=DinosaurName` where `DinosaurName` is the name of the dinosaur you want to enable.
 
