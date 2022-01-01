@@ -10,6 +10,8 @@ Path: `Config/WindowsServer/Game.ini`
 
 ## Editing Dinosaur Stats
 
+### [▶ Download Link for Dinosaur Stats Here ◀](https://cdn.discordapp.com/attachments/813190403028811791/926914330031693854/BaseGameDinosaurStats.zip)
+
 **Note: Each stat edit must be on it's own line and must be listed under the IGameSession header.**
 
 To edit a dinosaurs stats without requiring mods, you must manually set each stat value for each dinosaur, including growth stages.
