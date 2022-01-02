@@ -23,9 +23,9 @@ IP="0.0.0.0"
 ```
 7777 = Default Game Port
 7778 = (Reserved) + 1
-7779 = Default Rcon Port + 2
+7779 = Default Source Rcon Port + 2
 7780 = Default Stats Port + 3
-7781 = Default Query Port + 4
+7781 = Default Source Query Port + 4
 ```
 
 ## Options via Command Line
