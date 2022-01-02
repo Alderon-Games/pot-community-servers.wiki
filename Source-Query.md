@@ -20,7 +20,8 @@ IP="0.0.0.0"
 ## Config Information
 - When IP is set to 0.0.0.0 will bind to all local addresses, if you want it to only bind to one adapter please insert that local address there instead.
 - A default port of 0 will auto determine the port which will be Game Server Port + 4.
-```7777 = Default Game Port
+```
+7777 = Default Game Port
 7778 = (Reserved) + 1
 7779 = Default Rcon Port + 2
 7780 = Default Stats Port + 3
