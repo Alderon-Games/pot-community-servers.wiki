@@ -27,3 +27,7 @@ IP="0.0.0.0"
 7780 = Default Stats Port + 3
 7781 = Default Query Port + 4
 ```
+
+## Options via Command Line
+You can also specify the IP and Port via command line.
+```-QueryPort=7778 -QueryIP=0.0.0.0```
