@@ -18,6 +18,7 @@ Password="password"
 Port=0
 IP="0.0.0.0"
 MaxFailedAttempts=5
+Timeout=60
 ```
 
 ## Config Information
