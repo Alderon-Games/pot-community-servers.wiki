@@ -24,6 +24,7 @@ Timeout=60
 ## Config Information
 - When IP is set to 0.0.0.0 will bind to all local addresses, if you want it to only bind to one adapter please insert that local address there instead.
 - MaxFailedAttempts will ban the IP from RCON connections after this many failed attempts.
+- Timeout will cause the RCON server to close automatically after the amount of seconds without any packet sent
 - A default port of 0 will auto determine the port which will be Game Server Port + 2.
 ```7777 = Default Game Port
 7778 = Default Query Port + 1
