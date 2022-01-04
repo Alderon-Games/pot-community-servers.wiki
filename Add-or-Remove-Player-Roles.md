@@ -23,7 +23,7 @@ Path:
 
 `Hierarchy=0` - Determines the hierarchy of player roles. A lower role cannot do specific commands on a higher role. Default value = `0`
 
-# Commands That Use Hierarchy:
+### Commands That Use Hierarchy:
 `ban`
 `kick`
 `promote`
