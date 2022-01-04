@@ -49,6 +49,7 @@ Config Name | Description
 `FallDeathGrowthPenaltyPercent=2` | Percent of growth a player will lose when they die from fall damage. Default `2`
 `SurvivalDeathMarksPenaltyPercent=10` | Percent of total marks a player will lose when they die from starving/thirst/drowning. Default `10`
 `SurvivalDeathGrowthPenaltyPercent=5` | Percent of growth a player will lose when they die from starving/thirst/drowning. Default `5`
+`ServerLogoutTime=60` | The amount of time required to be on the logout menu before a player safe logs. Set to `0` if you want instant logouts. Default is `120` seconds.
 
 ## IGameMode Options
 Inside the Game.ini file, add a header called `[/Script/PathOfTitans.IGameMode]` and put any of the following settings underneath. Each line must be listed under this header or else they will not work.
