@@ -21,6 +21,14 @@ Path:
 
 `CreatorModeAccess=True/False` - Set to `True` to allow creator mode access for a player. Default value = `False`
 
+`Hierarchy=0` - Determines the hierarchy of player roles. A lower role cannot do specific commands on a higher role. Default value = `0`
+
+# Commands That Use Hierarchy:
+`ban`
+`kick`
+`promote`
+`demote`
+
 ## Example Commands.ini:
 ```
 [Role:Teleporter]
