@@ -63,8 +63,8 @@ Config Name | Description
 `MaxGroupSize=10` | Sets the maximum number of slots allowed for player groups.
 `MaxGroupLeaderCommunicationDistance=50000` | Sets the distance (in meters) for players to be able to see their other group members.
 
-## BattlEye Options
-`bEnabled=true` - Enables or disables BattlEye anti-cheat.
+## EasyAntiCheat Options
+`bEnabled=true` - Enables or disables Easy anti-cheat.
 
 ## Example Contents of **Game.ini**
 TIP: You can use in-line comments (using a semicolon) to add notes about commands for better organization.
@@ -96,6 +96,6 @@ ServerDayLength=240
 MaxGroupSize=10
 MaxGroupLeaderCommunicationDistance=50000
 
-[BattlEye]
+[EasyAntiCheat]
 bEnabled=true
 ```
