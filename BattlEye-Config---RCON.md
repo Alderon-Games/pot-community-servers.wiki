@@ -1,4 +1,5 @@
-**BattlEye / BattlEye Rcon has been removed as of Patch 16825 please move over to the new SourceRCON setup.**
+# BattlEye / BattlEye Rcon has been removed as of Patch 16825. You must move over to the new SourceRCON setup.
+## [Use Source RCON instead: https://github.com/Alderon-Games/pot-community-servers/wiki/Source-RCON](https://github.com/Alderon-Games/pot-community-servers/wiki/Source-RCON)
 
 You can use BattlEye Anticheat's RCON tool to help moderate your server. You can configure and setup RCON with the following steps.
 
