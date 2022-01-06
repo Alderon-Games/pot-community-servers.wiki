@@ -52,7 +52,7 @@ and
 
 `-RconIP=`
 
-## Config Information
+## RCON Command Line Config Information
 - When IP is set to 0.0.0.0 will bind to all local addresses, if you want it to only bind to one adapter please insert that local address there instead.
 ```7777 = Default Game Port
 7778 = Default Query Port + 1
