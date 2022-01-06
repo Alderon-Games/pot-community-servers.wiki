@@ -43,6 +43,23 @@ This command will be the address the server will bind to for the network adapter
 `-ServerListIP=000.000.000`
  This command will be the address the server will publicly broadcast to. Useful if you want players to connect via a different IP, Firewall, Relay or DDoS protection. If you get timeouts after trying to connect to your server via the server list, but the direct IP connect works, you will need to specify it.
 
+# RCON Extra Command Line Arguments
+These Commands will override the equivalent RCON Game.ini commands.  Use case is scenarios where the entity in control of the physical server is assigning specific RCON Ports and IPs to different server instances.  This is to prevent the enduser manager of a server instance from overriding Ports and IPs in Game.ini in a datacenter server.  The Game.ini RconPort= and RconIP= can be edited here: [https://github.com/Alderon-Games/pot-community-servers/wiki/Source-RCON](https://github.com/Alderon-Games/pot-community-servers/wiki/Source-RCON)
+
+`-RconPort=`
+
+and
+
+`-RconIP=`
+
+## Config Information
+- When IP is set to 0.0.0.0 will bind to all local addresses, if you want it to only bind to one adapter please insert that local address there instead.
+```7777 = Default Game Port
+7778 = Default Query Port + 1
+7779 = Default Rcon Port + 2
+7780 = Default Stats Port + 3
+```
+
 # Windows Server Setup
 
 **Example Command Line: Windows eg Update.bat**
