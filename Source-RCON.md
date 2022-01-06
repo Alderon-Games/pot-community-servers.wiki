@@ -22,6 +22,11 @@ Timeout=60
 MaxConnectionsPerIP=3
 ```
 
+# RCON Extra Command Line Arguments
+These Commands will override the equivalent RCON Game.ini commands.  Use case is scenarios where the entity in control of the physical server is assigning specific RCON Ports and IPs to different server instances.  This is to prevent the enduser manager of a server instance from overriding Ports and IPs in Game.ini in a datacenter server. 
+- `-RconPort=0`
+- `-RconIP=0.0.0.0`
+
 ## Config Information
 - When IP is set to 0.0.0.0 will bind to all local addresses, if you want it to only bind to one adapter please insert that local address there instead.
 - MaxFailedAttempts will ban the IP from RCON connections after this many failed attempts.
