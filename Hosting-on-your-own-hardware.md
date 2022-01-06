@@ -43,7 +43,7 @@ This command will be the address the server will bind to for the network adapter
 `-ServerListIP=000.000.000`
  This command will be the address the server will publicly broadcast to. Useful if you want players to connect via a different IP, Firewall, Relay or DDoS protection. If you get timeouts after trying to connect to your server via the server list, but the direct IP connect works, you will need to specify it.
 
-# Rcon Command Line Arugments
+# Rcon Command Line Arguments
 Please see this page for information about Rcon and setting up Rcon Command line arguments:
 - [https://github.com/Alderon-Games/pot-community-servers/wiki/Source-RCON](https://github.com/Alderon-Games/pot-community-servers/wiki/Source-RCON)
 
