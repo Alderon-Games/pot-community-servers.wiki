@@ -20,6 +20,7 @@ Command | Description
 `/respawn`  |  Kills your character and respawns them at a standard spawn point. Useful if players somehow get stuck.
 `/mute <user>`  |  Mutes the specified user. This only mutes them for the player, not the entire server.
 `/unmute <user>`  | Unmutes the specified user. This only unmutes them for the player, not the entire server.
+`/playerlist`  | Shows all players on the server.
 
 ## Teleports:
 
@@ -77,3 +78,4 @@ Command | Example | Description | Permission
 `/clearbodies` | `/clearbodies` | Clears all dead bodies from the map. | `+Permission=clearbodies`
 `/waterquality <tag> <0-100%>` | `/waterquality swampyreservoir 50` | Sets the water body of the tag specified to a percentage quality. |  `+Permission=waterquality` 
 `/waystonecooldown <tag> <0-100%>` | `/waystonecooldown centralwaystone 50` | Sets the waystone of the tag specified to a percentage cooldown remaining. | `+Permission=waystonecooldown` 
+`/playerinfo <username/AGID>` | `/playerinfo 123-456-789` | Shows player info. | `+Permission=playerinfo` 
