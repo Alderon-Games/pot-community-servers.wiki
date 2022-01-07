@@ -82,3 +82,5 @@ The following commands are `Standalone Commands`, and all commands not listed he
 * `Kick [Username] <Reason>`
 * `Announce [Announcement]`
 * `TeleportAll [XYZ]`
+* `Playerlist`
+* `Playerinfo [Username/AGID]`
