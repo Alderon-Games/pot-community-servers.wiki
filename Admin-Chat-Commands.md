@@ -20,7 +20,7 @@ Command | Description
 `/respawn`  |  Kills your character and respawns them at a standard spawn point. Useful if players somehow get stuck.
 `/mute <user>`  |  Mutes the specified user. This only mutes them for the player, not the entire server.
 `/unmute <user>`  | Unmutes the specified user. This only unmutes them for the player, not the entire server.
-`/playerlist`  | Shows all players on the server.
+`/listplayers`  | Shows all players on the server.
 `/whisper [Username] [Message]`  | Whispers a message to the specified player. If no player is specified, it will whisper to the last player you whispered to.
 `/w [Username] [Message]`  | Shortcut for /whisper.
 
