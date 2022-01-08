@@ -38,7 +38,7 @@ Path:
 ;TheGrimExpanse
 EnabledMods="UGC_M_DYV7XYEGX2_SK"
 ;German Shepard Mod (this is a example of mod stacking)
-EnabledMods="UGC_M_DYV7XYEGX2_SK"
+EnabledMods="UGC_M_DYV0XMY7GX_SK"
 ```
 
 # Changing Default Server Map (If Using a Mod Map)
