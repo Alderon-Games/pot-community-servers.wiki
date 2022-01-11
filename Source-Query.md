@@ -1,4 +1,4 @@
-**Important Note: SourceQuery is only implemented in Patch 16925 or higher.**
+**Important Note: SourceQuery is only implemented in Patch 17051 or higher.**
 
 You can use Source Query protocol to fetch additional information about your server like how many players are online.
 
