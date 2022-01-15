@@ -2,11 +2,27 @@
 
 Want to host your own Path of Titans community server? It's easy to set up your own custom server for your friends and community! Create a unique experience for players and manage every detail to create your unique dinosaur experience! [Read more about server hosting here.](https://alderongames.com/pot-server-hosting)
 
-Join the [Path of Titans Discord Server](https://discord.pathoftitans.com/) and assign yourself the "Server Owner" role to chat with other server owners!
+### Join the ▶ [Path of Titans Discord Server](https://discord.pathoftitans.com/) ◀ and assign yourself the "Server Owner" role to chat with other server owners!
+
 
 By hosting your own Server or joining a hosted Server, you agree to our [Server Hosting Agreement.](https://alderongames.com/legal/server-hosting-agreement)
 
-## Begin by setting up your own server! Get started now with these quick steps:
+***
+
+### Search This Wiki for Better Results!
+
+Because the default Github wiki search (above the Pages section to the right) isn't the greatest, you can search this wiki for keywords by using the Github search! https://github.com/Alderon-Games/pot-community-servers/search?type=Wikis
+
+**To search for something:**
+1. Go to [the link above](https://github.com/Alderon-Games/pot-community-servers/search?type=Wikis) and click "Advanced Search" at the bottom.
+2. At the top of the page, enter your search term, and click "Search"
+
+![image](https://user-images.githubusercontent.com/20056504/149630196-51a84cfc-ae8b-45d9-a3ab-e817733010f2.png)
+
+Or, install the Chrome extension! NOTE: This extension is not created by Alderon Games, install at your own risk.
+[Download Search Extension Here](https://chrome.google.com/webstore/detail/github-wiki-search/neadealkfeligebmmolcibhbcdfplhhg/related)
+
+# ▶ Set Up Your Server (Tutorial)
 
 If you are **hosting your server** [on your own hardware, start here!](https://github.com/Alderon-Games/pot-community-servers/wiki/Hosting-on-your-own-hardware) If you want to **rent a server**, please see [our list of supported server providers here.](https://alderongames.com/pot-server-hosting)
 
