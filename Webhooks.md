@@ -54,9 +54,14 @@ You can create a Discord webhook for your Discord channel by following these ste
   "ReporterAlderonId": "048-236-424",
   "ServerName": "Server",
   "Secure": true,
-  "LastDamageCauser": "000-000-000",
+  "ReportedPlayerName": "Test2",
+  "ReportedAlderonId": "123-430-121",
+  "ReportedPlatform": "Desktop",
   "ReportType": "Killed By User",
   "ReportReason": "KOS (Killed on Sight)",
+  "RecentDamageCauserIDs": "123-430-121, 135-654-234,"
+  "NearbyPlayerIDs": "123-430-121, 135-654-234,"
+  "Title": "I got killed",
   "Message": "please help!",
   "Location": "(X=328866.125,Y=-130023.359375,Z=853.25)",
   "Version": "0.0.0.12968",
