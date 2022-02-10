@@ -1,0 +1,31 @@
+## About Mutes
+
+If you want to mute a user, you can either mute them permanently or give them a temporary mute that will expire after a specified amount of time.
+
+**Important Note:** The server must be stopped while editing server files. You must save your edits and restart your server for any edits to take effect.
+
+1. In the Saved folder you must create a file called `mutes.txt`
+2. Add the whitelisted users for your server in the text file and click "Save".
+
+Path: `Saved/mutes.txt`
+
+## Formatting:
+You must add each mute on a new line.
+
+### Mute by Alderon ID
+Each line in your text file must follow this format:
+
+`AGID:UnixTimestamp:AdminReason:UserReason`
+
+Variable|Example|Description
+---|---|---
+AGID|`123-443-512`|The Alderon Games ID of the player.
+UnixTimestamp|`1644464516`|If the mute is temporary, enter the Unix Timestamp of the date the player will be unmuted. You can generate the timestamp here [https://www.epochconverter.com/](https://www.epochconverter.com/). If the mute is permanent, set this to `0`
+AdminReason|`Admin message here!`|An internal message that will only be visible by admins. Useful for keeping notes. Can be left blank. NOTE: you cannot use a colon `:` in this description or else it will break your mutes.
+UserReason|`Muted for spamming the chat.`|The message the user will see when attempting to type in chat. Ensure this is descriptive so the player understand why they were muted. NOTE: you cannot use a colon `:` in this description or else it will break your mutes.
+
+## Example mutes.txt
+```
+525-053-709:0:Reason for admins here:Swearing in general chat.
+123-456-678:1644464516:This guy is annoying:Spamming the general chat with dad jokes.
+```
