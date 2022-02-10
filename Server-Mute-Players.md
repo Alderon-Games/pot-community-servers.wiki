@@ -1,11 +1,11 @@
-## About Mutes
+## About Server Mutes
 
-If you want to mute a user, you can either mute them permanently or give them a temporary mute that will expire after a specified amount of time.
+This feature is for Server Muting a player, and they will not be allowed to type in the chat of your server. This is different from muting a player so you personally no longer see their messages. If you want to server mute a user, you can either server mute them permanently or give them a temporary server mute that will expire after a specified amount of time.
 
 **Important Note:** The server must be stopped while editing server files. You must save your edits and restart your server for any edits to take effect. Changes to server files require a server restart, so we recommend adding mutes with RCON commands or in-game chat commands!
 
 1. In the Saved folder you must create a file called `mutes.txt`
-2. Add the muted users for your server in the text file and click "Save".
+2. Add the server muted users for your server in the text file and click "Save".
 
 Path: `Saved/mutes.txt`
 
