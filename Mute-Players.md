@@ -2,10 +2,10 @@
 
 If you want to mute a user, you can either mute them permanently or give them a temporary mute that will expire after a specified amount of time.
 
-**Important Note:** The server must be stopped while editing server files. You must save your edits and restart your server for any edits to take effect.
+**Important Note:** The server must be stopped while editing server files. You must save your edits and restart your server for any edits to take effect. Changes to server files require a server restart, so we recommend adding mutes with RCON commands or in-game chat commands!
 
 1. In the Saved folder you must create a file called `mutes.txt`
-2. Add the whitelisted users for your server in the text file and click "Save".
+2. Add the muted users for your server in the text file and click "Save".
 
 Path: `Saved/mutes.txt`
 
