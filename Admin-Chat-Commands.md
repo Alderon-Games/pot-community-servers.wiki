@@ -81,3 +81,10 @@ Command | Example | Description | Permission
 `/waterquality <tag> <0-100%>` | `/waterquality swampyreservoir 50` | Sets the water body of the tag specified to a percentage quality. |  `+Permission=waterquality` 
 `/waystonecooldown <tag> <0-100%>` | `/waystonecooldown centralwaystone 50` | Sets the waystone of the tag specified to a percentage cooldown remaining. | `+Permission=waystonecooldown` 
 `/playerinfo <username/AGID>` | `/playerinfo 123-456-789` | Shows player info. | `+Permission=playerinfo` 
+`/servermute <username/AGID> <time> <admin reason> <user reason>` | `/servermute 123-456-789 20m "reason for admin" "reason for muted player"` | Mutes a player server wide. Time is specified in minutes, hours or days. e.g. 20m, 4h or 1d. If 0 is given for time, it will be forever. | `+Permission=servermute` 
+`/ServerUnmute <username/AGID>` | `/serverunmute 123-456-789` | Removes a server wide mute for a player. | `+Permission=serverunmute` 
+`/Whitelist <username/AGID>` | `/whitelist 123-456-789` | Adds a player to the whitelist for the server. | `+Permission=whitelist` 
+`/DelWhitelist <username/AGID>` | `/delwhitelist 123-456-789` | Removes a player from the server whitelist. | `+Permission=delwhitelist` 
+`/ReloadBans` | `/reloadbans` | Reloads server bans from the ban file. | `+Permission=reloadbans`
+`/ReloadMutes` | `/reloadmutes` | Reloads server mutes from the mutes file. | `+Permission=reloadmutes` 
+`/ReloadWhitelist` | `/reloadwhitelist` | Reloads server whitelist. | `+Permission=reloadwhitelist`  
