@@ -1,4 +1,4 @@
-You can ban users two ways, either by adding them to a bans.txt file or by using a chat command in-game.
+You can ban users two ways, either by adding them manually to the `bans.txt` file or by using a chat command in-game.
 
 # Ban via bans.txt file
 
