@@ -20,9 +20,9 @@ Each line in your text file must follow this format:
 Variable|Example|Description
 ---|---|---
 AGID|`123-443-512`|The Alderon Games ID of the player.
-UnixTimestamp|`1644464516`|If the mute is temporary, enter the Unix Timestamp of the date the player will be unmuted. You can generate the timestamp here [https://www.epochconverter.com/](https://www.epochconverter.com/). If the mute is permanent, set this to `0`
-AdminReason|`Admin message here!`|An internal message that will only be visible by admins. Useful for keeping notes. Can be left blank. NOTE: you cannot use a colon `:` in this description or else it will break your mutes.
-UserReason|`Muted for spamming the chat.`|The message the user will see when attempting to type in chat. Ensure this is descriptive so the player understand why they were muted. NOTE: you cannot use a colon `:` in this description or else it will break your mutes.
+UnixTimestamp|`1644464516`|If the ban is temporary, enter the Unix Timestamp of the date the player will be unbanned. You can generate the timestamp here [https://www.epochconverter.com/](https://www.epochconverter.com/). If the ban is permanent, set this to `0`
+AdminReason|`Admin message here!`|An internal message that will only be visible by admins. Useful for keeping notes. Can be left blank. NOTE: you cannot use a colon `:` in this description or else it will break your bans.
+UserReason|`Banned for spamming the chat.`|The message the user will see when attempting to join your server. Ensure this is descriptive so the player understand why they were banned. NOTE: you cannot use a colon `:` in this description or else it will break your bans.
 
 ## Example bans.txt
 ```
