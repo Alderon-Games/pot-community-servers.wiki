@@ -14,7 +14,7 @@ Please Note that running this executable will not download the server software, 
 Alderon Games Cmd does not currently update itself, it's recommended you might have to download it when building a container so to ensure it's up to date. We plan on adding this in the future, however it won’t get changed often and old versions should still work. 
 
 # Server Authentication
-Both `AlderonGamesCmd` and `PathOfTitansServer` will need user authentication to the Alderon Games Platform, this can be any account that has access to the game. If you want to hive the database of two servers together using `-Database=Remote`, they will need to the same account. These are specified in the examples as a email and password, however you can also optionally specify `-AuthToken=` for `PathOfTitansServer` by using the token generated via this page here after signing in.
+Both `AlderonGamesCmd` and `PathOfTitansServer` will need user authentication to the Alderon Games Platform, this can be any account that has access to the game. If you want to hive the database of two servers together using `-Database=Remote`, they will need to the same account. These are specified via specify `-AuthToken=` for `PathOfTitansServer` and `--auth-token tokenhere` for `AlderonGamesCmd` by using the token generated via this page here after signing in.
 
 Due to Windows having a 1024 character limit on command line argument and it being a Json Web Token which is fairly long, we have added the ability to specify it via Process Environment Variable instead. You can use the environment variable `AG_AUTH_TOKEN` instead.
 
