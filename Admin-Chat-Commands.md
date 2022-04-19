@@ -88,3 +88,9 @@ Command | Example | Description | Permission
 `/ReloadBans` | `/reloadbans` | Reloads server bans from the ban file. | `+Permission=reloadbans`
 `/ReloadMutes` | `/reloadmutes` | Reloads server mutes from the mutes file. | `+Permission=reloadmutes` 
 `/ReloadWhitelist` | `/reloadwhitelist` | Reloads server whitelist. | `+Permission=reloadwhitelist`  
+`/ClearCreatorObjects` | `/clearcreatorobjects` | Removes and refunds all placed Creator Mode Objects on the server. | `+Permission=clearcreatorobjects` 
+`/LoadCreatorMode <SaveName>` | `/loadcreatormode rockworld` | Loads the saved Creator Mode data from the specified save slot. | `+Permission=loadcreatormode`  
+`/SaveCreatorMode <SaveName>` | `/savecreatormode rockworld` | Saves the Creator Mode data to the specified save slot. | `+Permission=savecreatormode` 
+`/ResetCreatorMode` | `/resetcreatormode` | Resets Creator Mode Objects to their default, removing placed objects and changing map objects to their original state. | `+Permission=resetcreatormode`  
+`/RemoveCreatorMode <SaveName>` | `/removecreatormode rockworld` | Removes the Creator Move data from the specified save slot. | `+Permission=removecreatormode`  
+`/ListCreatorMode` | `/listcreatormode` | Lists the saved Creator Mode saves. | `+Permission=listcreatormode`  
