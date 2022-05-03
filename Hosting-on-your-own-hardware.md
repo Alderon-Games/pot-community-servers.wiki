@@ -56,7 +56,7 @@ SET BETA_BRANCH="demo"
 SET AG_AUTH_TOKEN="your auth token here"
 SET INSTALL_DIR="C:\Server1\"
 SET SERVER_GUID="00000000-0000-0000-0000-000000000000"
-./AlderonGamesCmd-Win64.exe --game path-of-titans --server true --beta-branch %BETA_BRANCH% --auth-token %AG_AUTH_TOKEN% --install-dir %INSTALL_DIR%
+AlderonGamesCmd-Win64.exe --game path-of-titans --server true --beta-branch %BETA_BRANCH% --auth-token %AG_AUTH_TOKEN% --install-dir %INSTALL_DIR%
 ```
 
 **Starting your server after updating: (Windows)**
