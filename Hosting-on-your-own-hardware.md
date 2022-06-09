@@ -52,7 +52,7 @@ Please see this page for information about Rcon and setting up Rcon Command line
 
 **Example Command Line: Windows eg Update.bat**
 ```
-SET BETA_BRANCH="demo"
+SET BETA_BRANCH="production"
 SET AG_AUTH_TOKEN="your auth token here"
 SET INSTALL_DIR="C:\Server1\"
 SET SERVER_GUID="00000000-0000-0000-0000-000000000000"
@@ -61,12 +61,12 @@ SET SERVER_GUID="00000000-0000-0000-0000-000000000000"
 
 **Starting your server after updating: (Windows)**
 ```
-./PathOfTitans/Binaries/Win64/PathOfTitans-Server-Shipping.exe -Port=7777 -BranchKey=demo -log -AuthToken=%AG_AUTH_TOKEN% -ServerGUID=%SERVER_GUID% -Database=Local
+./PathOfTitans/Binaries/Win64/PathOfTitans-Server-Shipping.exe -Port=7777 -BranchKey=production -log -AuthToken=%AG_AUTH_TOKEN% -ServerGUID=%SERVER_GUID% -Database=Local
 ```
 
 **Full Example Script with Auto Restart on Crash eg UpdateAndRun.bat**
 ```
-SET BETA_BRANCH="demo"
+SET BETA_BRANCH="production"
 SET AG_AUTH_TOKEN="yourauthtokenhere"
 SET INSTALL_DIR=C:\Server1
 SET SERVER_GUID="00000000-0000-0000-0000-000000000000"
@@ -90,7 +90,7 @@ goto Run
 
 **Example Command Line: Linux eg Update.sh**
 ```
-export BETA_BRANCH="demo"
+export BETA_BRANCH="production"
 export INSTALL_DIR="./"
 export AG_AUTH_TOKEN="yourauthtokenhere"
 ./AlderonGamesCmd-Linux --game path-of-titans --server true --beta-branch $BETA_BRANCH --auth-token $AG_AUTH_TOKEN --install-dir ./
