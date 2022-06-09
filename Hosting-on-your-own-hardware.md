@@ -25,7 +25,7 @@ Please note that after you click "Generate New Token", the page will not display
 ![](https://cdn.discordapp.com/attachments/193204194117681154/922895541623488522/unknown.png)
 
 # Beta Branch
-Right now we recommend using `demo` as the Beta Branch, in some rare cases, you might want to use the other branch `demo-public-test`
+Right now we recommend using `production` as the Beta Branch, in some rare cases, you might want to use the other branch `demo-public-test`
 Please note that if you want to setup a server on the public test branch you will need to get access to that branch via the public test instructions here: [Public Test Branch Signup Instructions](https://alderongames.com/public-test-branch-desktop)
 
 # Server GUIDs (Globally Unique Identifier)
