@@ -53,6 +53,9 @@ Config Name | Description
 `FallDeathGrowthPenaltyPercent=2` | Percent of growth a player will lose when they die from fall damage. Default `2`
 `SurvivalDeathMarksPenaltyPercent=10` | Percent of total marks a player will lose when they die from starving/thirst/drowning. Default `10`
 `SurvivalDeathGrowthPenaltyPercent=5` | Percent of growth a player will lose when they die from starving/thirst/drowning. Default `5`
+`AFKDisconnectTime=10` | Specifies the amount of time in minutes before a player will be automatically disconnected from the server if they are idle/AFK. Useful to prevent idle players from filling your server. Default `10` minutes. If set to `0`, no players will ever be kicked for being idle.
+`MaxClientPingMs=0` | Specifies the maximum ms ping before auto-disconnecting the player. `0` will disable this option. Use to prevent high-ping players causing issues for your server.
+`MaxClientPingDuration=0` | Specifies the duration of time in minutes the player's ms ping must be above the `MaxClientPingMs` before being disconnected.
 `ServerLogoutTime=60` | The amount of time required to be on the logout menu before a player safe logs. Set to `0` if you want instant logouts. Default is `120` seconds.
 `bServerAntiRevengeKill=true` | Will only work when a Database is set to remote, for hived servers. It is planned to work for all servers in the future. When set to `true`, when a player is killed, any of their other characters within a certain radius are flagged with a 10 minute timer, which prevents those specific characters from logging back in right away. Characters that are further away are unaffected by the login timer.
 `RevengeKillDistance=100000` | Will only work when a Database is set to remote, for hived servers. It is planned to work for all servers in the future. Specifies the radius of the Anti-Revenge Kill distance. Defaults to `100000` which is 1 km.
