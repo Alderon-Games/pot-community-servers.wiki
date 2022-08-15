@@ -31,6 +31,7 @@ Config Name | Description
 `WaterRainRegenerationIncrement=20.0` | Multiplier that increases the amount of water restored when it rains.
 `bServerWaystoneCooldownRemoval=true` | Enables or disables the ability for players to spend marks to insta-cooldown Waystones.
 `OverrideWaystoneCooldown=-1` | Overrides the cooldown timer for Waystones in seconds. -1 will use the default cooldown timer.
+`MaxCompleteQuestsInLocation=3` | Determines how many quests must be completed within a POI before it is 'completed'. Default `3`
 `bServerFallDamage=true` | Enables or disables fall damage for all users on the server.
 `ServerDiscord=aY5CzgZk` | Specifies the connected community Discord server. This must be only the letters/numbers after the discord.gg part of the server invite link. Example: `https://discord.gg/aY5CzgZk` should only use `aY5CzgZk` Be sure to use a permanent invite link, or else it will expire.
 `bServerAutoRestart=false` | Enables automatic server restarts.
