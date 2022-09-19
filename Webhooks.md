@@ -120,3 +120,6 @@ You can create a Discord webhook for your Discord channel by following these ste
 
 ## AdminCommand
 #### Called when an admin runs a server command using chat.
+
+## PlayerHack
+#### Called when a player is detected of speed hacking.
