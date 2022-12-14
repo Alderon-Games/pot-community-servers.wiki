@@ -47,6 +47,7 @@ Config Name | Description
 `bServerGrowth=true` | Enables/Disables Growth on your server. If disabled, all dinosaurs will spawn as Adults, and all existing characters will be bumped up to Adult.
 `GlobalPassiveGrowthPerMinute=0` | Adds additional passive growth per second to all dinosaurs. Remember, full growth = `1` so a good value for this might be `0.005`, which means a player would take 200 minutes (3.3 hours) to reach adulthood. Growth amount currently applies equally across all dinosaurs. Setting this to `0` disables passive growth.
 `QuestGrowthMultiplier=1` | Allows you to adjust the rate of growth earned by players when they complete quests. If you want to disable growth from quests, set this value to `0`.
+`QuestMarksMultiplier=1.0` | Specifies the multiplier used when rewarding marks for quest completion.
 `bOverrideLocalQuestCooldown=false` | If set to `true` will allow you to override the time it takes for a local quest to cooldown after completion. 
 `LocalQuestCooldown=3600` | Time it takes in seconds for a quest to cooldown before it can be completed again. Default `3600` (1 hour)
 `bOverrideLocationQuestCooldown=false` |  If set to `true` will allow you to override the time it takes for the POI completion reward to reset after reaching 100%. Default `false`
