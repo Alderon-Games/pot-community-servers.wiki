@@ -32,3 +32,9 @@ You can also click on an item, press TAB, and click "Selection" to edit the stat
 You can also drag items and players by clicking and holding while moving your mouse cursor.
 
 ![](https://static.wikia.nocookie.net/path-of-titans/images/b/ba/CreatorModeItems.PNG/revision/latest/scale-to-width-down/650?cb=20211103030637)
+
+## Config
+Creator mode can automatically load a saved state when a server starts by defining DefaultCreatorModeSave in `Game.ini`. The state can be saved via the command `/SaveCreatorMode <SaveName>`
+
+[/Script/PathOfTitans.IGameMode]<br>
+DefaultCreatorModeSave=""
