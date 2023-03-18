@@ -10,7 +10,7 @@ Path: `Config/WindowsServer/Game.ini`
 
 ## Editing Dinosaur Stats
 
-### [▶ Download Link for Dinosaur Stats Here ◀](https://cdn.discordapp.com/attachments/813190403028811791/926914330031693854/BaseGameDinosaurStats.zip)
+### [▶ Download Link for Dinosaur Stats Here ◀](https://github.com/Alderon-Games/pot-community-servers/files/11008223/StatsFebruary14.zip)
 
 **Note: Each stat edit must be on it's own line and must be listed under the IGameSession header.**
 
