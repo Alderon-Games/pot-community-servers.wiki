@@ -19,9 +19,12 @@ The format for stats are as follows:
 
 `CurveOverrides=(CurveName="Styracosaurus.Core.MaxThirst",Values=(1000,2000,3000,4000,5000))`
 
-Where the name of the dinosaur must correspond to the full name of the dino species, and the 5 numbers correspond to each growth stage of the dinosaur starting from Hatchling (Hatchling, Juvenile, Adolescent, Sub-Adult, Adult).
+Where the name of the dinosaur must correspond to the full name of the dino species, and the 5 numbers correspond to each growth stage of the dinosaur starting from Hatchling (Hatchling, Juvenile, Adolescent, Sub-Adult, Adult). The stats will linearly scale between each growth stage.
 
-### All editable stats:
+***
+
+### Editable Core Stats:
+These are the core attributes of the dinosaur. They are in the format: ``CurveOverrides=(CurveName="Styracosaurus.Core.MaxThirst",Values=(1000,2000,3000,4000,5000))``
 Stat Name | Description
 --- | ---
 `MaxHealth` | Maximum health. Example: `150,250,350,500,650`
@@ -61,6 +64,82 @@ Stat Name | Description
 `FallDeathSpeed` | Velocity at impact on ground that will kill this dinosaur. Example: `2600,2600,2600,2600,2600`
 `TurnRadiusMultiplier` | Adjusts the turn radius of the dinosaur when moving, excluding precise movement. Example: `2,1.75,1.5,1.25,1`
 `TurnInPlaceRadiusMultiplier` | Adjusts the turning speed when using precise movement. Example: `1,1,1,1,1`
+`BuffDurationMultiplier` | Adjusts the duration of all buffs applied to this creature. Example: `1,1,1,1,1`
+`SpikeDamageMultiplier` | Adjusts the spike damage caused by this creature if it causes damage when attacked, such as Kentrosaurus or Amargasaurus. Example: `1,1,1,1,1`
+`KnockbackMultiplier` | Adjust the amount of knockback this creature causes when attacking. Example: `1,1,1,1,1`
+`GroundAccelerationMultiplier` | Adjusts how quickly this creature accelerates. Example: `1,1,1,1,1`
+`GroundPreciseAccelerationMultiplier` | Adjusts how quickly this creature accelerates when using precise movement. Example: `1,1,1,1,1`
+`SwimmingAccelerationMultiplier` | Adjusts how quickly this creature accelerates when swimming. Example: `1,1,1,1,1`
+`KnockbackTractionMultiplier` | Adjusts how far this creature gets knocked back when hit. Example: `1,1,1,1,1`
+`StaminaCostMultiplier` | Adjusts how much stamina this creature depletes when using attacks. Example: `1,1,1,1,1`
+`StaminaJumpCostMultiplier`| Adjusts how much stamina this creature depletes when jumping. Example: `1,1,1,1,1`
+`StaminaSprintCostMultiplier`| Adjusts how much stamina this creature depletes when sprinting. Example: `1,1,1,1,1`
+`StaminaFastSwimCostMultiplier`| Adjusts how much stamina this creature depletes when sprint swimming. Example: `1,1,1,1,1`
+`StaminaFastDiveCostMultiplier`| Adjusts how much stamina this creature depletes when sprint swimming underwater. Example: `1,1,1,1,1`
+`StaminaFlyCostMultiplier`| Adjusts how much stamina this creature depletes when flying. Example: `1,1,1,1,1`
+`StaminaFastFlyCostMultiplier`| Adjusts how much stamina this creature depletes when sprint flying. Example: `1,1,1,1,1`
+
+***
+
+### Editable Multipliers:
+These are multipliers the dinosaur uses to alter its base stats depending on its specific state. For example, when a dinosaur sits down it will replenish health at a 15% increased rate. They are in the format:  `Styracosaurus.Multiplier.HealthRecovery.Resting,1.15,1.15,1.15,1.15,1.15`
+
+NOTE: You must also specify the locomotion state the multiplier applies to. All locomotion states are:
+* `Resting`
+* `Sleeping`
+* `Standing`
+* `Walking`
+* `Trotting`
+* `Sprinting`
+* `Swimming`
+* `FastSwimming`
+* `Diving`
+* `FastDiving`
+* `Crouching`
+* `CrouchWalking`
+* `Jumping`
+* `Flying`
+* `FastFlying`
+
+Examples:
+* `CurveOverrides=(CurveName="Styracosaurus.Multiplier.PoisonHealRate.FastDiving",Values=(0.25,0.25,0.25,0.25,0.25))`
+* `CurveOverrides=(Styracosaurus.Multiplier.BleedingHealRate.Walking",Values=(0.75,0.75,0.75,0.75,0.75))`
+* `CurveOverrides=(CurveName="Styracosaurus.Multiplier.HealthRecovery.Crouching",Values=(1,1,1,1,1))`
+* `CurveOverrides=(CurveName="Styracosaurus.BodyFoodDecayPerSecond",Values=(2,1,1,1,0.95))`
+
+Stat Name | Description
+--- | ---
+HealthRecovery | Rate at which you recover health.
+StaminaRecovery | Rate at which you recover stamina.
+OxygenDepletion | Rate at which you lose oxygen when you are underwater. 
+OxygenRecovery | Rate at which you recover oxygen when out of water.
+LegHealRate | Rate at which you heal broken bones.
+BleedingRate | Rate at which your creature takes bleed damage.
+BleedingHealRate | Rate at which you recover from bleed.
+PoisonRate | Rate at which your creature takes poison damage.
+PoisonHealRate | Rate at which you recover from poison.
+VenomRate | Rate at which your creature takes venom damage.
+VenomHealRate | Rate at which you recover from venom.
+HungerDepletionRate | Rate at which your creature loses hunger.
+ThirstDepletionRate | Rate at which your creature loses thirst.
+HungerDamage | Rate at which health is lost when starving.
+ThirstDamage | Rate at which health is lost when dying of thirst.
+OxygenDamage | Rate at which health is lost when drowning.
+IncomingDamage | A flat damage multiplier on all incoming damage via attacks.
+BodyFoodDecayPerSecond | The speed at which this creature's dead body will decay.
+
+***
+
+### Editing Combat Stats:
+
+You can directly edit damage that creatures deal, including bleed, venom, bone break, and more. However, you currently cannot add status effects to attacks if they do not already exist. For example, you cannot add Venom to the Styracosaurus Headbutt attack, as the stock attack does not have an attribute for it. You can, however, edit the amount of bleed the Headbutt causes, because the stock attack has a bleed attribute.
+
+To edit combat stats, you must look at the provided .CSV files (download link at the top of this page). Every attack has different names, so it will be important to refer to the stats provided to get the naming convention correct.
+
+Examples:
+* `CurveOverrides=(CurveName="Styracosaurus.HeadbuttDamage",Values=(30,50,70,90,120))`
+* `CurveOverrides=(CurveName="Styracosaurus.ChargeSpeedIncrease",Values=(700,900,1500,1800,2000))`
+
 
 ## Example Contents of **Game.ini**
 
@@ -71,6 +150,8 @@ TIP: You can use in-line comments (using a semicolon) to add notes about command
 ```
 [/Script/PathOfTitans.IGameSession]
 CurveOverrides=(CurveName="Styracosaurus.Core.MaxThirst",Values=(500,600,700,800,900))
-CurveOverrides=(CurveName="Styracosaurus.Core.MaxHunger",Values=(1000,2000,3000,4000,5000))
-CurveOverrides=(CurveName="Allosaurus.Core.MaxOxygen",Values=(100,200,300,400,500))
+CurveOverrides=(CurveName="Styracosaurus.Multiplier.StaminaRecovery.Standing",Values=(1,2,3,4,5))
+CurveOverrides=(CurveName="Styracosaurus.HeadbuttDamage",Values=(30,50,70,90,120))
+CurveOverrides=(CurveName="Styracosaurus.ChargeSpeedIncrease",Values=(700,900,1500,1800,2000))
+
 ```
