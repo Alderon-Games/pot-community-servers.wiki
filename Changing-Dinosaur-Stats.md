@@ -17,7 +17,7 @@ Path: `Config/WindowsServer/Game.ini`
 To edit a dinosaurs stats without requiring mods, you must manually set each stat value for each dinosaur, including growth stages.
 The format for stats are as follows:
 
-`+CurveOverrides=(CurveName="Styracosaurus.Core.MaxThirst",Values=(1000,2000,3000,4000,5000))`
+`CurveOverrides=(CurveName="Styracosaurus.Core.MaxThirst",Values=(1000,2000,3000,4000,5000))`
 
 Where the name of the dinosaur must correspond to the full name of the dino species, and the 5 numbers correspond to each growth stage of the dinosaur starting from Hatchling (Hatchling, Juvenile, Adolescent, Sub-Adult, Adult).
 
@@ -70,7 +70,7 @@ TIP: You can use in-line comments (using a semicolon) to add notes about command
 
 ```
 [/Script/PathOfTitans.IGameSession]
-+CurveOverrides=(CurveName="Styracosaurus.Core.MaxThirst",Values=(500,600,700,800,900))
-+CurveOverrides=(CurveName="Styracosaurus.Core.MaxHunger",Values=(1000,2000,3000,4000,5000))
-+CurveOverrides=(CurveName="Allosaurus.Core.MaxOxygen",Values=(100,200,300,400,500))
+CurveOverrides=(CurveName="Styracosaurus.Core.MaxThirst",Values=(500,600,700,800,900))
+CurveOverrides=(CurveName="Styracosaurus.Core.MaxHunger",Values=(1000,2000,3000,4000,5000))
+CurveOverrides=(CurveName="Allosaurus.Core.MaxOxygen",Values=(100,200,300,400,500))
 ```
