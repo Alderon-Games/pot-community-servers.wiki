@@ -25,3 +25,42 @@ Once you are provided with a Replay Recording, view the replay to see the releva
 
 ![image](https://user-images.githubusercontent.com/20056504/226095561-ff58b280-1a3a-47e6-b6ed-0090e41b8800.png)
 
+## Server Side Replays
+
+
+You can enable server side auto recording to help with moderation of a server.
+
+This needs to be enabled before the server boots up to take effect.
+
+It will stop recording on server shutdown and the recording will be saved in the server folder  ```.\Saved\Demos\[MapName][Time].replay```
+
+To do this there are currently two methods
+
+### Config Editing method
+
+Inside the server configuration ```Config/WindowsServer/Game.ini``` add these lines
+```
+[/Game/Blueprints/GameModes/BP_GameMode_Sandbox.BP_GameMode_Sandbox_C]
+bHandleDedicatedServerReplays=True
+```
+This will enable server automatic replay recording next time the server is booted up
+
+### In-Game Chat Command method
+
+You can join the server and use `/ServerAutoRecord 1` to enable this next time the server is rebooted.
+
+ - Note you require admin permissions to use this command.
+
+To disable this feature, login to the server and use `/ServerAutoRecord 0`
+
+Or delete the configuration `bHandleDedicatedServerReplays = True` in ```Game.ini```
+
+Or set it to false like this
+
+```
+[/Game/Blueprints/GameModes/BP_GameMode_Sandbox.BP_GameMode_Sandbox_C]
+bHandleDedicatedServerReplays=False
+```
+
+ - In the case of a server crash, the replay will be buffered up to a certain point, as the game saves it frequently. Some footage could be lost.
+As another caveat, in the case of a server crash, the replay could be missing the time and simply be called ```[MapName].replay```
