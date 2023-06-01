@@ -10,28 +10,42 @@ Path: `Config/WindowsServer/Game.ini`
 Note: Each option must be on its own line or else it will not work.
 ### Herbivores:
 `Albertaceratops`
-`Struthiomimus`
+`Amargasaurus`
+`Anodontosaurus`
+`Barsboldia`
 `Camptosaurus`
+`Deinocheirus`
+`Eotriceratops`
 `Iguanodon`
 `Kentrosaurus`
-`Styracosaurus`
 `Lambeosaurus`
+`Pachycephalosaurus`
 `Stegosaurus`
-`Barsboldia`
-`Deinocheirus`
+`Struthiomimus`
+`Styracosaurus`
 
 ### Carnivores:
 `Alioramus`
-`Deinonychus`
-`Spinosaurus`
+`Allosaurus`
 `Ceratosaurus`
 `Concavenator`
+`Daspletosaurus`
+`Deinonychus`
+`Kaiwhekea`
 `Latenivenatrix`
-`Metriacanthosaurus`
-`Sarcosuchus`
-`Suchomimus`
-`Allosaurus`
 `Megalania`
+`Metriacanthosaurus`
+`Pycnonemosaurus`
+`Sarcosuchus`
+`Spinosaurus`
+`Suchomimus`
+`Thalassodromeus`
+`Tyrannosaurus`
+
+
+
+
+
 
 You must use the format `+AllowedCharacters=DinosaurName` where `DinosaurName` is the name of the dinosaur you want to enable.
 
