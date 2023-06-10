@@ -118,12 +118,6 @@ curl -o AlderonGamesCmd-Linux https://launcher-cdn.alderongames.com/AlderonGames
 chmod +x AlderonGamesCmd-Linux
 ```
 
-**Download AlderonGamesCmd for Linux (for Arm64 Hardware):**
-```
-curl -o AlderonGamesCmd-Linux https://launcher-cdn.alderongames.com/AlderonGamesCmd-Linux
-chmod +x AlderonGamesCmd-Linux
-```
-
 **Example Update Script (Update.sh)**
 ```
 #!/bin/sh
