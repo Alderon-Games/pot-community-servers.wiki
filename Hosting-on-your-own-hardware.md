@@ -105,7 +105,19 @@ sudo apt-get install -y --no-install-recommends p7zip-full unzip tar curl wget n
 sudo apt-get autoremove --purge
 ```
 
-**Download AlderonGamesCmd for Linux:**
+**Download AlderonGamesCmd for Linux (for x86_64 Hardware):**
+```
+curl -o AlderonGamesCmd-Linux https://launcher-cdn.alderongames.com/AlderonGamesCmd-Linux-x64
+chmod +x AlderonGamesCmd-Linux
+```
+
+**Download AlderonGamesCmd for Linux (for Arm64 Hardware):**
+```
+curl -o AlderonGamesCmd-Linux https://launcher-cdn.alderongames.com/AlderonGamesCmd-Linux-arm64
+chmod +x AlderonGamesCmd-Linux
+```
+
+**Download AlderonGamesCmd for Linux (for Arm64 Hardware):**
 ```
 curl -o AlderonGamesCmd-Linux https://launcher-cdn.alderongames.com/AlderonGamesCmd-Linux
 chmod +x AlderonGamesCmd-Linux
@@ -134,5 +146,3 @@ export BETA_BRANCH="production"
 
 exec ./server/PathOfTitansServer.sh ${SERVER_MAP}?listen?MaxPlayers=${SERVER_MAX_PLAYERS} -nullRHI -ServerName=${SERVER_NAME} -ServerGUID=${SERVER_GUID} -BranchKey=${BETA_BRANCH} -Database=${SERVER_DB} -log
 ```
-
-
