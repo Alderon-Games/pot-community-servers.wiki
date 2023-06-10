@@ -88,6 +88,7 @@ goto Run
 
 # Linux Server Setup
 This guide is tested using Ubuntu 22.04. Steps may be different if you are using a different version or Linux Distrbution.
+**Please Ensure you do not run the server as the root user, you will need to run it under a non-root user.**
 
 **Install Required Dependencies:**
 These are used by Path of Titans to setup and run the server.
@@ -95,7 +96,7 @@ These are used by Path of Titans to setup and run the server.
 sudo apt-get update
 sudo apt-get upgrade -y
 sudo apt-get install -y --no-install-recommends apt-utils apt-transport-https ca-certificates libunwind8 icu-devtools openssl libkrb5-3 zlib1g libuuid1 dos2unix gnupg gnupg2 debian-archive-keyring gcc g++ lib32gcc-s1 lib32z1 lib32stdc++6 iproute2 gdb libsdl1.2debian libfontconfig libcurl4
-apt-get autoremove --purge
+sudo apt-get autoremove --purge
 ```
 
 **Install Debugging Dependencies: (Optional)**
