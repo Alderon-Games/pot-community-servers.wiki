@@ -87,11 +87,52 @@ goto Run
 ```
 
 # Linux Server Setup (DOCUMENTATION IS WORK IN PROGRESS)
+This guide is tested using Ubuntu 22.04. Steps may be different if you are using a different version or Linux Distrbution.
 
-**Example Command Line: Linux eg Update.sh**
+**Install Required Dependencies:**
+These are used by Path of Titans to setup and run the server.
 ```
+sudo apt-get update
+sudo apt-get upgrade -y
+sudo apt-get install -y --no-install-recommends apt-utils apt-transport-https ca-certificates libunwind8 icu-devtools openssl libkrb5-3 zlib1g libuuid1 dos2unix gnupg gnupg2 debian-archive-keyring gcc g++ lib32gcc-s1 lib32z1 lib32stdc++6 iproute2 gdb libsdl1.2debian libfontconfig libcurl4
+apt-get autoremove --purge
+```
+
+**Install Debugging Dependencies: (Optional)**
+These are used for helping to debug your server with things like performance
+```
+sudo apt-get install -y --no-install-recommends p7zip-full unzip tar curl wget nmap net-tools netcat openssh-server sudo htop vim lm-sensors stress
+sudo apt-get autoremove --purge
+```
+
+**Download AlderonGamesCmd for Linux:**
+```
+curl -o AlderonGamesCmd-Linux https://launcher-cdn.alderongames.com/AlderonGamesCmd-Linux
+chmod +x AlderonGamesCmd-Linux
+```
+
+**Example Update Script (Update.sh)**
+```
+#!/bin/sh
 export BETA_BRANCH="production"
 export INSTALL_DIR="./"
 export AG_AUTH_TOKEN="yourauthtokenhere"
-./AlderonGamesCmd-Linux --game path-of-titans --server true --beta-branch $BETA_BRANCH --auth-token $AG_AUTH_TOKEN --install-dir ./
+./AlderonGamesCmd-Linux --game path-of-titans --server true --beta-branch $BETA_BRANCH --auth-token $AG_AUTH_TOKEN --install-dir ./server/
 ```
+
+**Example Startup Script (UpdateAndStart.sh)**
+```
+export AG_AUTH_TOKEN="yourauthtokenhere"
+export SERVER_MAP="Island"
+export SERVER_MAX_PLAYERS="100"
+export SERVER_NAME="MyCommunityServerTest1"
+export SERVER_GUID="server-guid-here"
+export SERVER_DB="Remote"
+export BETA_BRANCH="production"
+
+./AlderonGamesCmd-Linux --game path-of-titans --server true --beta-branch $BETA_BRANCH --auth-token $AG_AUTH_TOKEN --install-dir ./server/
+
+exec ./server/PathOfTitansServer.sh ${SERVER_MAP}?listen?MaxPlayers=${SERVER_MAX_PLAYERS} -nullRHI -ServerName=${SERVER_NAME} -ServerGUID=${SERVER_GUID} -BranchKey=${BETA_BRANCH} -Database=${SERVER_DB} -log
+```
+
+
