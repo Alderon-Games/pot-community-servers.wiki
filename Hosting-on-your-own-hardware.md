@@ -86,7 +86,7 @@ timeout /t 60
 goto Run
 ```
 
-# Linux Server Setup (DOCUMENTATION IS WORK IN PROGRESS)
+# Linux Server Setup
 This guide is tested using Ubuntu 22.04. Steps may be different if you are using a different version or Linux Distrbution.
 
 **Install Required Dependencies:**
