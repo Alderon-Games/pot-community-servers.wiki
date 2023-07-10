@@ -87,7 +87,7 @@ Config Name | Description
 `MaxGroupLeaderCommunicationDistance=50000` | Sets the distance (in meters) for players to be able to see their other group members.
 
 ## BattlEye Options
-`bEnabled=true` - Enables or disables Easy anti-cheat.
+`bEnabled=true` - Enables or disables BattlEye anti-cheat.
 
 ## Example Contents of **Game.ini**
 TIP: You can use in-line comments (using a semicolon) to add notes about commands for better organization.
