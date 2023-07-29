@@ -61,7 +61,7 @@ SET SERVER_GUID="00000000-0000-0000-0000-000000000000"
 
 **Starting your server after updating: (Windows)**
 ```
-./PathOfTitans/Binaries/Win64/PathOfTitans-Server-Shipping.exe -Port=7777 -BranchKey=production -log -AuthToken=%AG_AUTH_TOKEN% -ServerGUID=%SERVER_GUID% -Database=Local
+./PathOfTitans/Binaries/Win64/PathOfTitansServer-Win64-Shipping.exe -Port=7777 -BranchKey=production -log -AuthToken=%AG_AUTH_TOKEN% -ServerGUID=%SERVER_GUID% -Database=Local
 ```
 
 **Full Example Script with Auto Restart on Crash eg UpdateAndRun.bat**
