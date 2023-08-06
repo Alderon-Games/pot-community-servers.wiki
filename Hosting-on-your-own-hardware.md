@@ -9,11 +9,11 @@ Path of Titans Server Files can be downloaded and updated using a automated comm
 - [Linux x64](https://launcher-cdn.alderongames.com/AlderonGamesCmd-Linux-x64)
 - [Linux arm64](https://launcher-cdn.alderongames.com/AlderonGamesCmd-Linux-arm64) (Work in progress)
 
+Please Note that running this executable will not download the server software, you will need to use the below instructions to pass command line arguments to tell it what to download and where.
+
 # Alderon Games Cmd (Patch Notes)
 - 1.0.0 - Initial Release
 - 1.0.1 - Fixed: Servers not updating to the latest hotfix available
-
-Please Note that running this executable will not download the server software, you will need to use the below instructions to pass command line arguments to tell it what to download and where.
 
 **Important Note:**
 Alderon Games Cmd does not currently update itself, it's recommended you might have to download it when building a container so to ensure it's up to date. We plan on adding this in the future, however it won’t get changed often and old versions should still work. 
