@@ -2,13 +2,14 @@
 
 Path of Titans Server Files can be downloaded and updated using a automated command line utility called Alderon Games Cmd. This is similar to SteamCMD.
 
+# Alderon Games Cmd (Download)
 **AlderonGamesCmd can be downloaded for Windows, Mac, Linux here:**
 - [Windows](https://launcher-cdn.alderongames.com/AlderonGamesCmd-Win64.exe)
 - [Mac](https://launcher-cdn.alderongames.com/AlderonGamesCmd-Mac)
 - [Linux x64](https://launcher-cdn.alderongames.com/AlderonGamesCmd-Linux-x64)
 - [Linux arm64](https://launcher-cdn.alderongames.com/AlderonGamesCmd-Linux-arm64) (Work in progress)
 
-# AlderonGamesCmd Patch Notes:**
+# Alderon Games Cmd (Patch Notes)
 - 1.0.0 - Initial Release
 - 1.0.1 - Fixed: Servers not updating to the latest hotfix available
 
