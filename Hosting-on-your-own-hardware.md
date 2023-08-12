@@ -14,6 +14,7 @@ Please Note that running this executable will not download the server software, 
 # Alderon Games Cmd (Patch Notes)
 - 1.0.0 - Initial Release
 - 1.0.1 - Fixed: Servers not updating to the latest hotfix available
+- 1.0.2 - Fixed: Downloading not working for Linux
 
 **Important Note:**
 Alderon Games Cmd does not currently update itself, it's recommended you might have to download it when building a container so to ensure it's up to date. We plan on adding this in the future, however it won’t get changed often and old versions should still work. 
