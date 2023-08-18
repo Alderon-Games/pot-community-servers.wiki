@@ -17,6 +17,7 @@ Please Note that running this executable will not download the server software, 
 - **Improved**: Enhanced command line argument parsing
 - **Info**: When executing directly, the program will now display help and auto-close in 10 seconds with a message indicating its intended use with command line arguments
 - **Updates**: Multiple bug fixes and reliability improvements
+- **Updates**: Windows executable is now digitally signed by Alderon Games
 - [View full release notes](https://github.com/Alderon-Games/pot-community-servers/wiki/AlderonGamesCmd-Release-Notes)
 
 **Important Note:**
