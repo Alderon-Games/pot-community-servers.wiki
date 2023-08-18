@@ -11,20 +11,25 @@ Path of Titans Server Files can be downloaded and updated using a automated comm
 
 Please Note that running this executable will not download the server software, you will need to use the below instructions to pass command line arguments to tell it what to download and where.
 
-# Alderon Games Cmd (Patch Notes)
-- **1.0.0 **
-Initial Release
-- **1.0.1**
-Fixed: Servers not updating to the latest hotfix available
-- **1.0.2 **
-Fixed: Downloading not working for Linux
-- **1.0.3**
-Resolved common community reported issues with previous release
-- **1.0.4:**
-- New: Command line argument --hotfix which can be used to provide a override hotfix to download. This is useful to allow downgrading to a specific older hotfix for troubleshooting incase a new one causes issues. The default value is -1 which means latest. 0 is the initial release version (before any hotfixes). Just remember specifying a hotfix number for a patch that doesn't exist will result in errors.
-- Improved: Parsing command line arguments functionality.
-- When running the executable directly the executable will print out help and auto close in 10 seconds saying its only intended to be used with command line arguments
-- Various other bug fixes and reliability improvements
+# Alderon Games Cmd Release Notes
+
+## 1.0.0
+- Initial Release
+
+## 1.0.1
+- **Fixed**: Servers not updating to the latest hotfix available
+
+## 1.0.2
+- **Fixed**: Issues with downloading on Linux systems
+
+## 1.0.3
+- **Addressed**: Community-reported issues from the previous release
+
+## 1.0.4
+- **New**: Introduced `--hotfix` command line argument. This allows for specifying an override hotfix to download. Useful for downgrading to a specific older hotfix when a new one introduces issues. Defaults to `-1` (latest). `0` signifies the initial release version. Please note that specifying a hotfix number for a nonexistent patch will lead to errors.
+- **Improved**: Enhanced command line argument parsing
+- **Info**: When executing directly, the program will now display help and auto-close in 10 seconds with a message indicating its intended use with command line arguments
+- **Updates**: Multiple bug fixes and reliability improvements
 
 **Important Note:**
 Alderon Games Cmd does not currently update itself, it's recommended you might have to download it when building a container so to ensure it's up to date. We plan on adding this in the future, however it won’t get changed often and old versions should still work. 
