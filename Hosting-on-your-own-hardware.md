@@ -12,19 +12,15 @@ Path of Titans Server Files can be downloaded and updated using a automated comm
 Please Note that running this executable will not download the server software, you will need to use the below instructions to pass command line arguments to tell it what to download and where.
 
 # Alderon Games Cmd (Patch Notes)
-- 1.0.0 
+- **1.0.0 **
 Initial Release
-
-- 1.0.1
+- **1.0.1**
 Fixed: Servers not updating to the latest hotfix available
-
-- 1.0.2 
+- **1.0.2 **
 Fixed: Downloading not working for Linux
-
-- 1.0.3
+- **1.0.3**
 Resolved common community reported issues with previous release
-
-- 1.0.4:
+- **1.0.4:**
 - New: Command line argument --hotfix which can be used to provide a override hotfix to download. This is useful to allow downgrading to a specific older hotfix for troubleshooting incase a new one causes issues. The default value is -1 which means latest. 0 is the initial release version (before any hotfixes). Just remember specifying a hotfix number for a patch that doesn't exist will result in errors.
 - Improved: Parsing command line arguments functionality.
 - When running the executable directly the executable will print out help and auto close in 10 seconds saying its only intended to be used with command line arguments
