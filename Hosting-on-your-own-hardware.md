@@ -11,13 +11,13 @@ Path of Titans Server Files can be downloaded and updated using a automated comm
 
 Please Note that running this executable will not download the server software, you will need to use the below instructions to pass command line arguments to tell it what to download and where.
 
-# Alderon Games Cmd Release Notes
+## Alderon Games Cmd Release Notes
 ## 1.0.4
 - **New**: Introduced `--hotfix` command line argument. This allows for specifying an override hotfix to download. Useful for downgrading to a specific older hotfix when a new one introduces issues. Defaults to `-1` (latest). `0` signifies the initial release version. Please note that specifying a hotfix number for a nonexistent patch will lead to errors.
 - **Improved**: Enhanced command line argument parsing
 - **Info**: When executing directly, the program will now display help and auto-close in 10 seconds with a message indicating its intended use with command line arguments
 - **Updates**: Multiple bug fixes and reliability improvements
-[View full release notes](https://github.com/Alderon-Games/pot-community-servers/wiki/AlderonGamesCmd-Release-Notes)
+- [View full release notes](https://github.com/Alderon-Games/pot-community-servers/wiki/AlderonGamesCmd-Release-Notes)
 
 **Important Note:**
 Alderon Games Cmd does not currently update itself, it's recommended you might have to download it when building a container so to ensure it's up to date. We plan on adding this in the future, however it won’t get changed often and old versions should still work. 
