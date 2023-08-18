@@ -5,6 +5,7 @@
 - **Improved**: Enhanced command line argument parsing
 - **Info**: When executing directly, the program will now display help and auto-close in 10 seconds with a message indicating its intended use with command line arguments
 - **Updates**: Multiple bug fixes and reliability improvements
+- **Updates**: Windows executable is now digitally signed by Alderon Games
 
 ## 1.0.3
 - **Addressed**: Community-reported issues from the previous release
