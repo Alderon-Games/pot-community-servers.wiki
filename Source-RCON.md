@@ -60,29 +60,8 @@ These Commands will override the equivalent RCON Game.ini commands.  Use case is
 Example: 
 * `teleportall talonspoint` will teleport all players to Talons Point.
 
-### List of all Standalone Commands
-The following commands are `Standalone Commands`, and all commands not listed here are normal commands. For detailed explanations of the commands, go to [Admin Commands](https://github.com/Alderon-Games/pot-community-servers/wiki/Admin-Chat-Commands).
-* `HealAll`
-* `ProfileServer [Start/Stop]`
-* `WaterQuality [Tag] [Quality]`
-* `WaystoneCooldown [Tag] [Cooldown]`
-* `Restart <Seconds>`
-* `CancelRestart`
-* `TimeOfDay [Time]`
-* `Day`
-* `Night`
-* `Morning`
-* `ClearBodies`
-* `Weather [Type]`
-* `Save`
-* `Load`
-* `Ban [Username] <Reason>`
-* `Unban [Username]`
-* `Kick [Username] <Reason>`
-* `Announce [Announcement]`
-* `TeleportAll [XYZ]`
-* `ListPlayers`
-* `Playerinfo [Username/AGID]`
+The following link contains a list of all chat commands and if they are supported by RCON:
+[Admin Commands](https://github.com/Alderon-Games/pot-community-servers/wiki/Admin-Chat-Commands).
 
 # Long Responses (Paged Responses) **(Rev 27297+)**
 Responses longer than `4000` characters will be broken up into pages.<br>
