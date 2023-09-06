@@ -28,15 +28,15 @@ Command | Example | Description | RCON Support
 
 Command | Example | Description | Permission | RCON Support
 --- | --- | --- | --- | ---
-`/teleport (coordinates)`  | `/teleport (X=-91112.6875,Y=-176182.75,Z=13156.462891)` | Teleports yourself to the specified coordinates. `unsafe` Optional parameter, use to change from a safe teleport to an unsafe teleport | `+Permission=teleport` | ✔️
-`/teleport <user> (coordinates)`  | `/teleport Jiggy (X=-91112.6875,Y=-176182.75,Z=13156.462891)`| Teleports the user to the specified coordinates. `unsafe` Optional parameter, use to change from a safe teleport to an unsafe teleport | `+Permission=teleport`  | ✔️
+`/teleport (coordinates)`  | `/teleport (X=-91112,Y=-176182,Z=13156)` | Teleports yourself to the specified coordinates. `unsafe` Optional parameter, use to change from a safe teleport to an unsafe teleport | `+Permission=teleport` | ✔️
+`/teleport <user> (coordinates)`  | `/teleport Jiggy (X=-91112,Y=-176182,Z=13156)`| Teleports the user to the specified coordinates. `unsafe` Optional parameter, use to change from a safe teleport to an unsafe teleport | `+Permission=teleport`  | ✔️
 `/teleport <user> <user>`  | `/teleport Bob Steve` | Teleports the first user to the second user. `unsafe` Optional parameter, use to change from a safe teleport to an unsafe teleport | `+Permission=teleport`  | ✔️
 `/teleport <POIname>` | `/teleport talonspoint` | Teleports yourself to a point within the specified POI. `unsafe` Optional parameter, use to change from a safe teleport to an unsafe teleport | `+Permission=teleport`  | ✔️
 `/teleport <user> <POIname>`  | `/teleport Jiggy talonspoint` | Teleports the user to a point within the specified POI. `unsafe` Optional parameter, use to change from a safe teleport to an unsafe teleport | `+Permission=teleport`  | ✔️
 `/bring <user>` | `/bring Jiggy` | Brings the user to your location. `unsafe` Optional parameter, use to change from a safe teleport to an unsafe teleport  | `+Permission=teleport`  | ❌
 `/goto <location>` | `/goto talonspoint` | Teleports you to the target location. The location can be either a username, a POI, or coordinates. `unsafe` Optional parameter, use to change from a safe teleport to an unsafe teleport | `+Permission=teleport` | ❌
 `/teleportall <POIname>` | `/teleportall talonspoint` | Teleports all users on the server to a point within the specified POI. | `+Permission=teleportall`  | ✔️
-`/teleportall (coordinates)`  | `/teleportall (X=-91112.6875,Y=-176182.75,Z=13156.462891)` | Teleports all users on the server to the specified coordinates. | `+Permission=teleportall` | ✔️
+`/teleportall (coordinates)`  | `/teleportall (X=-91112,Y=-176182,Z=13156)` | Teleports all users on the server to the specified coordinates. | `+Permission=teleportall` | ✔️
 `/bringall` | `/bringall` | Teleports all players to your location. |   `+Permission=teleportall` | ❌
 
 ## Change Stats:
