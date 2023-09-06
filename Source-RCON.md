@@ -1,4 +1,4 @@
-**Important Note: SourceRCON is only implemented in Patch 16825 or higher. If you are using a lower patch please use BattlEye RCON instead.**
+### **Important Note: Lines with `^` before them are only relevant after revision 27297**
 
 You can use Source RCON protocol to help moderate your server. You can configure and setup RCON with the following steps.
 
@@ -19,6 +19,7 @@ Port=0
 IP="0.0.0.0"
 MaxFailedAttempts=5
 Timeout=60
+^ PageTimeout=5
 MaxConnectionsPerIP=3
 ```
 
@@ -84,3 +85,10 @@ The following commands are `Standalone Commands`, and all commands not listed he
 * `TeleportAll [XYZ]`
 * `ListPlayers`
 * `Playerinfo [Username/AGID]`
+
+# ^ Long Responses (Paged Responses)
+^ Responses longer than `4000` characters will be broken up into pages.<br>
+^ Paged responses are prefixed with some page information in the form of `[Page(Key {KeyNum}) {PageIndex}/{MaxPages}]`. (Example: `[Page(Key 1) 1/5]`)<br>
+^ If you receive a paged response, all pages of that response will be stored for the amount of time specified by `PageTimeout`.<br>
+^ To request this page data, send a request in the form of `Page:{KeyNum}-{PageIndex}`. (Example: `page:1-3` will return page 3 of key 1)<br>
+^ The text inside each page begins and ends immediately after and before other pages (excluding the page info prefix). This is to ensure all pages can be appended together to produce the original response again.
