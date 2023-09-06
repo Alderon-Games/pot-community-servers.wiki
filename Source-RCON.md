@@ -1,4 +1,4 @@
-### **Important Note: Lines with `^` before them are only relevant after revision 27297**
+# **Important Note: Lines with `^` before them are only relevant after revision 27297**
 
 You can use Source RCON protocol to help moderate your server. You can configure and setup RCON with the following steps.
 
