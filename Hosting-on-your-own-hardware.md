@@ -12,6 +12,9 @@ Path of Titans Server Files can be downloaded and updated using a automated comm
 Please Note that running this executable will not download the server software, you will need to use the below instructions to pass command line arguments to tell it what to download and where.
 
 ## Alderon Games Cmd Release Notes
+## 1.0.5
+- **New**: Introduced `--arch` command line argument. This allows for specifying an override arch to download. This is currently only used for Linux Server downloads. You can swap between Arm64 vs x86_64. Please note that Arm64 Linux Server support is experimental but as of this patch its now functional.
+- AlderonGamesCmd-Linux-arm64 now downloads the Arm64 version of Linux Server by default.
 ## 1.0.4
 - **New**: Introduced `--hotfix` command line argument. This allows for specifying an override hotfix to download. Useful for downgrading to a specific older hotfix when a new one introduces issues. Defaults to `-1` (latest). `0` signifies the initial release version. Please note that specifying a hotfix number for a nonexistent patch will lead to errors.
 - **Improved**: Enhanced command line argument parsing
