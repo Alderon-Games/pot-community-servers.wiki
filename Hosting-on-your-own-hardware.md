@@ -7,7 +7,7 @@ Path of Titans Server Files can be downloaded and updated using a automated comm
 - [Windows](https://launcher-cdn.alderongames.com/AlderonGamesCmd-Win64.exe)
 - [Mac](https://launcher-cdn.alderongames.com/AlderonGamesCmd-Mac)
 - [Linux x64](https://launcher-cdn.alderongames.com/AlderonGamesCmd-Linux-x64)
-- [Linux arm64](https://launcher-cdn.alderongames.com/AlderonGamesCmd-Linux-arm64) (Work in progress)
+- [Linux arm64](https://launcher-cdn.alderongames.com/AlderonGamesCmd-Linux-arm64)
 
 Please Note that running this executable will not download the server software, you will need to use the below instructions to pass command line arguments to tell it what to download and where.
 
