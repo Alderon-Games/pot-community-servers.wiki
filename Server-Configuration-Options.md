@@ -34,7 +34,7 @@ Config Name | Description
 `MaxCompleteQuestsInLocation=3` | Determines how many quests must be completed within a POI before it is 'completed'. Default `3`
 `bServerFallDamage=true` | Enables or disables fall damage for all users on the server.
 `ServerDiscord=aY5CzgZk` | Specifies the connected community Discord server. This must be only the letters/numbers after the discord.gg part of the server invite link. Example: `https://discord.gg/aY5CzgZk` should only use `aY5CzgZk` Be sure to use a permanent invite link, or else it will expire.
-`bServerAutoRestart=false` | Enables automatic server restarts.
+`bServerAutoRestart=true` | Enables automatic server restarts. `false` will disable it, `true` will enable it.
 `RestartLengthInSeconds=10800` | Specifies the time between automatic server restarts in seconds. Players will be warned every 2,1 hours - 30,10,5,1 minutes - 10,5,4,3,2,1 seconds before restart.
 `ServerDeadBodyTime=0` | Specifies how long a dead body will persist for in seconds. A value of 0 means it will persist forever.
 `bServerAllowMap=true` | Enables or disables the full map for the entire server.
