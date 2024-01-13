@@ -9,13 +9,13 @@ Click on `Game.ini` to begin editing the file. Type out the server configuration
 
 **Note:** Each option must be on its own line or else it will not work.
 
-`bServerAutoRestart=false` - Enables automatic server restarts.
+`bServerAutoRestart=true` - Enables automatic server restarts.
 
 `RestartLengthInSeconds=10800` - Specifies the time between automatic server restarts in seconds. Players will be warned every 2,1 hours - 30,10,5,1 minutes - 10,5,4,3,2,1 seconds before restart.
 
 ### Example Contents of **Game.ini**
 ```
 [/Script/PathOfTitans.IGameSession]
-bServerAutoRestart=false
+bServerAutoRestart=true
 RestartLengthInSeconds=10800
 ```
