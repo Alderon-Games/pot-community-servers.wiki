@@ -71,7 +71,7 @@ Command | Example | Description | Permission | RCON Support
 `/promote <user> <adminrole>` | `/promote Jiggy dinomaster` | Promotes the player to the specified admin role. | `+Permission=promote` | ✔️
 `/demote <user>` | `/demote Jiggy` | Removes all admin roles of that player. | `+Permission=promote` | ✔️
 `/kick <user> <kickreason>` | `/kick Jiggy Spamming the chat.` | Kicks the user with a message. You can optionally leave the message blank. | `+Permission=kick` | ✔️ 
-`/ban <user> <banreason>`  | `/ban Jiggy Breaking rule number 12` | Bans the user with a message. You can optionally leave the message blank. | `+Permission=ban` | ✔️ 
+`/ban <user> <duration> <banreason> <userbanreason>`  | `/ban Jiggy 120 "Breaking rule number 12" "Don't break rule 12 next time!"` | Bans the user with for an amount of seconds with an optional message. To ban forever, set the duration to "0". The first ban reason is the reason shown to admins. The second ban reason is shown to the user who was banned. The messages must be surrounded in quotations. | `+Permission=ban` | ✔️ 
 `/unban <user>`  | `/unban Jiggy` | Unbans the specified player. | `+Permission=unban` | ✔️ 
 `/restart <seconds>` |  `/restart 120` | Restarts the server after the specified number of seconds. | `+Permission=restart` | ✔️
 `/cancelrestart` | `/cancelrestart` | Cancels the server restart. | `+Permission=restart` | ✔️
