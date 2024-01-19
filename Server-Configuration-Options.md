@@ -34,8 +34,7 @@ Config Name | Description
 `MaxCompleteQuestsInLocation=3` | Determines how many quests must be completed within a POI before it is 'completed'. Default `3`
 `bServerFallDamage=true` | Enables or disables fall damage for all users on the server.
 `ServerDiscord=aY5CzgZk` | Specifies the connected community Discord server. This must be only the letters/numbers after the discord.gg part of the server invite link. Example: `https://discord.gg/aY5CzgZk` should only use `aY5CzgZk` Be sure to use a permanent invite link, or else it will expire.
-`bServerAutoRestart=true` | Enables automatic server restarts. `false` will disable it, `true` will enable it.
-`RestartLengthInSeconds=10800` | Specifies the time between automatic server restarts in seconds. Players will be warned every 2,1 hours - 30,10,5,1 minutes - 10,5,4,3,2,1 seconds before restart.
+Configure Server Automatic Restart Times | Servers can be configured to automatically restart either at preset times or at preset intervals through the following options: `bServerAutoRestart, bUseScheduledRestartTimes, ScheduledRestartTimes, RestartLengthInSeconds, RestartNotificationTimestamps`. [learn how to adjust server restart behavior here.](https://github.com/Alderon-Games/pot-community-servers/wiki/How-to-Configure-Automatic-Server-Restarts)
 `ServerDeadBodyTime=0` | Specifies how long a dead body will persist for in seconds. A value of 0 means it will persist forever.
 `bServerAllowMap=true` | Enables or disables the full map for the entire server.
 `bServerAllowMinimap=true` | Enables or disables the minimap for the entire server.
@@ -81,8 +80,10 @@ Config Name | Description
 --- | ---
 `ServerStartingTime=1350` | Specifies the time of day the server begins at after a restart. Time is scaled between 0-2400. Example: `100` = 1:00 AM, `1200` = 12:00 PM, and `1800` = 6:00 PM
 `bServerDynamicTimeOfDay=1` | Specifies if the server uses a fixed or dynamic time of day.
-`bServerRestrictCarnivoreGrouping=false` | Specifies if the server restricts carnivore grouping to the same species. (Revision 13324)
 `ServerDayLength=240` | Specified the length (in minutes) of a full day cycle.
+`ServerNightLength=240` | Specified the length (in minutes) of a full night cycle. (Revision 29073)
+`bServerRestrictCarnivoreGrouping=false` | Specifies if the server restricts carnivore grouping to the same species. (Revision 13324)
+`bServerRestrictHerbivoreGrouping=false` | Specifies if the server restricts carnivore grouping to the same species. (Revision 16231)
 `MaxGroupSize=10` | Sets the maximum number of slots allowed for player groups.
 `MaxGroupLeaderCommunicationDistance=50000` | Sets the distance (in meters) for players to be able to see their other group members.
 
