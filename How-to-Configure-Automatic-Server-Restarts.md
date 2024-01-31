@@ -36,14 +36,14 @@ RestartLengthInSeconds=10800
 ### Example Contents of **Game.ini**
 ```
 [/Script/PathOfTitans.IGameSession]
-bServerAutoRestart=false
+bServerAutoRestart=true
 bUseScheduledRestartTimes=true
-+ScheduledRestartTimes=0300
-+ScheduledRestartTimes=0700
-+ScheduledRestartTimes=1100
-+ScheduledRestartTimes=1500
-+ScheduledRestartTimes=1900
-+ScheduledRestartTimes=2300
+ScheduledRestartTimes=0300
+ScheduledRestartTimes=0700
+ScheduledRestartTimes=1100
+ScheduledRestartTimes=1500
+ScheduledRestartTimes=1900
+ScheduledRestartTimes=2300
 ```
 
 
@@ -52,19 +52,19 @@ bUseScheduledRestartTimes=true
 
 The defaults already are setup to notify every second during the last minute, then every hour for the last 6 hours, then every 6 hours beyond. No need to change this unless you want to customize the notification timing.
 
-`+RestartNotificationTimestamps=xxxx` - How many seconds before a restart should we warn players with a notification. (To add more than one notification time, just add as many lines as you need. See example)
+`RestartNotificationTimestamps=xxxx` - How many seconds before a restart should we warn players with a notification. (To add more than one notification time, just add as many lines as you need. See example)
 
 ### Example Contents of **Game.ini**
 ```
 [/Script/PathOfTitans.IGameSession]
 bServerAutoRestart=true
 RestartLengthInSeconds=10800
-+RestartNotificationTimestamps=240
-+RestartNotificationTimestamps=180
-+RestartNotificationTimestamps=120
-+RestartNotificationTimestamps=60
-+RestartNotificationTimestamps=30
-+RestartNotificationTimestamps=20
-+RestartNotificationTimestamps=10
-+RestartNotificationTimestamps=05
+RestartNotificationTimestamps=240
+RestartNotificationTimestamps=180
+RestartNotificationTimestamps=120
+RestartNotificationTimestamps=60
+RestartNotificationTimestamps=30
+RestartNotificationTimestamps=20
+RestartNotificationTimestamps=10
+RestartNotificationTimestamps=05
 ```
