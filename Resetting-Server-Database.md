@@ -1,3 +1,9 @@
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/XFwwWJs/image-5.png" alt="image-5" border="0" width="100%"></a>
+> [!CAUTION]
+> We have moved our documentation to a new location! Please visit [Database Management](https://hosting.pathoftitans.wiki/setup/delete-database) for the most up-to-date information for this page.
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/XFwwWJs/image-5.png" alt="image-5" border="0" width="100%"></a>
+
 If you want to delete the database of saved character and downloaded mods on your server, follow this tutorial. Please make sure you keep a backup of these files in case you want to restore your saved characters/mods. To make a backup, simply copy these folders to a secure location elsewhere. If you want to restore these files, move the folders back into their correct locations.
 
 **Important Note:** The server must be stopped while editing server files. You must save your edits and restart your server for any edits to take effect.

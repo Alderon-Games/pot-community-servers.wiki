@@ -1,3 +1,9 @@
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/XFwwWJs/image-5.png" alt="image-5" border="0" width="100%"></a>
+> [!CAUTION]
+> We have moved our documentation to a new location! Please visit [Source Query Configuration](https://hosting.pathoftitans.wiki/setup/source-query) for the most up-to-date information for this page.
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/XFwwWJs/image-5.png" alt="image-5" border="0" width="100%"></a>
+
 **Important Note: SourceQuery is only implemented in Patch 17051 or higher.**
 
 You can use Source Query protocol to fetch additional information about your server like how many players are online.

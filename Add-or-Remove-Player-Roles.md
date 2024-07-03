@@ -1,3 +1,9 @@
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/XFwwWJs/image-5.png" alt="image-5" border="0" width="100%"></a>
+> [!CAUTION]
+> We have moved our documentation to a new location! Please visit [Player Roles](https://hosting.pathoftitans.wiki/guide/player-roles#player-roles) for the most up-to-date information for this page.
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/XFwwWJs/image-5.png" alt="image-5" border="0" width="100%"></a>
+
 How to setup player roles on your community server. These roles can be used to give players access to specific commands, and give them unique colors in chat!
 
 # Modifying Player Roles

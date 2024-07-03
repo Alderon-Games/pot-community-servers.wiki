@@ -1,3 +1,9 @@
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/XFwwWJs/image-5.png" alt="image-5" border="0" width="100%"></a>
+> [!CAUTION]
+> We have moved our documentation to a new location! Please visit [Server Admin](https://hosting.pathoftitans.wiki/guide/server-admins#server-admin) for the most up-to-date information for this page.
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/XFwwWJs/image-5.png" alt="image-5" border="0" width="100%"></a>
+
 ### How to setup admins on your community server!
 You can add admins to your server two ways, either by turning off your server and editing the Game.ini file, or by logging into your server and using some chat commands. If you plan on bulk adding many users, we suggest editing your Game.ini file.
 

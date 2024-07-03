@@ -1,3 +1,9 @@
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/XFwwWJs/image-5.png" alt="image-5" border="0" width="100%"></a>
+> [!CAUTION]
+> We have moved our documentation to a new location! Please visit [In-Game Player Reports](https://hosting.pathoftitans.wiki/guide/game-report) for the most up-to-date information for this page.
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/XFwwWJs/image-5.png" alt="image-5" border="0" width="100%"></a>
+
 If your community server has a big Discord community, it may be useful to have player reports sent directly to your Discord server. This way you can have moderators or admins easily access all reports at a glance.
 
 ## Editing the Game.ini

@@ -1,3 +1,9 @@
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/XFwwWJs/image-5.png" alt="image-5" border="0" width="100%"></a>
+> [!CAUTION]
+> We have moved our documentation to a new location! Please visit [Server Restart Configuration](https://hosting.pathoftitans.wiki/setup/server-restart) for the most up-to-date information for this page.
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/XFwwWJs/image-5.png" alt="image-5" border="0" width="100%"></a>
+
 Important Note: The server must be stopped while editing server files. You must save your edits and restart your server for any edits to take effect.
 
 # Configure Restarts through the Game.ini (Timed or Scheduled)

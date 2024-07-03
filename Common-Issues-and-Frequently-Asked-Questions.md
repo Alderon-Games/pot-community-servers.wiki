@@ -1,3 +1,9 @@
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/XFwwWJs/image-5.png" alt="image-5" border="0" width="100%"></a>
+> [!CAUTION]
+> We have moved our documentation to a new location! Please visit [Common Issues](https://hosting.pathoftitans.wiki/common-issues) and [Frequently Asked Questions](https://hosting.pathoftitans.wiki/faq) for the most up-to-date information for this page.
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/XFwwWJs/image-5.png" alt="image-5" border="0" width="100%"></a>
+
 # Common Issues
 ### 1. Where do I get my OAUTH token to host my server?
 

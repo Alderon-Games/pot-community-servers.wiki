@@ -1,3 +1,9 @@
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/XFwwWJs/image-5.png" alt="image-5" border="0" width="100%"></a>
+> [!CAUTION]
+> We have moved our documentation to a new location! Please visit [Spectator Mode](https://hosting.pathoftitans.wiki/guide/spectator-mode) for the most up-to-date information for this page.
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/XFwwWJs/image-5.png" alt="image-5" border="0" width="100%"></a>
+
 1. Ensure you have the correct admin permissions to use the Spectator Tool.
 2. Log in to your server.
 3. Click the "Spectator" button on the right of the Character Creation panel.

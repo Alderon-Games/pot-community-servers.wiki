@@ -1,3 +1,9 @@
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/XFwwWJs/image-5.png" alt="image-5" border="0" width="100%"></a>
+> [!CAUTION]
+> We have moved our documentation to a new location! Please visit [Webhook Development](https://hosting.pathoftitans.wiki/guide/webhooks-development) for the most up-to-date information for this page.
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/XFwwWJs/image-5.png" alt="image-5" border="0" width="100%"></a>
+
 ## This tutorial is for advanced users who are writing discord bots and services in Python and would like a way to access the Webhook data to re-format and display in discord and do various other actions with the server.
 
 1. Install Python 3

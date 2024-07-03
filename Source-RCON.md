@@ -1,3 +1,9 @@
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/XFwwWJs/image-5.png" alt="image-5" border="0" width="100%"></a>
+> [!CAUTION]
+> We have moved our documentation to a new location! Please visit [Source RCON Setup](https://hosting.pathoftitans.wiki/setup/source-rcon) for the most up-to-date information for this page.
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/XFwwWJs/image-5.png" alt="image-5" border="0" width="100%"></a>
+
 You can use Source RCON protocol to help moderate your server. You can configure and setup RCON with the following steps.
 
 Important Note: The server must be stopped / restarted for these changes to take effect.

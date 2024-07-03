@@ -1,3 +1,9 @@
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/XFwwWJs/image-5.png" alt="image-5" border="0" width="100%"></a>
+> [!CAUTION]
+> We have moved our documentation to a new location! Please visit [Manage Players](https://hosting.pathoftitans.wiki/guide/manage-players) for the most up-to-date information for this page.
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/XFwwWJs/image-5.png" alt="image-5" border="0" width="100%"></a>
+
 ## About Server Mutes
 
 This feature is for Server Muting a player, and they will not be allowed to type in the chat of your server. This is different from muting a player so you personally no longer see their messages. If you want to server mute a user, you can either server mute them permanently or give them a temporary server mute that will expire after a specified amount of time.

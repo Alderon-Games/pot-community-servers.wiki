@@ -1,3 +1,9 @@
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/XFwwWJs/image-5.png" alt="image-5" border="0" width="100%"></a>
+> [!CAUTION]
+> We have moved our documentation to a new location! Please visit [https://hosting.pathoftitans.wiki](https://hosting.pathoftitans.wiki) for the most up-to-date information.
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/XFwwWJs/image-5.png" alt="image-5" border="0" width="100%"></a>
+
 # Welcome to the Path of Titans Community Server Wiki!
 
 Want to host your own Path of Titans community server? It's easy to set up your own custom server for your friends and community! Create a unique experience for players and manage every detail to create your unique dinosaur experience! [Read more about server hosting here.](https://alderongames.com/pot-server-hosting)

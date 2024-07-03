@@ -1,3 +1,9 @@
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/XFwwWJs/image-5.png" alt="image-5" border="0" width="100%"></a>
+> [!CAUTION]
+> We have moved our documentation to a new location! Please visit [Banning and Unbanning Users](https://hosting.pathoftitans.wiki/guide/manage-players#banning-and-unbanning-users) for the most up-to-date information for this page.
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/XFwwWJs/image-5.png" alt="image-5" border="0" width="100%"></a>
+
 You can ban users two ways, either by adding them manually to the `bans.txt` file or by using a chat command in-game.
 
 # Ban via bans.txt file

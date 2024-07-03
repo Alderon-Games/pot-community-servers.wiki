@@ -1,3 +1,9 @@
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/XFwwWJs/image-5.png" alt="image-5" border="0" width="100%"></a>
+> [!CAUTION]
+> We have moved our documentation to a new location! Please visit [Creator Mode](https://hosting.pathoftitans.wiki/guide/creator-mode) for the most up-to-date information for this page.
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/XFwwWJs/image-5.png" alt="image-5" border="0" width="100%"></a>
+
 ## What is Creator Mode?
 
 Creator Mode allows server admins to fly around in spectator mode and spawn in items, food, water, hand out quests, change the time of day and weather, spawn in creatures for players to interact with, and more. Creator Mode also lets admins drag players around and edit items that are placed on the map. It is a powerful tool that lets admins directly interact with their community and host unique events in real-time.

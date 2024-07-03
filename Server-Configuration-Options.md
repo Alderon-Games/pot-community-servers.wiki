@@ -1,3 +1,9 @@
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/XFwwWJs/image-5.png" alt="image-5" border="0" width="100%"></a>
+> [!CAUTION]
+> We have moved our documentation to a new location! Please visit [Server Configuration](https://hosting.pathoftitans.wiki/guide/server-configuration) for the most up-to-date information for this page.
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/XFwwWJs/image-5.png" alt="image-5" border="0" width="100%"></a>
+
 Path of Titans offers powerful server configuration options. The following are all the available server configuration options.
 
 **Note:** When you download the server files using the Update script, it will not automatically create certain files and folders, such as `Game.ini` and the rest of the `Saved` folder files. Starting the server without any additional arguments will create these files in the appropriate place even if the server doesn't start properly.
